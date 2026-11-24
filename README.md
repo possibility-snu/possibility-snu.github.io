@@ -4,25 +4,46 @@
 
 ## 구조
 
+국문은 맨 위 폴더, 영문은 `en/` 폴더. 머리말의 KO / EN 링크로 같은 페이지의 다른 언어로 건너간다.
+
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` | 첫 장면. 당연함 문장이 ‘너머 보기’를 누르면 제3의 가능성으로 바뀐다 |
-| `possibilities.html` | 가능성 목록. 테마와 키워드로 거른다 |
-| `project.html?id=…` | 작업 한 개의 페이지 |
-| `methods.html` | 방법 목록 |
-| `about.html` | 연구실 소개 |
-| `data/projects.json` | 작업 자료 (스프레드시트 `selected` 탭에서 옮김) |
-| `data/methods.json` | 방법 자료 (스프레드시트 `methods` 탭에서 옮김) |
+| `index.html` · `en/index.html` | 첫 화면. 소개 문장과 작업 목록(테마로 거르기) |
+| `project.html?id=…` | 작업 한 개: 제목, 연도·테마·형식·협력기관, 설명, 이미지, 관련 자료 |
+| `news.html` | 소식(강연, 전시, 워크숍) |
+| `about.html` | 소개 |
+| `data/projects.json` | 작업 자료. 국문과 영문을 한 묶음에 함께 적는다 |
+| `data/news.json` | 소식 자료 |
 | `assets/style.css` | 디자인. 맨 위의 색과 서체 값만 바꾸면 전체에 반영된다 |
 | `assets/site.js` | 자료를 읽어 화면을 그리는 코드 |
 
 빌드 과정이 없다. 파일을 고치고 올리면 바로 반영된다.
 
-## 자료 고치기
+## 작업 하나의 모양
 
-- 작업을 추가하거나 고칠 때는 `data/projects.json`에 한 묶음을 추가한다. 영문 칸(`_en`)은 비워 두면 국문만 보인다.
-- `doubt`(당연함)와 `possibility`(제3의 가능성)가 비어 있으면 ‘정리 중’으로 표시된다.
-- 이미지는 `images` 칸에 `{"src": "images/파일.jpg", "alt": "설명", "caption": "캡션"}` 형태로 넣는다.
+```json
+{
+ "id": "doughnut-greenpeace-2025",
+ "year": 2025,
+ "title": "도넛마을만들기 with Greenpeace",
+ "title_en": "Making a Doughnut Village with Greenpeace",
+ "themes": ["social"],
+ "format": "대학원 수업",
+ "format_en": "Graduate course",
+ "partners": "그린피스",
+ "partners_en": "Greenpeace",
+ "text": "설명 한두 문단. 문단 사이는 빈 줄(\n\n)로 나눈다.",
+ "text_en": "",
+ "images": [{"src": "images/doughnut-1.jpg", "alt": "설명", "caption": "캡션", "caption_en": ""}],
+ "links": [{"label": "결과 보고서 (PDF)", "label_en": "Report (PDF)", "url": "https://drive.google.com/…"}],
+ "steps": []
+}
+```
+
+- 테마는 `social`, `circular`, `education` 중에서 고른다.
+- `_en` 칸이 비어 있으면 영문 사이트에 국문이 보인다(설명은 '준비 중'으로 표시).
+- `steps`는 방법론이 된 작업에만 쓴다. 비워 두면 보이지 않는다.
+- 지금 `text`는 시트의 '당연함'과 '제3의 가능성' 문장을 이어 붙인 초안이다. 다듬어서 바꿔 쓴다.
 
 ## 공개 전 확인
 

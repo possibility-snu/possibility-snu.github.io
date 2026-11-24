@@ -1,0 +1,22 @@
+{
+ "updated": "2026-11-24",
+ "note": "새 소식은 items 맨 앞이나 아무 곳에 한 묶음 추가한다. 날짜순 정렬은 자동이다. link가 없으면 비워 둔다.",
+ "items": [
+  {
+   "date": "2026-11-21",
+   "title": "가능성 탐험 중",
+   "title_en": "Still Exploring Possibilities",
+   "place": "미대인의 밤 초청 특강 · 서울대·홍익대 미대 학생회 연합",
+   "place_en": "Invited talk, Night of Art Students · SNU and Hongik University art student councils",
+   "link": ""
+  },
+  {
+   "date": "2026-11-13",
+   "title": "가능성을 공부하는 수업들",
+   "title_en": "Classes That Study Possibility",
+   "place": "서울대학교 학술연구교육상(교육부문) 수상자 특별 강연",
+   "place_en": "Special lecture, SNU Academic Research and Education Award (Education)",
+   "link": ""
+  }
+ ]
+}
