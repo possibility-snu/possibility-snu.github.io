@@ -94,8 +94,15 @@ a.row:hover { background: var(--hover); text-decoration: none; }
 .page section { margin-top: 64px; max-width: var(--measure); display: grid; gap: 1em; }
 .page h2 { font-size: 14px; font-weight: 600; }
 .page .lead { font-weight: 600; }
-.themes { list-style: none; display: grid; gap: 4px; }
-.themes b { display: inline-block; min-width: 6.5rem; font-weight: 600; }
+.page h2 .sub { font-weight: 400; color: var(--ink-2); margin-left: .5em; }
+.items { margin: 0; }
+.items dt { font-weight: 600; margin-top: 1.1em; }
+.items dt:first-child { margin-top: 0; }
+.items dd { margin: 0; }
+.statement {
+  margin-top: 64px; max-width: var(--measure); padding-block: 20px;
+  border-block: 1px solid var(--hair); font-weight: 600;
+}
 
 /* ---------- 꼬리말 ---------- */
 .site-footer { border-top: 1px solid var(--hair); color: var(--ink-2); font-size: 14px; }
