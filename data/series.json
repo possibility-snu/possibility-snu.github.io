@@ -1,0 +1,57 @@
+{
+ "updated": "2026-11-30",
+ "note": "시리즈는 큐레이션. projects 순서가 보이는 순서. 공개된 작업이 하나 이상 있을 때만 보인다.",
+ "series": [
+  {
+   "id": "S001",
+   "title": "Design Future Food",
+   "title_en": "Design Future Food",
+   "summary": "미래 식문화와 음식 경험을 통해 과학기술과 인간의 삶이 만나는 가능성을 탐구한다.",
+   "summary_en": "Exploring where science, technology and everyday life meet, through future food cultures and eating experiences.",
+   "projects": [
+    "dff-2018",
+    "dff-2-2024",
+    "dff-3-2025",
+    "memory-food-2026"
+   ]
+  },
+  {
+   "id": "S002",
+   "title": "신체조형",
+   "title_en": "Body and Form",
+   "summary": "신체와 움직임을 매개로 조형과 배움의 가능성을 탐구한다.",
+   "summary_en": "Exploring the possibilities of form and learning through the body and movement.",
+   "projects": [
+    "physical-graphics-2023",
+    "physical-graphics-2024",
+    "veritas-objects-2024",
+    "veritas-devices-2025"
+   ]
+  },
+  {
+   "id": "S003",
+   "title": "Sunshine",
+   "title_en": "Sunshine",
+   "summary": "사회적 문제에 디자인을 통해 참여하고 실천하는 연속적인 활동.",
+   "summary_en": "An ongoing practice of taking part in social issues through design.",
+   "projects": [
+    "sunshine-1-2020",
+    "sunshine-2-2021",
+    "sunshine-3-2022",
+    "sunshine-4-2023"
+   ]
+  },
+  {
+   "id": "S004",
+   "title": "Doughnut Design",
+   "title_en": "Doughnut Design",
+   "summary": "도넛경제 프레임을 바탕으로 참여와 전환의 가능성을 탐구한다.",
+   "summary_en": "Exploring participation and transition through the framework of Doughnut Economics.",
+   "projects": [
+    "doughnut-greenpeace-2025",
+    "doughnut-explorers-2025",
+    "disco-doughnut-2025"
+   ]
+  }
+ ]
+}

@@ -1,33 +1,52 @@
 /* 제3의 가능성 · possibility.snu.ac.kr
    국문 페이지는 맨 위 폴더에, 영문 페이지는 en/ 폴더에 있다.
-   두 쪽 모두 이 파일 하나가 data/ 의 자료를 읽어 화면을 그린다. */
+   두 쪽 모두 이 파일 하나가 data/ 의 자료를 읽어 화면을 그린다.
+   visible이 true인 작업·자료만 보인다. 주소에 &draft=1 을 붙이면 비공개 항목도 미리 볼 수 있다. */
 
 (function () {
   const body = document.body;
   const LANG = document.documentElement.lang === 'en' ? 'en' : 'ko';
   const ROOT = body.dataset.root || '';          // 국문 '' / 영문 '../'
   const EN = LANG === 'en';
+  const DRAFT = new URLSearchParams(location.search).get('draft') === '1';
 
   const T = {
-    all:      { ko: '전체', en: 'All' },
-    works:    { ko: '작업', en: 'Works' },
-    links:    { ko: '관련 자료', en: 'Related material' },
-    steps:    { ko: '단계', en: 'Steps' },
-    back:     { ko: '작업 목록', en: 'All works' },
-    noText:   { ko: '', en: 'English description in preparation.' },
-    notFound: { ko: '작업을 찾을 수 없다.', en: 'Work not found.' },
-    empty:    { ko: '해당하는 작업이 없다.', en: 'No works in this theme yet.' },
+    all:       { ko: '전체', en: 'All' },
+    allProj:   { ko: '모든 작업', en: 'All Projects' },
+    series:    { ko: '시리즈', en: 'Series' },
+    area:      { ko: '분야', en: 'Area' },
+    year:      { ko: '연도', en: 'Year' },
+    starting:  { ko: 'Starting Point', en: 'Starting Point' },
+    exploration: { ko: 'Exploration', en: 'Exploration' },
+    outcomes:  { ko: 'Outcomes', en: 'Outcomes' },
+    knowledge: { ko: 'Knowledge Assets', en: 'Knowledge Assets' },
+    links:     { ko: 'Related Links', en: 'Related Links' },
+    credits:   { ko: 'Credits', en: 'Credits' },
+    partners:  { ko: '협력', en: 'Partners' },
+    related:   { ko: 'Related Projects', en: 'Related Projects' },
+    back:      { ko: '작업 목록', en: 'All projects' },
+    with:      { ko: 'with', en: 'with' },
+    pages:     { ko: '쪽', en: 'pages' },
+    zoom:      { ko: '확대 보기', en: 'Enlarge' },
+    close:     { ko: '닫기', en: 'Close' },
+    videoAlt:  { ko: '재생이 안 되면 드라이브에서 열기', en: 'Open in Google Drive if it does not play' },
+    noText:    { ko: '', en: 'English text in preparation.' },
+    notFound:  { ko: '작업을 찾을 수 없다.', en: 'Project not found.' },
+    empty:     { ko: '해당하는 작업이 없다.', en: 'No projects here yet.' },
+    draft:     { ko: '비공개 미리보기', en: 'Private preview' },
   };
   const t = (k) => T[k][LANG];
-  const THEMES = ['social', 'circular', 'education'];
-  const THEME_LABEL = { social: 'Social', circular: 'Circular', education: 'Education' };
+  const AREAS = ['social', 'circular', 'education'];
+  const AREA_LABEL = { social: 'Social', circular: 'Circular', education: 'Education' };
 
   const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => (
     { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   // 영문 칸이 비어 있으면 국문을 쓴다
-  const pick = (o, key) => (EN && o[key + '_en']) ? o[key + '_en'] : (o[key] || '');
+  const pick = (o, key) => (o ? ((EN && o[key + '_en']) ? o[key + '_en'] : (o[key] || '')) : '');
   const paras = (s) => String(s || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean)
     .map((p) => `<p>${esc(p)}</p>`).join('');
+  const shown = (o) => o && (o.visible || DRAFT);
+  const draftQ = DRAFT ? '&draft=1' : '';
 
   const cache = {};
   function getData(name) {
@@ -38,123 +57,222 @@
     return cache[name];
   }
 
-  function meta(p) {
-    return [
-      p.year,
-      (p.themes || []).map((k) => THEME_LABEL[k]).join(', '),
-      pick(p, 'format'),
-      pick(p, 'partners'),
-    ].filter(Boolean).map(esc).join(' · ');
-  }
-
-  /* 국문 ↔ 영문: 같은 페이지의 다른 언어로 건너간다 (주소 뒤의 ?id= 등은 유지) */
-  function langSwitch() {
-    const a = document.querySelector('[data-lang-switch]');
-    if (!a) return;
-    a.href = a.getAttribute('href') + location.search;
-  }
+  const areasText = (p) => (p.areas || []).map((k) => AREA_LABEL[k]).join(' · ');
 
   /* ---------- 작업 목록 (첫 화면) ---------- */
   async function initWorks() {
     const list = document.getElementById('works');
     const filter = document.getElementById('filter');
     if (!list) return;
-    const { projects } = await getData('projects');
+    const [{ projects: all }, { series: allSeries }] = await Promise.all([getData('projects'), getData('series')]);
+    const projects = all.filter(shown);
+    const byId = Object.fromEntries(projects.map((p) => [p.id, p]));
+    const series = allSeries.map((s) => ({ ...s, items: s.projects.map((id) => byId[id]).filter(Boolean) }))
+      .filter((s) => s.items.length);
+    const years = [...new Set(projects.map((p) => p.year))].sort((a, b) => b - a);
 
     const params = new URLSearchParams(location.search);
-    let current = THEMES.includes(params.get('theme')) ? params.get('theme') : '';
+    const state = {
+      view: params.get('view') === 'series' && series.length ? 'series' : 'all',
+      area: AREAS.includes(params.get('area')) ? params.get('area') : '',
+      year: years.includes(Number(params.get('year'))) ? Number(params.get('year')) : '',
+    };
 
-    filter.innerHTML = ['', ...THEMES].map((k) =>
-      `<button type="button" data-theme="${k}" aria-pressed="${k === current}">${k ? THEME_LABEL[k] : t('all')}</button>`
-    ).join('');
+    // 거르기 칸은 실제로 고를 것이 있을 때만 보인다
+    const areasInUse = AREAS.filter((k) => projects.some((p) => (p.areas || []).includes(k)));
+    const btn = (group, value, label, on) =>
+      `<button type="button" data-group="${group}" data-value="${value}" aria-pressed="${on}">${esc(label)}</button>`;
 
-    function render() {
-      const rows = projects.filter((p) => !current || (p.themes || []).includes(current));
-      list.innerHTML = rows.length ? rows.map((p) => `
-        <li><a class="row" href="project.html?id=${encodeURIComponent(p.id)}">
-          <span class="row-year">${esc(p.year)}</span>
-          <span class="row-title">${esc(pick(p, 'title'))}</span>
-          <span class="row-meta">${esc((p.themes || []).map((k) => THEME_LABEL[k]).join(', '))}</span>
-        </a></li>`).join('') : `<li class="empty">${t('empty')}</li>`;
-      filter.querySelectorAll('button').forEach((b) =>
-        b.setAttribute('aria-pressed', String(b.dataset.theme === current)));
+    function drawFilter() {
+      const rows = [];
+      if (series.length) {
+        rows.push(`<div class="f-row" role="group" aria-label="View">${
+          btn('view', 'all', t('allProj'), state.view === 'all')}${btn('view', 'series', t('series'), state.view === 'series')}</div>`);
+      }
+      if (state.view === 'all' && projects.length > 1) {
+        if (areasInUse.length > 1) rows.push(`<div class="f-row" role="group" aria-label="${t('area')}">${
+          btn('area', '', t('all'), !state.area)}${areasInUse.map((k) => btn('area', k, AREA_LABEL[k], state.area === k)).join('')}</div>`);
+        if (years.length > 1) rows.push(`<div class="f-row" role="group" aria-label="${t('year')}">${
+          btn('year', '', t('all'), !state.year)}${years.map((y) => btn('year', y, y, state.year === y)).join('')}</div>`);
+      }
+      filter.innerHTML = rows.join('');
+      filter.hidden = !rows.length;
+    }
+
+    const row = (p) => `
+      <li><a class="row" href="project.html?id=${encodeURIComponent(p.id)}${draftQ}">
+        <span class="row-year">${esc(p.year)}</span>
+        <span class="row-title">${esc(pick(p, 'title'))}${p.visible ? '' : ' <small class="draft-tag">draft</small>'}</span>
+        <span class="row-meta">${esc(areasText(p))}</span>
+      </a></li>`;
+
+    function draw() {
+      drawFilter();
+      if (state.view === 'series') {
+        list.innerHTML = series.map((s) => `
+          <li class="series">
+            <h3 class="series-title">${esc(pick(s, 'title'))}</h3>
+            <p class="series-sum">${esc(pick(s, 'summary'))}</p>
+            <ul class="list">${s.items.map(row).join('')}</ul>
+          </li>`).join('');
+        list.classList.add('series-list');
+        return;
+      }
+      list.classList.remove('series-list');
+      const rows = projects.filter((p) =>
+        (!state.area || (p.areas || []).includes(state.area)) && (!state.year || p.year === state.year));
+      list.innerHTML = rows.length ? rows.map(row).join('') : `<li class="empty">${t('empty')}</li>`;
     }
 
     filter.addEventListener('click', (e) => {
       const b = e.target.closest('button');
       if (!b) return;
-      current = b.dataset.theme;
+      const g = b.dataset.group;
+      state[g] = g === 'year' && b.dataset.value ? Number(b.dataset.value) : b.dataset.value;
       const url = new URL(location.href);
-      current ? url.searchParams.set('theme', current) : url.searchParams.delete('theme');
+      for (const k of ['view', 'area', 'year']) {
+        const v = state[k];
+        (v && !(k === 'view' && v === 'all')) ? url.searchParams.set(k, v) : url.searchParams.delete(k);
+      }
       history.replaceState(null, '', url);
-      langSwitch.reset && langSwitch.reset();
-      render();
+      syncLang();
+      draw();
     });
-    render();
+    draw();
   }
 
   /* ---------- 작업 한 개 ---------- */
+  function figure(im, extraClass = '') {
+    if (!im) return '';
+    const alt = esc(pick(im, 'alt'));
+    const src = `${ROOT}${esc(im.src)}`;
+    const pic = im.zoom
+      ? `<button type="button" class="zoom" aria-label="${alt} ${t('zoom')}"><img src="${src}" alt="${alt}" loading="lazy"></button>`
+      : `<img src="${src}" alt="${alt}" loading="lazy">`;
+    const cap = pick(im, 'caption');
+    return `<figure class="${extraClass}">${pic}${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
+  }
+
+  function block(b) {
+    const L = esc(b.layout || '');
+    switch (b.type) {
+      case 'heading':
+        return `<h3 class="b-heading">${esc(pick(b, 'text'))}</h3>`;
+      case 'text':
+        return `<div class="b-text">${paras(pick(b, 'text'))}</div>`;
+      case 'image':
+        return `<div class="b-image" data-layout="${L || 'Standard'}">${figure(b.image)}</div>`;
+      case 'textimage':
+        return `<div class="b-textimage" data-layout="${L}"><div class="b-text">${paras(pick(b, 'text'))}</div>${figure(b.image)}</div>`;
+      case 'group': {
+        const title = pick(b, 'title');
+        const cap = pick(b, 'caption');
+        return `<div class="b-group">${title ? `<h3 class="b-heading">${esc(title)}</h3>` : ''}
+          <div class="grid" data-layout="${L}" data-count="${(b.items || []).length}">${(b.items || []).map((im) => figure(im)).join('')}</div>
+          ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
+      }
+      case 'video': {
+        const cap = pick(b, 'caption');
+        return `<div class="b-video" data-layout="${L || 'Full Width'}">
+          <div class="frame"><iframe src="${esc(b.embed)}" title="${esc(cap)}" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+          <p class="b-cap"><span>${esc(cap)}</span>${b.url ? ` <a href="${esc(b.url)}" target="_blank" rel="noopener">${t('videoAlt')} ↗</a>` : ''}</p></div>`;
+      }
+      case 'stats': {
+        const cap = pick(b, 'caption');
+        return `<div class="b-stats"><dl>${(b.items || []).map((s) =>
+          `<div><dd>${esc(s.value)}</dd><dt>${esc(pick(s, 'label'))}</dt></div>`).join('')}</dl>
+          ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
+      }
+      default:
+        return '';
+    }
+  }
+
   async function initProject() {
     const box = document.getElementById('project');
     if (!box) return;
     const id = new URLSearchParams(location.search).get('id');
-    const { projects } = await getData('projects');
+    const [{ projects }, { assets }] = await Promise.all([getData('projects'), getData('knowledge')]);
     const p = projects.find((x) => x.id === id);
-    if (!p) { box.innerHTML = `<p class="note">${t('notFound')}</p>`; return; }
+    if (!shown(p)) { box.innerHTML = `<p class="note">${t('notFound')}</p><p class="p-back"><a href="./">← ${t('back')}</a></p>`; return; }
 
     const title = pick(p, 'title');
     document.title = `${title} · ${EN ? 'Third Possibility' : '제3의 가능성'}`;
+    const metaLine = [p.period || p.year, areasText(p)].filter(Boolean).map(esc).join('&ensp;/&ensp;');
+    const partners = pick(p, 'partners');
 
-    const text = EN ? (p.text_en || '') : (p.text || '');
-    const steps = (EN && p.steps_en && p.steps_en.length) ? p.steps_en : (p.steps || []);
-    const images = (p.images || []).map((im) => `
-      <figure>
-        <img src="${ROOT}${esc(im.src)}" alt="${esc(EN && im.alt_en ? im.alt_en : im.alt)}" loading="lazy">
-        ${(im.caption || im.caption_en) ? `<figcaption>${esc(EN && im.caption_en ? im.caption_en : im.caption)}</figcaption>` : ''}
-      </figure>`).join('');
-    const links = (p.links || []).map((l) =>
-      `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">${esc(EN && l.label_en ? l.label_en : l.label)}</a></li>`).join('');
+    const sections = (p.sections || []).map((s, i) => `
+      <section class="story" id="${esc(s.key)}">
+        <p class="label">${String(i + 1).padStart(2, '0')} / ${t(s.key) || esc(s.key)}</p>
+        <h2>${esc(pick(s, 'heading'))}</h2>
+        ${(s.blocks || []).map(block).join('')}
+      </section>`).join('');
+
+    // 아직 블록 원고가 없는 작업은 요약만 보인다
+    const summary = pick(p, 'summary');
+    const summaryHtml = summary
+      ? `<div class="p-summary">${paras(summary)}</div>`
+      : (EN && t('noText') ? `<p class="note p-summary">${t('noText')}</p>` : '');
+
+    const ka = (p.knowledge || []).map((k) => assets.find((a) => a.id === k)).filter(shown);
+    const kaHtml = ka.length ? `<section class="tail" id="knowledge"><p class="label">${t('knowledge')}</p>
+      <ul class="rows">${ka.map((a) => `<li><a href="${esc(a.url)}" target="_blank" rel="noopener">
+        <small>${esc([a.type, a.year, a.pages ? `${a.pages} ${t('pages')}` : ''].filter(Boolean).join(' · '))}${a.visible ? '' : ' · draft'}</small>
+        <span>${esc(pick(a, 'title'))}</span><i aria-hidden="true">↗</i></a></li>`).join('')}</ul></section>` : '';
+
+    const links = p.links || [];
+    const linkHtml = links.length ? `<section class="tail"><p class="label">${t('links')}</p>
+      <ul class="rows">${links.map((l) => `<li><a href="${esc(l.url)}" target="_blank" rel="noopener">
+        ${pick(l, 'source') ? `<small>${esc(pick(l, 'source'))}</small>` : ''}
+        <span>${esc(pick(l, 'label'))}</span><i aria-hidden="true">↗</i></a></li>`).join('')}</ul></section>` : '';
+
+    const credits = p.credits || [];
+    const creditHtml = (credits.length || partners) ? `<section class="tail"><p class="label">${t('credits')}</p>
+      <dl class="credits">${credits.map((c) => `<div><dt>${esc(pick(c, 'role'))}</dt><dd>${esc(pick(c, 'names'))}</dd></div>`).join('')}
+      ${partners ? `<div><dt>${t('partners')}</dt><dd>${esc(partners)}</dd></div>` : ''}</dl></section>` : '';
+
+    const rel = (p.related || []).map((r) => projects.find((x) => x.id === r)).filter(shown);
+    const relHtml = rel.length ? `<section class="tail"><p class="label">${t('related')}</p>
+      <ul class="rows">${rel.map((r) => `<li><a href="project.html?id=${encodeURIComponent(r.id)}${draftQ}">
+        <small>${esc(r.year)}</small><span>${esc(pick(r, 'title'))}</span><i aria-hidden="true">→</i></a></li>`).join('')}</ul></section>` : '';
+
+    const nav = (p.sections || []).length ? `<nav class="p-nav" aria-label="Sections">${(p.sections || []).map((s, i) =>
+      `<a href="#${esc(s.key)}">${String(i + 1).padStart(2, '0')} ${t(s.key)}</a>`).join('')}${ka.length ? `<a href="#knowledge">${t('knowledge')}</a>` : ''}</nav>` : '';
 
     box.innerHTML = `
-      <h1 class="p-title">${esc(title)}</h1>
-      <p class="p-meta">${meta(p)}</p>
-      <div class="p-text">${text ? paras(text) : (t('noText') ? `<p class="note">${t('noText')}</p>` : '')}</div>
-      ${steps.length ? `<section class="p-steps"><h2>${t('steps')}</h2><ol>${steps.map((s) => `<li>${esc(s)}</li>`).join('')}</ol></section>` : ''}
-      ${images ? `<div class="p-images">${images}</div>` : ''}
-      ${links ? `<section class="p-links"><h2>${t('links')}</h2><ul>${links}</ul></section>` : ''}
-      <p class="p-back"><a href="./">← ${t('back')}</a></p>`;
+      ${p.visible ? '' : `<p class="draft-note">${t('draft')}</p>`}
+      <header class="p-head">
+        <h1 class="p-title">${esc(title)}</h1>
+        ${pick(p, 'subtitle') ? `<p class="p-sub">${esc(pick(p, 'subtitle'))}</p>` : ''}
+        <p class="p-meta">${metaLine}${partners ? `<br>${t('with')} ${esc(partners)}` : ''}</p>
+      </header>
+      ${p.cover ? `<div class="p-cover"><img src="${ROOT}${esc(p.cover.src)}" alt="${esc(pick(p.cover, 'alt'))}"></div>` : ''}
+      ${summaryHtml}
+      ${nav}
+      ${sections}
+      ${kaHtml}${linkHtml}${creditHtml}${relHtml}
+      <p class="p-back"><a href="./${DRAFT ? '?draft=1' : ''}">← ${t('back')}</a></p>
+      <dialog class="lightbox" aria-label="${t('zoom')}"><button type="button" class="lb-close">${t('close')} ×</button><img alt=""></dialog>`;
+
+    const dlg = box.querySelector('.lightbox');
+    const dimg = dlg.querySelector('img');
+    box.querySelectorAll('.zoom').forEach((b) => b.addEventListener('click', () => {
+      const i = b.querySelector('img'); dimg.src = i.src; dimg.alt = i.alt; dlg.showModal();
+    }));
+    dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
+    dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
   }
 
-  /* ---------- 소식 ---------- */
-  async function initNews() {
-    const list = document.getElementById('news');
-    if (!list) return;
-    const { items } = await getData('news');
-    const rows = [...items].sort((a, b) => String(b.date).localeCompare(String(a.date)));
-    list.innerHTML = rows.map((n) => {
-      const inner = `
-        <span class="row-year">${esc(String(n.date).replace(/-/g, '.'))}</span>
-        <span class="row-title">${esc(pick(n, 'title'))}</span>
-        <span class="row-meta">${esc(pick(n, 'place'))}</span>`;
-      return `<li>${n.link
-        ? `<a class="row" href="${esc(n.link)}" target="_blank" rel="noopener">${inner}</a>`
-        : `<div class="row">${inner}</div>`}</li>`;
-    }).join('');
-  }
+  /* 국문 ↔ 영문: 같은 페이지의 다른 언어로 건너간다 (주소 뒤의 ?id= 등은 유지) */
+  const sw = document.querySelector('[data-lang-switch]');
+  const swBase = sw ? sw.getAttribute('href').split('?')[0] : '';
+  function syncLang() { if (sw) sw.href = swBase + location.search; }
+  syncLang();
 
-  langSwitch();
-  const run = { home: initWorks, project: initProject, news: initNews }[body.dataset.page];
+  const run = { home: initWorks, project: initProject }[body.dataset.page];
   if (run) run().catch((err) => {
     console.error(err);
     const m = document.querySelector('main');
     if (m) m.insertAdjacentHTML('beforeend', '<p class="wrap note">자료를 불러오지 못했다. / Could not load data.</p>');
   });
-
-  // 필터를 바꾼 뒤에도 언어 전환 링크가 새 주소를 따라가게 한다
-  const sw = document.querySelector('[data-lang-switch]');
-  if (sw) {
-    const base = sw.getAttribute('href').split('?')[0];
-    langSwitch.reset = () => { sw.href = base + location.search; };
-    langSwitch.reset();
-  }
 })();

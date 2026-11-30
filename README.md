@@ -8,14 +8,18 @@
 
 | 파일 | 내용 |
 | --- | --- |
-| `index.html` · `en/index.html` | 첫 화면. 소개 문장과 작업 목록(테마로 거르기) |
-| `project.html?id=…` | 작업 한 개: 제목, 연도·테마·형식·협력기관, 설명, 이미지, 관련 자료 |
-| `news.html` | 소식(강연, 전시, 워크숍) |
+| `index.html` · `en/index.html` | 첫 화면. 소개 문장과 작업 목록(Area · Year로 거르기, Series 보기) |
+| `project.html?id=…` | 작업 한 개: 제목·부제·기간·Area·협력, 대표 이미지, 요약, Starting Point / Exploration / Outcomes, Knowledge Assets, Related Links, Credits, Related Projects |
 | `about.html` | 소개 |
 | `data/projects.json` | 작업 자료. 국문과 영문을 한 묶음에 함께 적는다 |
-| `data/news.json` | 소식 자료 |
+| `data/knowledge.json` | 지식자산(보고서 등). 작업의 `knowledge` 칸에 id로 연결 |
+| `data/series.json` | 시리즈(큐레이션). 공개된 작업이 있을 때만 보인다 |
+| `data/news.json` | 소식 자료. 2026-11-30부터 메뉴에서 뺐고 자료만 남겨 둠 |
+| `images/p001/` … | 웹용 이미지(원본은 드라이브 Media 폴더) |
 | `assets/style.css` | 디자인. 맨 위의 색과 서체 값만 바꾸면 전체에 반영된다 |
 | `assets/site.js` | 자료를 읽어 화면을 그리는 코드 |
+
+**공개 범위**: `visible`이 `true`인 작업·지식자산만 보인다. 주소에 `?draft=1`(작업 페이지는 `&draft=1`)을 붙이면 비공개 항목도 미리 볼 수 있다.
 
 빌드 과정이 없다. 파일을 고치고 올리면 바로 반영된다.
 
@@ -25,31 +29,18 @@
 
 ## 작업 하나의 모양
 
-```json
-{
- "id": "doughnut-greenpeace-2025",
- "year": 2025,
- "title": "도넛마을만들기 with Greenpeace",
- "title_en": "Making a Doughnut Village with Greenpeace",
- "themes": ["social"],
- "format": "대학원 수업",
- "format_en": "Graduate course",
- "partners": "그린피스",
- "partners_en": "Greenpeace",
- "text": "설명 한두 문단. 문단 사이는 빈 줄(\n\n)로 나눈다.",
- "text_en": "",
- "images": [{"src": "images/doughnut-1.jpg", "alt": "설명", "caption": "캡션", "caption_en": ""}],
- "links": [{"label": "결과 보고서 (PDF)", "label_en": "Report (PDF)", "url": "https://drive.google.com/…"}],
- "steps": []
-}
-```
+기준 문서: 드라이브 Website Implementation Guide 01, Portfolio & Archive 시트. 예시는 `bottle-campus-2023`(P001).
 
-- 테마는 `social`, `circular`, `education` 중에서 고른다.
-- `_en` 칸이 비어 있으면 영문 사이트에 국문이 보인다(설명은 '준비 중'으로 표시).
-- `steps`는 방법론이 된 작업에만 쓴다. 비워 두면 보이지 않는다.
-- 지금 `text`는 시트의 '당연함'과 '제3의 가능성' 문장을 이어 붙인 초안이다. 다듬어서 바꿔 쓴다.
+- 기본 칸: `id`(주소용), `pid`(시트 번호), `visible`, `year`, `period`, `title`, `subtitle`, `areas`(`social` · `circular` · `education`), `partners`, `cover`, `summary`, `credits`, `knowledge`, `links`, `related`. 모든 글 칸은 `_en`을 붙여 영문을 함께 적는다. 비어 있으면 국문이 보인다.
+- `sections`: `starting` · `exploration` · `outcomes` 순서. 각각 `heading`과 `blocks`.
+- 블록(`type`): `text` · `heading` · `image` · `group` · `textimage` · `video` · `stats`.
+  - `image` 레이아웃: `Full Width`(100%) · `Large`(80%) · `Standard`(60%) · `Small`(35%)
+  - `group` 레이아웃: `Full Width Stack` · `Equal 2` · `Equal 3` · `Equal 4` · `Asymmetric`(왼쪽 큰 이미지 + 오른쪽 나머지). 이미지 순서 = 보이는 순서.
+  - `textimage`: 글과 그림 나란히. `layout`이 `Small`이면 그림을 35%로.
+  - 이미지에 `"zoom": true`를 넣으면 눌러서 크게 볼 수 있다(보고서 그래픽).
+- `sections`가 없는 작업은 요약(`summary`)만 보인다.
 
 ## 공개 전 확인
 
-- 지금은 모든 페이지에 `noindex`가 들어 있어 검색엔진에 노출되지 않는다. 공개할 때 각 HTML의 `<meta name="robots">` 줄을 지운다.
+- 지금은 모든 페이지에 `noindex`가 들어 있어 검색엔진에 노출되지 않는다. 공개할 때 `tools/build.py`에서 `<meta name="robots">` 줄을 지우고 다시 실행한다.
 - 학교 도메인이 연결되면 저장소 Settings › Pages에서 Custom domain에 `possibility.snu.ac.kr`을 넣고 Enforce HTTPS를 켠다.

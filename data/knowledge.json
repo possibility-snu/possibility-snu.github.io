@@ -1,0 +1,17 @@
+{
+ "updated": "2026-11-30",
+ "note": "지식자산. 작업의 knowledge 칸에 id로 연결한다. visible이 true일 때만 보인다.",
+ "assets": [
+  {
+   "id": "KA001",
+   "visible": false,
+   "type": "Report",
+   "year": 2024,
+   "pages": 66,
+   "title": "대학교 다회용기 순환시스템 모델 개발연구 최종보고서",
+   "title_en": "Developing a Reusable Cup Circulation Model for Universities: Final Report (in Korean)",
+   "url": "https://docs.google.com/presentation/d/1E12sSJtAHjvvKqETJmbbK5n-1orzMjd0tHKL4twXMmE/preview",
+   "project": "bottle-campus-2023"
+  }
+ ]
+}

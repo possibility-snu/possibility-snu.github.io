@@ -14,24 +14,25 @@ ICON = ("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0
         "%3Ctext x='17' y='14' font-family='Arial' font-weight='700' font-size='9' fill='%23F2F2EF'%3Erd%3C/text%3E%3C/svg%3E")
 
 L = {
-  'ko': dict(root='', other='en/', name='제3의 가능성', works='작업', news='소식', about='소개',
+  'ko': dict(root='', other='en/', name='제3의 가능성', works='작업', about='소개',
              switch='EN', switch_label='English', skip='본문으로 건너뛰기', menu='주 메뉴',
              desc='디자인을 통해 아직 없는 가능성을 탐험하고 만들어가는 서울대학교 미술대학 디자인학부의 디자인 연구실.',
              foot_l='제3의 가능성 · 서울대학교 미술대학 디자인학부',
              intro='가능성의 지형을 바꾸려는 디자인을 실천하고 연구한다.',
-             filter='테마로 거르기'),
-  'en': dict(root='../', other='../', name='Third Possibility', works='Works', news='News', about='About',
+             filter='작업 거르기'),
+  'en': dict(root='../', other='../', name='Third Possibility', works='Projects', about='About',
              switch='KO', switch_label='한국어', skip='Skip to content', menu='Main menu',
              desc='A design lab at the Department of Design, Seoul National University, exploring and creating possibilities that do not yet exist.',
              foot_l='Third Possibility · Department of Design, College of Fine Arts, Seoul National University',
                   intro='We practise and study design that seeks to reshape the landscape of possibilities.',
-             filter='Filter by theme'),
+             filter='Filter projects'),
 }
 
 def page(lang, file, page_id, title, main):
     c = L[lang]
     nav = []
-    for key, href in (('works', './'), ('news', 'news.html'), ('about', 'about.html')):
+    # 메뉴: 작업 · 소개. Knowledge는 공개할 자료가 생기면 여기에 더한다. 소식은 2026-11-30에 뺐다(data/news.json은 남겨 둠).
+    for key, href in (('works', './'), ('about', 'about.html')):
         cur = ' aria-current="page"' if (page_id == key or (key == 'works' and page_id in ('home', 'project'))) else ''
         nav.append(f'<a href="{href}"{cur}>{c[key]}</a>')
     other_file = '' if file == 'index.html' else file
@@ -88,12 +89,6 @@ def home(lang):
 def project(lang):
     return '<article class="project wrap" id="project"></article>'
 
-def news(lang):
-    c = L[lang]
-    return f'''<section class="page wrap">
-  <h1>{c['news']}</h1>
-  <ul class="list" id="news" style="margin-top:40px"></ul>
-</section>'''
 
 ABOUT_KO = '''<article class="page about wrap">
   <h1>우리는 디자인을 통해 아직 없는 가능성을 탐험하고 만들어간다.</h1>
@@ -229,7 +224,6 @@ ABOUT_EN = '''<article class="page about wrap">
 PAGES = [
   ('index.html', 'home', None, home),
   ('project.html', 'project', None, project),
-  ('news.html', 'news', 'news', news),
   ('about.html', 'about', 'about', None),
 ]
 
