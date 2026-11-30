@@ -596,17 +596,20 @@
     {
      "role": "책임연구원",
      "role_en": "Principal investigators",
-     "names": "이장섭, 정다운"
+     "names": "이장섭, 정다운",
+     "names_en": "Jangsub Lee, Daun Jung"
     },
     {
      "role": "참여연구원",
      "role_en": "Researchers",
-     "names": "이준원, 설유진, 이주현, 조혜원, 박진아, 심은비, 염승원, 이규원, 전아련, 정선영, 정유정, 한의헌, 장종규"
+     "names": "이준원, 설유진, 이주현, 조혜원, 박진아, 심은비, 염승원, 이규원, 전아련, 정선영, 정유정, 한의헌, 장종규",
+     "names_en": "Junwon Lee, Yujin Seol, Juhyeon Lee, Hyewon Cho, Jina Park, Eunbi Shim, Seungwon Yeom, Gyuwon Lee, Aryeon Jeon, Seonyeong Jung, Yujeong Jung, Uiheon Han, Jonggyu Jang"
     },
     {
      "role": "자문위원",
      "role_en": "Advisors",
-     "names": "김정지현, 박원정, 정욱재, 홍수열, Lewis Patterson"
+     "names": "김정지현, 박원정, 정욱재, 홍수열, Lewis Patterson",
+     "names_en": "Jihyeon Kim-Jeong, Wonjeong Park, Ukjae Jung, Suyeol Hong, Lewis Patterson"
     }
    ],
    "related": [
