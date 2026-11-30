@@ -34,6 +34,7 @@
     notFound:  { ko: '작업을 찾을 수 없다.', en: 'Project not found.' },
     empty:     { ko: '해당하는 작업이 없다.', en: 'No projects here yet.' },
     draft:     { ko: '비공개 미리보기', en: 'Private preview' },
+    soon:      { ko: '준비 중', en: 'in preparation' },
   };
   const t = (k) => T[k][LANG];
   const AREAS = ['social', 'circular', 'education'];
@@ -65,7 +66,8 @@
     const filter = document.getElementById('filter');
     if (!list) return;
     const [{ projects: all }, { series: allSeries }] = await Promise.all([getData('projects'), getData('series')]);
-    const projects = all.filter(shown);
+    // 목록에는 36개 전부 보인다. 공개 전 작업은 흐리게, 링크 없이.
+    const projects = all;
     const byId = Object.fromEntries(projects.map((p) => [p.id, p]));
     const series = allSeries.map((s) => ({ ...s, items: s.projects.map((id) => byId[id]).filter(Boolean) }))
       .filter((s) => s.items.length);
@@ -99,12 +101,17 @@
       filter.hidden = !rows.length;
     }
 
-    const row = (p) => `
-      <li><a class="row" href="project.html?id=${encodeURIComponent(p.id)}${draftQ}">
+    const row = (p) => {
+      const inner = `
         <span class="row-year">${esc(p.year)}</span>
-        <span class="row-title">${esc(pick(p, 'title'))}${p.visible ? '' : ' <small class="draft-tag">draft</small>'}</span>
-        <span class="row-meta">${esc(areasText(p))}</span>
-      </a></li>`;
+        <span class="row-title">${esc(pick(p, 'title'))}</span>
+        <span class="row-meta">${esc(areasText(p))}</span>`;
+      if (p.visible) return `<li><a class="row" href="project.html?id=${encodeURIComponent(p.id)}${draftQ}">${inner}</a></li>`;
+      // 공개 전: 흐리게. ?draft=1 일 때만 눌러서 미리 볼 수 있다.
+      return DRAFT
+        ? `<li class="pending"><a class="row" href="project.html?id=${encodeURIComponent(p.id)}${draftQ}">${inner}</a></li>`
+        : `<li class="pending"><div class="row" aria-label="${esc(pick(p, 'title'))} (${t('soon')})">${inner}</div></li>`;
+    };
 
     function draw() {
       drawFilter();

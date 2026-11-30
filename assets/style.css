@@ -70,6 +70,8 @@ a.row:hover { background: var(--hover); text-decoration: none; }
 .row-title { font-size: 18px; letter-spacing: -.01em; }
 .row-year, .row-meta { color: var(--ink-2); font-size: 14px; }
 .row-meta { text-align: right; }
+.list li.pending .row { opacity: .32; }
+.list li.pending a.row:hover { opacity: .6; }
 .draft-tag { font-size: 11px; color: var(--ink-2); border: 1px solid var(--hair); padding: 0 5px; margin-left: 6px; vertical-align: 2px; }
 .list .empty { padding: 14px 8px; color: var(--ink-2); }
 .series-list { border-top: 0; }
