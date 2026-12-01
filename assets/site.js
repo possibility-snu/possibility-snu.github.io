@@ -151,15 +151,16 @@
   }
 
   /* ---------- 작업 한 개 ---------- */
-  function figure(im, extraClass = '') {
+  function figure(im, extraClass = '', style = '') {
     if (!im) return '';
     const alt = esc(pick(im, 'alt'));
     const src = `${ROOT}${esc(im.src)}`;
+    const size = im.w && im.h ? ` width="${im.w}" height="${im.h}"` : '';
     const pic = im.zoom
-      ? `<button type="button" class="zoom" aria-label="${alt} ${t('zoom')}"><img src="${src}" alt="${alt}" loading="lazy"></button>`
-      : `<img src="${src}" alt="${alt}" loading="lazy">`;
+      ? `<button type="button" class="zoom" aria-label="${alt} ${t('zoom')}"><img src="${src}" alt="${alt}"${size} loading="lazy"></button>`
+      : `<img src="${src}" alt="${alt}"${size} loading="lazy">`;
     const cap = pick(im, 'caption');
-    return `<figure class="${extraClass}">${pic}${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
+    return `<figure class="${extraClass}"${style ? ` style="${style}"` : ''}>${pic}${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
   }
 
   function block(b) {
@@ -176,8 +177,16 @@
       case 'group': {
         const title = pick(b, 'title');
         const cap = pick(b, 'caption');
+        const items = b.items || [];
+        const eq = /^Equal (\d)$/.exec(b.layout || '');
+        // Equal N 이고 이미지 크기를 알면: 한 줄에 N장, 줄마다 높이를 맞추고 원래 비율을 지킨다(잘라내지 않음)
+        const rows = eq && items.length && items.every((im) => im.w && im.h);
+        const body = rows
+          ? `<div class="jgrid" data-n="${eq[1]}">${items.map((im) =>
+              figure(im, '', `--r:${(im.w / im.h).toFixed(4)}`)).join('')}</div>`
+          : `<div class="grid" data-layout="${L}" data-count="${items.length}">${items.map((im) => figure(im)).join('')}</div>`;
         return `<div class="b-group">${title ? `<h3 class="b-heading">${esc(title)}</h3>` : ''}
-          <div class="grid" data-layout="${L}" data-count="${(b.items || []).length}">${(b.items || []).map((im) => figure(im)).join('')}</div>
+          ${body}
           ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
       }
       case 'video': {
@@ -211,6 +220,30 @@
       default:
         return '';
     }
+  }
+
+  /* Equal N 묶음을 줄로 나눈다. 모바일에서는 한 줄에 최대 2장.
+     마지막 줄이 모자라면 빈 칸을 채워서 다른 줄과 같은 크기로 둔다(늘리지 않음). */
+  const narrow = window.matchMedia('(max-width: 720px)');
+  function layoutRows(root) {
+    root.querySelectorAll('.jgrid').forEach((g) => {
+      const figs = [...g.querySelectorAll(':scope > figure, :scope > .jrow > figure')];
+      const n = Math.min(Number(g.dataset.n) || 2, narrow.matches ? 2 : 9);
+      const avg = figs.reduce((a, f) => a + Number(f.style.getPropertyValue('--r')), 0) / figs.length;
+      g.replaceChildren();
+      for (let i = 0; i < figs.length; i += n) {
+        const row = document.createElement('div');
+        row.className = 'jrow';
+        const part = figs.slice(i, i + n);
+        part.forEach((f) => row.append(f));
+        for (let k = part.length; k < n; k++) {
+          const fill = document.createElement('span');
+          fill.className = 'jfill'; fill.style.setProperty('--r', avg.toFixed(4));
+          row.append(fill);
+        }
+        g.append(row);
+      }
+    });
   }
 
   function initMotion(root) {
@@ -317,6 +350,8 @@
     dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
     dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
     initMotion(box);
+    layoutRows(box);
+    narrow.addEventListener('change', () => layoutRows(box));
   }
 
   /* 국문 ↔ 영문: 같은 페이지의 다른 언어로 건너간다 (주소 뒤의 ?id= 등은 유지) */

@@ -98,6 +98,10 @@ def build(xlsx, pid, slug, names):
 
     def image(fid, caption='', zoom=False):
         o = {'src': img_path(fid), 'alt': caption, 'alt_en': ''}
+        f = ROOT / o['src']
+        if f.exists():               # 줄 배치에 쓰는 원본 비율
+            from PIL import Image
+            o['w'], o['h'] = Image.open(f).size
         if caption:
             o['caption'] = caption
             o['caption_en'] = ''
@@ -214,7 +218,7 @@ def carry_en(new, old):
                         bn['image'][k] = bo['image'][k]
             for i_new, i_old in zip(bn.get('items', []), bo.get('items', [])):
                 for k in ('alt', 'alt_en', 'caption', 'caption_en', 'zoom'):
-                    if k in i_old:
+                    if k in i_old and i_old[k]:
                         i_new[k] = i_old[k]
 
 
@@ -233,6 +237,11 @@ def main():
     carry_en(p, old)
     if old:
         p['visible'] = old.get('visible', False)
+        # 사이트에서 빼기로 한 미디어(드라이브 ID)는 엑셀에 남아 있어도 다시 넣지 않는다
+        if old.get('exclude'):
+            p['exclude'] = old['exclude']
+            for s in p['sections']:
+                s['blocks'] = [b for b in s['blocks'] if not any(x in json.dumps(b) for x in p['exclude'])]
         for k in ('related',):
             if old.get(k):
                 p[k] = old[k]

@@ -6,7 +6,7 @@
 - 이름 규칙: 프로젝트 번호를 떼고 소문자. P004_05_Brand_07.jpg → images/p004/05_brand_07.webp
 - 사진: 긴 쪽 2400px, webp 품질 80. 원본이 더 작으면 그대로 크기 유지.
 - 도식·그래픽(파일 이름에 mapping, type, diagram, graph, chart, prologue 가 들어간 png): 3200px, 품질 88. 글자가 뭉개지지 않게.
-- --motion 으로 지정한 영상: 소리 없는 H.264 mp4(폭 1080px, 반복 재생용)와 첫 장면 포스터(_poster.webp).
+- --motion 으로 지정한 영상: 소리 없는 H.264 mp4(폭 1080px, 반복 재생용)와 6초 지점 장면 포스터(_poster.webp).
 - 그 밖의 영상은 만들지 않는다. 누르면 재생되는 영상은 드라이브 플레이어로 연결한다.
 원본은 건드리지 않는다. 필요: Pillow, ffmpeg.
 """
@@ -43,7 +43,7 @@ def motion(src, dst_mp4, dst_poster):
                     '-crf', '26', '-pix_fmt', 'yuv420p', '-movflags', '+faststart', str(dst_mp4)], check=True)
     with tempfile.TemporaryDirectory() as tmp:
         frame = Path(tmp) / 'f.png'
-        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-i', str(dst_mp4), '-frames:v', '1', str(frame)], check=True)
+        subprocess.run(['ffmpeg', '-y', '-loglevel', 'error', '-ss', '6', '-i', str(dst_mp4), '-frames:v', '1', str(frame)], check=True)
         image(frame, dst_poster)
 
 

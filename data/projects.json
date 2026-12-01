@@ -38,8 +38,10 @@
        "layout": "Large",
        "image": {
         "src": "images/p004/01_prologue.webp",
-        "alt": "전시 프롤로그 그래픽",
-        "alt_en": "Exhibition prologue graphic",
+        "alt": "기억의 감정·형식·중심·상태 네 단계로 16가지 유형을 나누는 부채꼴 도식",
+        "alt_en": "Fan diagram dividing memories into 16 types across four stages: emotion, form, focus and state",
+        "w": 1594,
+        "h": 962,
         "caption": "전시 프롤로그, 질문과 기억",
         "caption_en": "Exhibition prologue: questions and memories"
        },
@@ -64,6 +66,8 @@
         "src": "images/p004/02_mapping.webp",
         "alt": "기억 결정 지도와 미각 프로파일링 도식",
         "alt_en": "Diagram of the Memory Decision Map and Taste Profiling",
+        "w": 3200,
+        "h": 2016,
         "caption": "기억 결정 지도 / 미각 프로파일링",
         "caption_en": "Memory Decision Map / Taste Profiling",
         "zoom": true
@@ -86,6 +90,8 @@
         "src": "images/p004/03_16type.webp",
         "alt": "16가지 기억식품 유형 도식",
         "alt_en": "Chart of the 16 types of memory food",
+        "w": 3103,
+        "h": 1790,
         "caption": "16가지 기억식품 유형",
         "caption_en": "16 types of memory food",
         "zoom": true
@@ -124,68 +130,94 @@
        "items": [
         {
          "src": "images/p004/05_brand_01.webp",
-         "alt": "Life in Bite 브랜드 디자인 01",
-         "alt_en": "Life in Bite brand design 01"
+         "alt": "Life in Bite 브랜드 소개 패널",
+         "alt_en": "Life in Bite brand panel",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/05_brand_02.webp",
-         "alt": "Life in Bite 브랜드 디자인 02",
-         "alt_en": "Life in Bite brand design 02"
+         "alt": "‘내 인생의 기억들’ 기억식품 진열",
+         "alt_en": "‘A Life of Memories’ memory food display",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/05_brand_03.webp",
-         "alt": "Life in Bite 브랜드 디자인 03",
-         "alt_en": "Life in Bite brand design 03"
+         "alt": "기억식품 ‘운명적인 만남’ P·E·R·C",
+         "alt_en": "Memory food ‘Fated Encounter’, P·E·R·C",
+         "w": 2400,
+         "h": 2400
         },
         {
          "src": "images/p004/05_brand_04.webp",
-         "alt": "Life in Bite 브랜드 디자인 04",
-         "alt_en": "Life in Bite brand design 04"
+         "alt": "기억식품 ‘끊어진 마음’ N·E·R·C",
+         "alt_en": "Memory food ‘Broken Heart’, N·E·R·C",
+         "w": 2400,
+         "h": 2400
         },
         {
          "src": "images/p004/05_brand_05.webp",
-         "alt": "Life in Bite 브랜드 디자인 05",
-         "alt_en": "Life in Bite brand design 05"
+         "alt": "기억식품 ‘오래된 향기’ P·E·R·M",
+         "alt_en": "Memory food ‘Old Fragrance’, P·E·R·M",
+         "w": 2400,
+         "h": 2400
         },
         {
          "src": "images/p004/05_brand_06.webp",
-         "alt": "Life in Bite 브랜드 디자인 06",
-         "alt_en": "Life in Bite brand design 06"
+         "alt": "기억식품 ‘내 안의 다짐’ P·E·I·C",
+         "alt_en": "Memory food ‘A Vow Within Me’, P·E·I·C",
+         "w": 2400,
+         "h": 2400
         },
         {
          "src": "images/p004/05_brand_07.webp",
-         "alt": "Life in Bite 브랜드 디자인 07",
-         "alt_en": "Life in Bite brand design 07"
+         "alt": "기억식품 ‘맴도는 후회’ N·S·I·M",
+         "alt_en": "Memory food ‘Lingering Regret’, N·S·I·M",
+         "w": 2400,
+         "h": 2400
         },
         {
          "src": "images/p004/05_brand_08.webp",
-         "alt": "Life in Bite 브랜드 디자인 08",
-         "alt_en": "Life in Bite brand design 08"
+         "alt": "기억식품 ‘비밀스러운 아픔’ N·S·I·C",
+         "alt_en": "Memory food ‘Secret Pain’, N·S·I·C",
+         "w": 2400,
+         "h": 2400
         },
         {
          "src": "images/p004/05_brand_09.webp",
-         "alt": "Life in Bite 브랜드 디자인 09",
-         "alt_en": "Life in Bite brand design 09"
+         "alt": "기억식품 ‘남겨진 떨림’ N·E·R·M",
+         "alt_en": "Memory food ‘Remaining Tremor’, N·E·R·M",
+         "w": 2400,
+         "h": 2400
         },
         {
          "src": "images/p004/05_brand_10.webp",
-         "alt": "Life in Bite 브랜드 디자인 10",
-         "alt_en": "Life in Bite brand design 10"
+         "alt": "금속 플레이트 위의 기억식품",
+         "alt_en": "A memory food on an engraved metal plate",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/05_brand_11.webp",
-         "alt": "Life in Bite 브랜드 디자인 11",
-         "alt_en": "Life in Bite brand design 11"
+         "alt": "금속 플레이트 위의 원뿔형 기억식품",
+         "alt_en": "A cone-shaped memory food on a metal plate",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/05_brand_12.webp",
-         "alt": "Life in Bite 브랜드 디자인 12",
-         "alt_en": "Life in Bite brand design 12"
+         "alt": "금속 플레이트 위의 투명한 기억식품",
+         "alt_en": "A translucent memory food on a metal plate",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/05_brand_13.webp",
-         "alt": "Life in Bite 브랜드 디자인 13",
-         "alt_en": "Life in Bite brand design 13"
+         "alt": "금속 플레이트 위의 구형 기억식품",
+         "alt_en": "A spherical memory food on a metal plate",
+         "w": 2400,
+         "h": 1600
         }
        ],
        "note": "P004_05 | 01–13 번호순 13장, 2열 여러 행; 마지막 1장 원비례 유지."
@@ -198,23 +230,31 @@
        "items": [
         {
          "src": "images/p004/06_food_01.webp",
-         "alt": "기억식품 조형과 디테일 01",
-         "alt_en": "Memory food, form and detail 01"
+         "alt": "유리 돔 안의 구형 기억식품",
+         "alt_en": "A spherical memory food under a glass dome",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/06_food_02.webp",
-         "alt": "기억식품 조형과 디테일 02",
-         "alt_en": "Memory food, form and detail 02"
+         "alt": "유리 돔 안의 원기둥형 기억식품",
+         "alt_en": "A cylindrical memory food under a glass dome",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/06_food_03.webp",
-         "alt": "기억식품 조형과 디테일 03",
-         "alt_en": "Memory food, form and detail 03"
+         "alt": "유리 돔 안의 원뿔형 기억식품",
+         "alt_en": "A cone-shaped memory food under a glass dome",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/06_food_04.webp",
-         "alt": "기억식품 조형과 디테일 04",
-         "alt_en": "Memory food, form and detail 04"
+         "alt": "유리 돔 안의 푸른 원기둥형 기억식품",
+         "alt_en": "A blue cylindrical memory food under a glass dome",
+         "w": 2400,
+         "h": 1600
         }
        ],
        "note": "P004_06 | 01–04 번호순 4장, 2열 2행."
@@ -267,108 +307,150 @@
        "items": [
         {
          "src": "images/p004/07_exhibition_01.webp",
-         "alt": "전시 공간 01",
-         "alt_en": "Exhibition space 01"
+         "alt": "전시 프롤로그 벽면",
+         "alt_en": "Prologue wall",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_02.webp",
-         "alt": "전시 공간 02",
-         "alt_en": "Exhibition space 02"
+         "alt": "원형 거울 설치가 있는 전시장",
+         "alt_en": "Gallery with a circular mirror installation",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_03.webp",
-         "alt": "전시 공간 03",
-         "alt_en": "Exhibition space 03"
+         "alt": "전시장 입구 전경",
+         "alt_en": "View of the entrance",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_04.webp",
-         "alt": "전시 공간 04",
-         "alt_en": "Exhibition space 04"
+         "alt": "기억 수집 벽면과 오브제",
+         "alt_en": "Memory collection wall and objects",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_05.webp",
-         "alt": "전시 공간 05",
-         "alt_en": "Exhibition space 05"
+         "alt": "기억 수집 벽면 전경",
+         "alt_en": "Memory collection wall",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_06.webp",
-         "alt": "전시 공간 06",
-         "alt_en": "Exhibition space 06"
+         "alt": "향을 담은 오브제",
+         "alt_en": "An object holding a scent",
+         "w": 1600,
+         "h": 2400
         },
         {
          "src": "images/p004/07_exhibition_07.webp",
-         "alt": "전시 공간 07",
-         "alt_en": "Exhibition space 07"
+         "alt": "향을 담은 오브제와 액자",
+         "alt_en": "A scent object and framed image",
+         "w": 1600,
+         "h": 2400
         },
         {
          "src": "images/p004/07_exhibition_08.webp",
-         "alt": "전시 공간 08",
-         "alt_en": "Exhibition space 08"
+         "alt": "원형 연구실 공간 전경",
+         "alt_en": "The circular laboratory space",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_09.webp",
-         "alt": "전시 공간 09",
-         "alt_en": "Exhibition space 09"
+         "alt": "원형 연구실 공간과 관람객",
+         "alt_en": "The circular laboratory space with a visitor",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_10.webp",
-         "alt": "전시 공간 10",
-         "alt_en": "Exhibition space 10"
+         "alt": "기억식품 진열대",
+         "alt_en": "Memory food display",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_11.webp",
-         "alt": "전시 공간 11",
-         "alt_en": "Exhibition space 11"
+         "alt": "기억식품 진열대 전경",
+         "alt_en": "Memory food display, wide view",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_12.webp",
-         "alt": "전시 공간 12",
-         "alt_en": "Exhibition space 12"
+         "alt": "16가지 기억식품 카드 벽",
+         "alt_en": "Wall of the 16 memory food cards",
+         "w": 1600,
+         "h": 2400
         },
         {
          "src": "images/p004/07_exhibition_13.webp",
-         "alt": "전시 공간 13",
-         "alt_en": "Exhibition space 13"
+         "alt": "분석 단계 설치",
+         "alt_en": "Analysis stage installation",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_14.webp",
-         "alt": "전시 공간 14",
-         "alt_en": "Exhibition space 14"
+         "alt": "원형 창과 색 시약 설치",
+         "alt_en": "Round window and coloured reagent installation",
+         "w": 1600,
+         "h": 2400
         },
         {
          "src": "images/p004/07_exhibition_15.webp",
-         "alt": "전시 공간 15",
-         "alt_en": "Exhibition space 15"
+         "alt": "조합 단계 설치",
+         "alt_en": "Combination stage installation",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_16.webp",
-         "alt": "전시 공간 16",
-         "alt_en": "Exhibition space 16"
+         "alt": "질감 구현 단계 설치",
+         "alt_en": "Texturing stage installation",
+         "w": 1600,
+         "h": 2400
         },
         {
          "src": "images/p004/07_exhibition_17.webp",
-         "alt": "전시 공간 17",
-         "alt_en": "Exhibition space 17"
+         "alt": "시식 테이블과 영상",
+         "alt_en": "Tasting table and projection",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_18.webp",
-         "alt": "전시 공간 18",
-         "alt_en": "Exhibition space 18"
+         "alt": "시식 테이블 전경",
+         "alt_en": "Tasting tables",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_19.webp",
-         "alt": "전시 공간 19",
-         "alt_en": "Exhibition space 19"
+         "alt": "시식 공간의 영상",
+         "alt_en": "Projection in the tasting area",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_20.webp",
-         "alt": "전시 공간 20",
-         "alt_en": "Exhibition space 20"
+         "alt": "시식 공간과 관람객",
+         "alt_en": "Tasting area with a visitor",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p004/07_exhibition_21.webp",
-         "alt": "전시 공간 21",
-         "alt_en": "Exhibition space 21"
+         "alt": "시식 공간 전경",
+         "alt_en": "Tasting area",
+         "w": 2400,
+         "h": 1600
         }
        ],
        "note": "P004_07 | JPG 01–21 번호순 21장, 3열 7행. 영상 파일과 구분."
@@ -393,6 +475,8 @@
         "src": "images/p004/cover.webp",
         "alt": "기억을 먹을 수 있다면? 대표 이미지",
         "alt_en": "Key visual for What If We Could Eat Memories?",
+        "w": 2400,
+        "h": 1349,
         "caption": "프로젝트 대표 이미지",
         "caption_en": "Project key visual"
        },
@@ -438,10 +522,15 @@
    "cover": {
     "src": "images/p004/cover.webp",
     "alt": "기억을 먹을 수 있다면? 대표 이미지",
-    "alt_en": "Key visual for What If We Could Eat Memories?"
+    "alt_en": "Key visual for What If We Could Eat Memories?",
+    "w": 2400,
+    "h": 1349
    },
    "format": "디자인 연구, 전시",
-   "format_en": "Design research, Exhibition"
+   "format_en": "Design research, Exhibition",
+   "exclude": [
+    "1pOHsBlElgn438q6rENdsvmuJZfrMuNxq"
+   ]
   },
   {
    "id": "disco-doughnut-2025",
@@ -701,7 +790,9 @@
    "cover": {
     "src": "images/p001/cover.webp",
     "alt": "캠퍼스 반납함 옆에서 자전거로 컵을 운송하는 연구팀",
-    "alt_en": "Researchers transporting cups by bicycle next to a campus return bin"
+    "alt_en": "Researchers transporting cups by bicycle next to a campus return bin",
+    "w": 2100,
+    "h": 1400
    },
    "summary": "대학 캠퍼스를 실험의 장으로 삼아 다회용컵 순환시스템의 실현 가능성을 탐색하고, 각 대학의 환경에 맞게 적용할 수 있는 순환시스템 모델을 개발한 연구.",
    "summary_en": "A study that used the university campus as a testing ground to explore whether a reusable cup circulation system could work, and developed models that each university can adapt to its own conditions.",
@@ -722,7 +813,9 @@
         "alt_en": "The linear system of disposable cups compared with the circular system of reusable cups",
         "caption": "일회용컵의 선형 시스템과 다회용컵의 순환시스템 비교 · 보고서 p.8",
         "caption_en": "Linear system of disposable cups and circular system of reusable cups · Report p.8",
-        "zoom": true
+        "zoom": true,
+        "w": 1450,
+        "h": 1114
        }
       }
      ]
@@ -746,12 +839,16 @@
         {
          "src": "images/p001/02-field-research.webp",
          "alt": "캠퍼스 현장조사와 인터뷰",
-         "alt_en": "Field research and interviews on campus"
+         "alt_en": "Field research and interviews on campus",
+         "w": 1450,
+         "h": 355
         },
         {
          "src": "images/p001/03-workshop.webp",
          "alt": "아이디어 공론장과 워크숍",
-         "alt_en": "Idea forum and workshops"
+         "alt_en": "Idea forum and workshops",
+         "w": 1450,
+         "h": 658
         }
        ]
       },
@@ -763,7 +860,9 @@
        "image": {
         "src": "images/p001/04-system-design.webp",
         "alt": "카페 3곳, 반납함 9개, 자전거 운송, 교내 세척장으로 이어지는 순환시스템 설계",
-        "alt_en": "System design linking three cafés, nine return bins, bicycle transport and an on-campus washing station"
+        "alt_en": "System design linking three cafés, nine return bins, bicycle transport and an on-campus washing station",
+        "w": 1450,
+        "h": 824
        }
       },
       {
@@ -780,17 +879,23 @@
         {
          "src": "images/p001/05-rental.webp",
          "alt": "다회용컵 대여",
-         "alt_en": "Renting a reusable cup"
+         "alt_en": "Renting a reusable cup",
+         "w": 1450,
+         "h": 967
         },
         {
          "src": "images/p001/06-return.webp",
          "alt": "반납함에 컵 반납",
-         "alt_en": "Returning a cup to a bin"
+         "alt_en": "Returning a cup to a bin",
+         "w": 1450,
+         "h": 813
         },
         {
          "src": "images/p001/07-return-spot.webp",
          "alt": "교내 반납 거점",
-         "alt_en": "A return point on campus"
+         "alt_en": "A return point on campus",
+         "w": 1450,
+         "h": 967
         }
        ]
       },
@@ -803,17 +908,23 @@
         {
          "src": "images/p001/08-transport.webp",
          "alt": "자전거로 컵을 운송하는 연구팀",
-         "alt_en": "Researchers transporting cups by bicycle"
+         "alt_en": "Researchers transporting cups by bicycle",
+         "w": 1450,
+         "h": 967
         },
         {
          "src": "images/p001/09-washing-1.webp",
          "alt": "세척을 마친 컵",
-         "alt_en": "Washed cups"
+         "alt_en": "Washed cups",
+         "w": 1450,
+         "h": 967
         },
         {
          "src": "images/p001/10-washing-2.webp",
          "alt": "건조 중인 컵",
-         "alt_en": "Cups drying"
+         "alt_en": "Cups drying",
+         "w": 1450,
+         "h": 967
         }
        ]
       },
@@ -826,17 +937,23 @@
         {
          "src": "images/p001/11-campaign-1.webp",
          "alt": "캠페인 현장 모음",
-         "alt_en": "Scenes from the campaign"
+         "alt_en": "Scenes from the campaign",
+         "w": 2400,
+         "h": 1596
         },
         {
          "src": "images/p001/12-campaign-2.webp",
          "alt": "반납함 앞의 캠페인 참여자",
-         "alt_en": "A campaign member at a return bin"
+         "alt_en": "A campaign member at a return bin",
+         "w": 800,
+         "h": 1200
         },
         {
          "src": "images/p001/13-campaign-3.webp",
          "alt": "반납된 컵을 수거하는 연구팀",
-         "alt_en": "Researchers collecting returned cups"
+         "alt_en": "Researchers collecting returned cups",
+         "w": 800,
+         "h": 1200
         }
        ]
       },
@@ -872,7 +989,9 @@
          "alt_en": "Token rental and return type",
          "caption": "01 / 토큰 · 보고서 p.44",
          "caption_en": "01 / Token · Report p.44",
-         "zoom": true
+         "zoom": true,
+         "w": 2028,
+         "h": 1050
         },
         {
          "src": "images/p001/14-rental-type-2.webp",
@@ -880,7 +999,9 @@
          "alt_en": "Automated return machine type",
          "caption": "02 / 무인반납기 · 보고서 p.45",
          "caption_en": "02 / Automated return machine · Report p.45",
-         "zoom": true
+         "zoom": true,
+         "w": 2028,
+         "h": 1050
         },
         {
          "src": "images/p001/14-rental-type-3.webp",
@@ -888,7 +1009,9 @@
          "alt_en": "RFID type",
          "caption": "03 / RFID · 보고서 p.46",
          "caption_en": "03 / RFID · Report p.46",
-         "zoom": true
+         "zoom": true,
+         "w": 2028,
+         "h": 1050
         },
         {
          "src": "images/p001/14-rental-type-4.webp",
@@ -896,7 +1019,9 @@
          "alt_en": "App with penalty type",
          "caption": "04 / 앱 패널티 · 보고서 p.47",
          "caption_en": "04 / App with penalty · Report p.47",
-         "zoom": true
+         "zoom": true,
+         "w": 2028,
+         "h": 1050
         },
         {
          "src": "images/p001/14-rental-type-5.webp",
@@ -904,7 +1029,9 @@
          "alt_en": "App with deposit type",
          "caption": "05 / 앱 보증금 · 보고서 p.48",
          "caption_en": "05 / App with deposit · Report p.48",
-         "zoom": true
+         "zoom": true,
+         "w": 2028,
+         "h": 1050
         }
        ]
       },
@@ -920,7 +1047,9 @@
          "alt_en": "Washing on campus scenario",
          "caption": "A. 캠퍼스 내 세척 · 보고서 p.51",
          "caption_en": "A. Washing on campus · Report p.51",
-         "zoom": true
+         "zoom": true,
+         "w": 1412,
+         "h": 1316
         },
         {
          "src": "images/p001/16-washing-b.webp",
@@ -928,7 +1057,9 @@
          "alt_en": "Washing nearby scenario",
          "caption": "B. 근거리 세척 · 보고서 p.52",
          "caption_en": "B. Washing nearby · Report p.52",
-         "zoom": true
+         "zoom": true,
+         "w": 1412,
+         "h": 1316
         },
         {
          "src": "images/p001/17-washing-c.webp",
@@ -936,7 +1067,9 @@
          "alt_en": "Washing at a distance scenario",
          "caption": "C. 원거리 세척 · 보고서 p.53",
          "caption_en": "C. Washing at a distance · Report p.53",
-         "zoom": true
+         "zoom": true,
+         "w": 1412,
+         "h": 1316
         }
        ]
       },
@@ -981,7 +1114,9 @@
         "alt_en": "Graphs of daily reusable cup use, conversion rate and return rate",
         "caption": "시범 운영 결과 그래프 · 보고서 p.63",
         "caption_en": "Pilot results · Report p.63",
-        "zoom": true
+        "zoom": true,
+        "w": 948,
+        "h": 1208
        }
       },
       {
@@ -997,7 +1132,9 @@
         "alt": "보틀캠퍼스 연구팀",
         "alt_en": "The Bottle Campus research team",
         "caption": "연구팀",
-        "caption_en": "Research team"
+        "caption_en": "Research team",
+        "w": 1450,
+        "h": 1086
        }
       }
      ]

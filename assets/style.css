@@ -131,6 +131,12 @@ figcaption, .b-cap { font-size: 12px; color: var(--ink-2); line-height: 1.5; mar
 .grid[data-layout="Asymmetric"][data-count="3"] { grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr); }
 .grid figcaption { margin-top: 6px; }
 
+/* Equal N: 줄마다 높이를 맞추고 원래 비율 유지 */
+.jgrid { display: grid; gap: var(--gap); }
+.jrow { display: flex; gap: var(--gap); align-items: flex-start; }
+.jrow > figure, .jrow > .jfill { flex: var(--r) 1 0; min-width: 0; }
+.jrow img { width: 100%; height: auto; }
+
 /* 확대 가능한 그래픽 */
 .zoom { display: block; width: 100%; border: 0; padding: 0; background: none; cursor: zoom-in; }
 .zoom:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
