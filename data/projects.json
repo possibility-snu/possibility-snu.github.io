@@ -270,15 +270,6 @@
        "text_en": "Working with the National Science Museum, we extended the idea of Memorial Food and the lab’s future food scenarios into a public science exhibition. The exhibition space became a fictional future food laboratory, where visitors took on the role of researchers: recalling a memory of their own, analysing it and turning it into food. Here the lab’s question opens out into a question about each visitor’s life: what taste and form might your memories have, and what new experiences might the food of the future offer us?"
       },
       {
-       "type": "video",
-       "layout": "Full Width",
-       "embed": "https://drive.google.com/file/d/1iCyNmHivZrW-vbdi2wZpI-HseQWKVETL/preview",
-       "url": "https://drive.google.com/file/d/1iCyNmHivZrW-vbdi2wZpI-HseQWKVETL/view",
-       "caption": "전시 영상",
-       "caption_en": "Exhibition film",
-       "note": "P004_07_Exhibition_01.mp4 | 클릭 재생, 전체화면."
-      },
-      {
        "type": "videogroup",
        "layout": "Equal 2",
        "caption": "모션 포스터",
@@ -520,16 +511,22 @@
     }
    ],
    "cover": {
+    "embed": "https://drive.google.com/file/d/1iCyNmHivZrW-vbdi2wZpI-HseQWKVETL/preview",
+    "url": "https://drive.google.com/file/d/1iCyNmHivZrW-vbdi2wZpI-HseQWKVETL/view",
+    "caption": "전시 영상",
+    "caption_en": "Exhibition film",
+    "alt": "상상과학 특별전 〈기억을 먹을 수 있다면?〉 전시 영상",
+    "alt_en": "Film of the exhibition What If We Could Eat Memories?",
     "src": "images/p004/cover.webp",
-    "alt": "기억을 먹을 수 있다면? 대표 이미지",
-    "alt_en": "Key visual for What If We Could Eat Memories?",
     "w": 2400,
-    "h": 1349
+    "h": 1349,
+    "note": "커버를 전시 영상으로 교체(2026-12-01). 유튜브에 올리면 embed를 유튜브 주소로 바꾼다. src는 목록·공유용 대표 이미지로 남김."
    },
    "format": "디자인 연구, 전시",
    "format_en": "Design research, Exhibition",
    "exclude": [
-    "1pOHsBlElgn438q6rENdsvmuJZfrMuNxq"
+    "1pOHsBlElgn438q6rENdsvmuJZfrMuNxq",
+    "1iCyNmHivZrW-vbdi2wZpI-HseQWKVETL"
    ]
   },
   {

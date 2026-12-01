@@ -36,6 +36,9 @@
     draft:     { ko: '비공개 미리보기', en: 'Private preview' },
     soon:      { ko: '준비 중', en: 'in preparation' },
     play:      { ko: '재생', en: 'Play' },
+    soundOn:   { ko: '소리 켜기', en: 'Sound on' },
+    soundOff:  { ko: '소리 끄기', en: 'Sound off' },
+    fullVideo: { ko: '드라이브에서 보기', en: 'Watch on Google Drive' },
     pause:     { ko: '정지', en: 'Pause' },
   };
   const t = (k) => T[k][LANG];
@@ -276,6 +279,42 @@
     vids.forEach((v) => io.observe(v));
   }
 
+  /* 대표 이미지 또는 대표 영상. 영상은 소리 없이 자동 재생으로 시작한다
+     (브라우저가 소리 있는 자동재생을 막기 때문). '소리 켜기'를 누르면 소리가 난다. */
+  function coverHtml(c) {
+    if (!c) return '';
+    if (c.embed) {   // 누르면 재생되는 영상(드라이브·유튜브 플레이어). 자동재생 없음
+      return `<div class="p-cover p-cover-embed"><div class="frame"><iframe src="${esc(c.embed)}" title="${esc(pick(c, 'alt'))}" allow="fullscreen; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+        ${c.url ? `<p class="b-cap"><span>${esc(pick(c, 'caption'))}</span> <a href="${esc(c.url)}" target="_blank" rel="noopener">${t('videoAlt')} ↗</a></p>` : ''}</div>`;
+    }
+    if (!c.video) return `<div class="p-cover"><img src="${ROOT}${esc(c.src)}" alt="${esc(pick(c, 'alt'))}"></div>`;
+    return `<div class="p-cover p-cover-video">
+      <video src="${ROOT}${esc(c.video)}" ${c.poster ? `poster="${ROOT}${esc(c.poster)}"` : ''} muted loop playsinline preload="auto" aria-label="${esc(pick(c, 'alt'))}"></video>
+      <div class="cover-ctrl">
+        <button type="button" data-act="sound" aria-pressed="false">${t('soundOn')}</button>
+        <button type="button" data-act="play">${t('pause')}</button>
+        ${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${t('fullVideo')} ↗</a>` : ''}
+      </div></div>`;
+  }
+
+  function initCover(root) {
+    const box = root.querySelector('.p-cover-video');
+    if (!box) return;
+    const v = box.querySelector('video');
+    const bSound = box.querySelector('[data-act="sound"]');
+    const bPlay = box.querySelector('[data-act="play"]');
+    const sync = () => {
+      bPlay.textContent = v.paused ? t('play') : t('pause');
+      bSound.textContent = v.muted ? t('soundOn') : t('soundOff');
+      bSound.setAttribute('aria-pressed', String(!v.muted));
+    };
+    ['play', 'pause', 'volumechange'].forEach((e) => v.addEventListener(e, sync));
+    bPlay.addEventListener('click', () => (v.paused ? v.play().catch(() => {}) : v.pause()));
+    bSound.addEventListener('click', () => { v.muted = !v.muted; if (!v.muted && v.paused) v.play().catch(() => {}); });
+    if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) v.play().catch(() => {});
+    sync();
+  }
+
   async function initProject() {
     const box = document.getElementById('project');
     if (!box) return;
@@ -334,7 +373,7 @@
         ${pick(p, 'subtitle') ? `<p class="p-sub">${esc(pick(p, 'subtitle'))}</p>` : ''}
         <p class="p-meta">${metaLine}${partners ? `<br>${t('with')} ${esc(partners)}` : ''}</p>
       </header>
-      ${p.cover ? `<div class="p-cover"><img src="${ROOT}${esc(p.cover.src)}" alt="${esc(pick(p.cover, 'alt'))}"></div>` : ''}
+      ${coverHtml(p.cover)}
       ${summaryHtml}
       ${nav}
       ${sections}
@@ -350,6 +389,7 @@
     dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
     dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
     initMotion(box);
+    initCover(box);
     layoutRows(box);
     narrow.addEventListener('change', () => layoutRows(box));
   }

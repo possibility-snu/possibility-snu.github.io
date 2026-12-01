@@ -238,6 +238,8 @@ def main():
     if old:
         p['visible'] = old.get('visible', False)
         # 사이트에서 빼기로 한 미디어(드라이브 ID)는 엑셀에 남아 있어도 다시 넣지 않는다
+        if old.get('cover', {}).get('video') or old.get('cover', {}).get('embed'):   # 대표 영상은 사이트에서 정한 값을 지킨다
+            p['cover'] = old['cover']
         if old.get('exclude'):
             p['exclude'] = old['exclude']
             for s in p['sections']:
