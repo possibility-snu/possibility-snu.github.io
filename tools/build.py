@@ -3,6 +3,11 @@ Usage: python3 -I build.py <repo dir>
 """
 import sys, os
 
+# 브라우저가 예전 site.js/style.css를 계속 쓰지 않도록, 두 파일 내용으로 만든 버전 표시를 주소 뒤에 붙인다.
+import hashlib as _h, pathlib as _p
+_A = _p.Path(__file__).resolve().parent.parent / 'assets'
+ASSET_V = _h.md5((_A / 'site.js').read_bytes() + (_A / 'style.css').read_bytes()).hexdigest()[:8]
+
 REPO = sys.argv[1]
 
 FONTS = ('<link rel="preconnect" href="https://fonts.googleapis.com">\n'
@@ -51,8 +56,8 @@ def page(lang, file, page_id, title, main):
 <link rel="alternate" hreflang="{"en" if lang=="ko" else "ko"}" href="{c['other']}{other_file}">
 <link rel="icon" href="{ICON}">
 {FONTS}
-<link rel="stylesheet" href="{c['root']}assets/style.css">
-<script src="{c['root']}assets/site.js" defer></script>
+<link rel="stylesheet" href="{c['root']}assets/style.css?v={ASSET_V}">
+<script src="{c['root']}assets/site.js?v={ASSET_V}" defer></script>
 </head>
 <body data-page="{page_id}" data-root="{c['root']}">
 <a class="skip" href="#main">{c['skip']}</a>
