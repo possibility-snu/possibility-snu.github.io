@@ -144,7 +144,18 @@ figcaption, .b-cap { font-size: 12px; color: var(--ink-2); line-height: 1.5; mar
 .b-video[data-layout="Large"] { width: 80%; }
 .b-video[data-layout="Standard"] { width: 60%; }
 .b-video .frame { aspect-ratio: 16 / 9; background: #171717; }
-.b-video iframe { display: block; width: 100%; height: 100%; border: 0; }
+.b-video iframe, .b-video video { display: block; width: 100%; height: 100%; border: 0; }
+.b-video video { object-fit: contain; background: #171717; }
+
+/* 모션 포스터: 소리 없이 자동·반복 재생, 재생/정지 버튼 */
+.motion { position: relative; }
+.motion video { display: block; width: 100%; height: auto; background: var(--hover); }
+.motion-toggle {
+  position: absolute; right: 10px; bottom: 10px; padding: 4px 10px;
+  font: inherit; font-size: 12px; color: var(--ink); background: rgba(255, 255, 255, .85);
+  border: 1px solid var(--hair); cursor: pointer;
+}
+.motion-toggle:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .b-video .b-cap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 8px; }
 
 /* 수치 */
@@ -178,7 +189,7 @@ figcaption, .b-cap { font-size: 12px; color: var(--ink-2); line-height: 1.5; mar
   .grid[data-layout="Asymmetric"], .grid[data-layout="Asymmetric"][data-count="3"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .grid[data-layout="Asymmetric"] figure:first-child { grid-column: 1 / -1; }
   /* 글자가 든 보고서 그래픽은 모바일에서 한 줄에 하나씩 */
-  .grid:has(.zoom) { grid-template-columns: minmax(0, 1fr); }
+  .grid:has(.zoom), .b-videogroup .grid { grid-template-columns: minmax(0, 1fr); }
   .b-video[data-layout] { width: 100%; }
   .b-stats dl { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .b-text { font-size: 16px; }

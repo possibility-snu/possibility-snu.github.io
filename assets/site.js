@@ -35,6 +35,8 @@
     empty:     { ko: '해당하는 작업이 없다.', en: 'No projects here yet.' },
     draft:     { ko: '비공개 미리보기', en: 'Private preview' },
     soon:      { ko: '준비 중', en: 'in preparation' },
+    play:      { ko: '재생', en: 'Play' },
+    pause:     { ko: '정지', en: 'Pause' },
   };
   const t = (k) => T[k][LANG];
   const AREAS = ['social', 'circular', 'education'];
@@ -179,10 +181,26 @@
           ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
       }
       case 'video': {
+        // 누르면 재생. 자동재생 없음. src(사이트 안 파일) 또는 embed(드라이브 플레이어)
         const cap = pick(b, 'caption');
+        const player = b.src
+          ? `<video src="${ROOT}${esc(b.src)}" ${b.poster ? `poster="${ROOT}${esc(b.poster)}"` : ''} controls playsinline preload="metadata"></video>`
+          : `<iframe src="${esc(b.embed)}" title="${esc(cap)}" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
         return `<div class="b-video" data-layout="${L || 'Full Width'}">
-          <div class="frame"><iframe src="${esc(b.embed)}" title="${esc(cap)}" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+          <div class="frame">${player}</div>
           <p class="b-cap"><span>${esc(cap)}</span>${b.url ? ` <a href="${esc(b.url)}" target="_blank" rel="noopener">${t('videoAlt')} ↗</a>` : ''}</p></div>`;
+      }
+      case 'videogroup': {
+        // 모션 포스터처럼 짧은 영상 묶음: 소리 없이 자동·반복 재생, 각 영상에 재생/정지 버튼.
+        // 움직임 줄이기 설정이면 자동재생하지 않는다(initMotion 참고).
+        const cap = pick(b, 'caption');
+        return `<div class="b-group b-videogroup">
+          <div class="grid" data-layout="${L || 'Equal 2'}" data-count="${(b.items || []).length}">${(b.items || []).map((v) => `
+            <figure class="motion">
+              <video src="${ROOT}${esc(v.src)}" ${v.poster ? `poster="${ROOT}${esc(v.poster)}"` : ''} muted loop playsinline preload="metadata" aria-label="${esc(pick(v, 'alt'))}"></video>
+              <button type="button" class="motion-toggle" aria-pressed="false">${t('pause')}</button>
+            </figure>`).join('')}</div>
+          ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
       }
       case 'stats': {
         const cap = pick(b, 'caption');
@@ -195,6 +213,36 @@
     }
   }
 
+  function initMotion(root) {
+    const vids = [...root.querySelectorAll('.motion video')];
+    if (!vids.length) return;
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const setBtn = (v) => {
+      const b = v.parentElement.querySelector('.motion-toggle');
+      const playing = !v.paused;
+      b.textContent = playing ? t('pause') : t('play');
+      b.setAttribute('aria-pressed', String(!playing));
+    };
+    vids.forEach((v) => {
+      v.dataset.user = '';                       // 사용자가 직접 멈췄는지
+      v.addEventListener('play', () => setBtn(v));
+      v.addEventListener('pause', () => setBtn(v));
+      v.parentElement.querySelector('.motion-toggle').addEventListener('click', () => {
+        if (v.paused) { v.dataset.user = ''; v.play().catch(() => {}); }
+        else { v.dataset.user = 'paused'; v.pause(); }
+      });
+      setBtn(v);
+    });
+    if (reduce) return;                          // 움직임 줄이기: 눌러야 재생
+    // 화면에 보일 때만 재생해서 배터리와 데이터를 아낀다
+    const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+      const v = e.target;
+      if (e.isIntersecting) { if (!v.dataset.user) v.play().catch(() => {}); }
+      else if (!v.paused) v.pause();
+    }), { threshold: 0.25 });
+    vids.forEach((v) => io.observe(v));
+  }
+
   async function initProject() {
     const box = document.getElementById('project');
     if (!box) return;
@@ -205,7 +253,7 @@
 
     const title = pick(p, 'title');
     document.title = `${title} · ${EN ? 'Third Possibility' : '제3의 가능성'}`;
-    const metaLine = [p.period || p.year, areasText(p)].filter(Boolean).map(esc).join('&ensp;/&ensp;');
+    const metaLine = [pick(p, 'period') || p.year, areasText(p)].filter(Boolean).map(esc).join('&ensp;/&ensp;');
     const partners = pick(p, 'partners');
 
     const sections = (p.sections || []).map((s, i) => `
@@ -268,6 +316,7 @@
     }));
     dlg.querySelector('.lb-close').addEventListener('click', () => dlg.close());
     dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
+    initMotion(box);
   }
 
   /* 국문 ↔ 영문: 같은 페이지의 다른 언어로 건너간다 (주소 뒤의 ?id= 등은 유지) */
