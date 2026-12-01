@@ -41,6 +41,8 @@
 - `sections`가 없는 작업은 요약(`summary`)만 보인다.
 
 
+> `assets/site.js`나 `assets/style.css`를 고친 뒤에는 `python3 tools/build.py .`을 다시 실행한다. 페이지가 새 버전 표시(`?v=…`)를 달고 있어야 방문자 브라우저가 예전 파일을 쓰지 않는다.
+
 ## 새 작업 넣는 순서 (엑셀 + 드라이브)
 
 1. 엑셀 Portfolio & Archive에 Index 행과 프로젝트 탭(`P00X 이름`)을 채우고, 드라이브 Media에 `P00X_…` 폴더를 만든다.
