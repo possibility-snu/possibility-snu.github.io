@@ -764,7 +764,7 @@
       },
       {
        "type": "videogroup",
-       "layout": "Equal 2",
+       "layout": "Equal 4",
        "caption": "움직임의 시각화 영상",
        "caption_en": "Visualising movement (videos)",
        "items": [
@@ -838,7 +838,7 @@
       },
       {
        "type": "videogroup",
-       "layout": "Equal 2",
+       "layout": "Equal 3",
        "caption": "30초 미장센 영상",
        "caption_en": "30-second mise-en-scène films",
        "items": [
@@ -1061,7 +1061,7 @@
       },
       {
        "type": "group",
-       "layout": "Equal 2",
+       "layout": "Equal 4",
        "caption": "공동 창작 과정 사진",
        "caption_en": "Collaborative process (photos)",
        "items": [
@@ -1084,7 +1084,7 @@
       },
       {
        "type": "videogroup",
-       "layout": "Equal 2",
+       "layout": "Equal 4",
        "caption": "공동 창작 과정 영상",
        "caption_en": "Collaborative process (videos)",
        "items": [
