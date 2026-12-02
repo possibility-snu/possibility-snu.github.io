@@ -623,7 +623,7 @@
   {
    "id": "veritas-devices-2025",
    "pid": "P005",
-   "visible": false,
+   "visible": true,
    "year": 2025,
    "period": "2025.03–06",
    "period_en": "Mar – Jun 2025",
