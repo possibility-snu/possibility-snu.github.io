@@ -1,6 +1,11 @@
 {
  "updated": "2026-12-02",
  "note": "Portfolio & Archive 11 기준 22개(P001–P022). 목록 정렬은 종료 연도 내림차순. visible이 true인 작업만 페이지가 열린다(?draft=1 로 미리보기). start_year/end_year로 Year 필터.",
+ "featured": [
+  "memory-food-2026",
+  "veritas-devices-2025",
+  "bottle-campus-2023"
+ ],
  "projects": [
   {
    "id": "memory-food-2026",

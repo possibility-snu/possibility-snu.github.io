@@ -24,12 +24,16 @@ L = {
              desc='디자인을 통해 아직 없는 가능성을 탐험하고 만들어가는 서울대학교 미술대학 디자인학부의 디자인 연구실.',
              foot_l='제3의 가능성 · 서울대학교 미술대학 디자인학부',
              intro='가능성의 지형을 바꾸려는 디자인을 실천하고 연구한다.',
+             statement='제3의 가능성은 주어진 선택지 사이에서 하나를 고르거나 중간을 찾는 일이 아니다. 어렵거나 불가능하다고 여겨지는 것(한계), 익숙해서 다르게 생각하지 않았던 것(당연함), 아직 알거나 경험하지 못한 것(미지). 그 안과 너머를 탐험하며, 이전에는 고려되지 않았던 가능성을 발견하고 만들어가는 일이다.',
+             featured='대표 프로젝트', all_works='모든 작업 보기',
              filter='작업 거르기'),
   'en': dict(root='../', other='../', name='Third Possibility', works='Projects', about='About',
              switch='KO', switch_label='한국어', skip='Skip to content', menu='Main menu',
              desc='A design lab at the Department of Design, Seoul National University, exploring and creating possibilities that do not yet exist.',
              foot_l='Third Possibility · Department of Design, College of Fine Arts, Seoul National University',
-                  intro='We practise and study design that seeks to reshape the landscape of possibilities.',
+             intro='We practise and study design that seeks to reshape the landscape of possibilities.',
+             statement='A third possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible (limits), what is so familiar that we never think of it otherwise (the taken-for-granted), what we have not yet known or experienced (the unknown): we explore within and beyond these, discovering and creating possibilities that had not been considered before.',
+             featured='Selected projects', all_works='All projects',
              filter='Filter projects'),
 }
 
@@ -37,8 +41,9 @@ def page(lang, file, page_id, title, main):
     c = L[lang]
     nav = []
     # 메뉴: 작업 · 소개. Knowledge는 공개할 자료가 생기면 여기에 더한다. 소식은 2026-11-30에 뺐다(data/news.json은 남겨 둠).
-    for key, href in (('works', './'), ('about', 'about.html')):
-        cur = ' aria-current="page"' if (page_id == key or (key == 'works' and page_id in ('home', 'project'))) else ''
+    # 홈(index)은 문장 + 대표 프로젝트, 작업 목록은 works.html (2026-12-03)
+    for key, href in (('works', 'works.html'), ('about', 'about.html')):
+        cur = ' aria-current="page"' if (page_id == key or (key == 'works' and page_id == 'project')) else ''
         nav.append(f'<a href="{href}"{cur}>{c[key]}</a>')
     other_file = '' if file == 'index.html' else file
     nav.append(f'<a class="lang" href="{c["other"]}{other_file}" hreflang="{"en" if lang=="ko" else "ko"}" '
@@ -83,6 +88,15 @@ def page(lang, file, page_id, title, main):
 '''
 
 def home(lang):
+    c = L[lang]
+    return f'''<section class="statement-home wrap"><p>{c['statement']}</p></section>
+<section class="wrap featured" aria-labelledby="featured-h">
+  <h2 id="featured-h" class="skip">{c['featured']}</h2>
+  <ul class="feature-grid" id="featured"></ul>
+  <p class="more"><a href="works.html">{c['all_works']} →</a></p>
+</section>'''
+
+def works(lang):
     c = L[lang]
     return f'''<section class="intro wrap"><p>{c['intro']}</p></section>
 <section class="wrap" aria-labelledby="works-h">
@@ -228,6 +242,7 @@ ABOUT_EN = '''<article class="page about wrap">
 
 PAGES = [
   ('index.html', 'home', None, home),
+  ('works.html', 'works', 'works', works),
   ('project.html', 'project', None, project),
   ('about.html', 'about', 'about', None),
 ]

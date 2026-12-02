@@ -161,6 +161,21 @@
     draw();
   }
 
+  /* ---------- 홈: 대표 프로젝트 (projects.json 의 featured 순서) ---------- */
+  async function initHome() {
+    const box = document.getElementById('featured');
+    if (!box) return;
+    const d = await getData('projects');
+    const byId = Object.fromEntries(d.projects.map((p) => [p.id, p]));
+    const items = (d.featured || []).map((id) => byId[id]).filter((p) => p && p.visible && p.cover);
+    box.innerHTML = items.map((p) => `
+      <li><a class="feature" href="project.html?id=${encodeURIComponent(p.id)}">
+        <span class="feature-img"><img src="${ROOT}${esc(p.cover.src)}" alt="${esc(pick(p.cover, 'alt'))}" loading="lazy"></span>
+        <span class="feature-title">${esc(pick(p, 'title'))}</span>
+        <span class="feature-meta">${esc(yearsText(p))}</span>
+      </a></li>`).join('');
+  }
+
   /* ---------- 작업 한 개 ---------- */
   function figure(im, extraClass = '', style = '') {
     if (!im) return '';
@@ -395,7 +410,7 @@
     const id = new URLSearchParams(location.search).get('id');
     const [{ projects }, { assets }] = await Promise.all([getData('projects'), getData('knowledge')]);
     const p = projects.find((x) => x.id === id);
-    if (!shown(p)) { box.innerHTML = `<p class="note">${t('notFound')}</p><p class="p-back"><a href="./">← ${t('back')}</a></p>`; return; }
+    if (!shown(p)) { box.innerHTML = `<p class="note">${t('notFound')}</p><p class="p-back"><a href="works.html">← ${t('back')}</a></p>`; return; }
 
     const title = pick(p, 'title');
     document.title = `${title} · ${EN ? 'Third Possibility' : '제3의 가능성'}`;
@@ -456,7 +471,7 @@
       ${nav}
       ${sections}
       ${kaHtml}${linkHtml}${creditHtml}${relHtml}
-      <p class="p-back"><a href="./${DRAFT ? '?draft=1' : ''}">← ${t('back')}</a></p>
+      <p class="p-back"><a href="works.html${DRAFT ? '?draft=1' : ''}">← ${t('back')}</a></p>
       <dialog class="lightbox" aria-label="${t('zoom')}"><button type="button" class="lb-close">${t('close')} ×</button><img alt=""></dialog>`;
 
     const dlg = box.querySelector('.lightbox');
@@ -479,7 +494,7 @@
   function syncLang() { if (sw) sw.href = swBase + location.search; }
   syncLang();
 
-  const run = { home: initWorks, project: initProject }[body.dataset.page];
+  const run = { home: initHome, works: initWorks, project: initProject }[body.dataset.page];
   if (run) run().catch((err) => {
     console.error(err);
     const m = document.querySelector('main');
