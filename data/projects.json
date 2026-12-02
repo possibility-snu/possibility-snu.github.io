@@ -622,21 +622,801 @@
   },
   {
    "id": "veritas-devices-2025",
+   "pid": "P005",
    "visible": false,
    "year": 2025,
+   "period": "2025.03–06",
+   "period_en": "Mar – Jun 2025",
    "title": "움직임의 장치들",
-   "title_en": "Devices of Movement",
+   "title_en": "Devices for Movement",
+   "subtitle": "Devices for Movement · 베리타스 실천: 신체조형",
+   "subtitle_en": "Veritas Practice: Physical Graphics",
    "areas": [
     "education"
    ],
-   "format": "베리타스 수업",
-   "format_en": "Veritas course",
    "partners": "",
    "partners_en": "",
-   "summary": "신체조형과 같은 실험예술적 수업은 예술전공자들에게 유용하다. 신체성, 창의성, 협업, 난제에 도전하는 실험예술수업은 전공을 떠나 신입생들에게 기초교양으로 제공될 때 교육효과가 기대된다.",
-   "summary_en": "Experimental art classes like Physical Graphics are for art majors. An experimental art class built around the body, creativity, collaboration and hard problems can work for all first-year students, regardless of major.",
-   "images": [],
-   "links": []
+   "summary": "몸의 움직임을 매개로 융합적 창의성과 협력의 가능성을 탐구하는 교육 프로젝트. 신체의 움직임을 제한하거나 확장하는 다양한 장치를 실험하고, 움직임과 음악, 시각예술을 결합한 공동 창작과 공연을 통해 새로운 표현의 가능성을 탐구하였다.",
+   "summary_en": "An education project that explores interdisciplinary creativity and collaboration through the movement of the body. Students experimented with devices that restrict or extend how the body moves, and searched for new forms of expression through collaborative work and performances combining movement, music and visual art.",
+   "status": "원고·미디어 연결 / YouTube 링크·Credits 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "모두에게 낯선 출발점",
+     "heading_en": "An unfamiliar starting point for everyone",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "신체조형은 몸의 움직임을 기초적인 표현 수단으로 삼아 음악, 미술, 공간, 기술을 융합하는 기초예술교육 연구다. 디자인 전공 학생들을 대상으로 진행해 온 조형적 실험을 바탕으로, 2024년부터 서로 다른 전공의 학생들이 참여하는 교양교육으로 확장하였다.\n\n몸을 통한 예술적 표현은 대부분의 학생에게 익숙하지 않은 경험이다. 이미 가지고 있는 지식과 능력의 차이에서 벗어나 동등하게 낯선 출발점에 서고, 경쟁보다는 협력을 통해 새로운 표현을 발견하는 교육적 환경을 만들고자 하였다.\n\n이전 학기에는 「사물의 움직임」을 주제로 일상의 사물이 지닌 움직임의 가능성을 탐구하였다. 이번 학기에는 움직임 자체를 넘어 움직임을 만들어내는 조건에 주목하였다.\n\n몸의 움직임을 변화시키는 장치를 디자인한다면, 이전에는 생각하지 못했던 새로운 움직임과 표현을 발견할 수 있지 않을까?",
+       "text_en": "Physical Graphics is research in foundational arts education that takes the movement of the body as a basic means of expression and brings together music, art, space and technology. Building on formal experiments with design students, it has been offered since 2024 as a general education course for students from different majors.\n\nArtistic expression through the body is unfamiliar to most students. We wanted to create a learning environment in which everyone steps away from differences in existing knowledge and skill, stands at an equally unfamiliar starting point, and discovers new forms of expression through collaboration rather than competition.\n\nIn the previous semester, under the theme Movement of Objects, we explored the potential for movement held in everyday things. This semester we looked beyond movement itself, to the conditions that produce it.\n\nIf we designed devices that change how the body moves, could we discover movements and forms of expression we had not imagined before?"
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "움직이며 생각하기",
+     "heading_en": "Thinking by moving",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "수업의 첫 단계에서는 자신의 몸을 관찰하고, 익숙한 움직임에서 벗어나는 다양한 실험을 진행하였다. 즉흥 움직임과 안무 워크숍을 통해 신체 감각을 깨우고, 다른 사람의 움직임에 반응하며 서로의 움직임을 연결하고 확장하였다.",
+       "text_en": "In the first stage of the course, students observed their own bodies and tried out many ways of moving away from familiar movement. Through improvisation and choreography workshops they woke up their bodily senses, responded to one another’s movements, and connected and extended them."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 4",
+       "caption": "즉흥 움직임과 안무 워크숍",
+       "caption_en": "Improvisation and choreography workshops",
+       "items": [
+        {
+         "src": "images/p005/01_movement_01.webp",
+         "alt": "두 손을 맞잡고 무게를 나누며 앉는 학생들",
+         "alt_en": "Two students holding hands and sharing their weight as they squat",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/01_movement_02.webp",
+         "alt": "공을 손바닥에 얹고 서로의 움직임을 따라가는 학생들",
+         "alt_en": "Students passing a ball on their palms and following each other’s movement",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/01_movement_03.webp",
+         "alt": "손을 잡고 서로의 팔 아래로 지나가는 학생들",
+         "alt_en": "Students holding hands and passing under each other’s arms",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/01_movement_04.webp",
+         "alt": "팔을 엮은 채 함께 도는 학생들",
+         "alt_en": "Students turning together with their arms linked",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/01_movement_05.webp",
+         "alt": "어두운 연습실 바닥에 웅크린 학생들",
+         "alt_en": "Students curled up on the floor of a dark studio",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/01_movement_06.webp",
+         "alt": "어두운 연습실 바닥에 누운 학생들",
+         "alt_en": "Students lying on the floor of a dark studio",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/01_movement_07.webp",
+         "alt": "둘러앉아 손을 잡고 풍선을 띄우는 학생들",
+         "alt_en": "Students sitting in a circle, holding hands and keeping a balloon in the air",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/01_movement_08.webp",
+         "alt": "로비에서 풍선을 발로 차며 움직이는 학생들",
+         "alt_en": "Students kicking balloons as they move through a lobby",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "HEIC 포함. 웹용 JPG/WebP 변환, 원본 비례 유지."
+      },
+      {
+       "type": "text",
+       "text": "몸으로 만들어낸 움직임을 시각적으로 기록하고, 만화경과 같은 영상 효과를 활용하여 신체의 움직임이 새로운 그래픽 표현으로 전환되는 가능성도 탐구하였다.",
+       "text_en": "We also recorded the movements made with the body visually, and used video effects such as a kaleidoscope to explore how bodily movement could turn into new graphic expression."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "움직임의 시각화",
+       "caption_en": "Visualising movement",
+       "items": [
+        {
+         "src": "images/p005/02_visualization_01.webp",
+         "alt": "위에서 본 다섯 명이 손을 잡아 만든 대칭 형태",
+         "alt_en": "Five students holding hands in a symmetrical form, seen from above",
+         "w": 1070,
+         "h": 1604
+        },
+        {
+         "src": "images/p005/02_visualization_02.webp",
+         "alt": "위에서 본 다섯 명이 팔다리로 만든 별 모양",
+         "alt_en": "Five students forming a star with their arms and legs, seen from above",
+         "w": 1074,
+         "h": 1564
+        },
+        {
+         "src": "images/p005/02_visualization_03.webp",
+         "alt": "위에서 본 다섯 명이 누워 만든 바람개비 모양",
+         "alt_en": "Five students lying in a pinwheel shape, seen from above",
+         "w": 1078,
+         "h": 1472
+        }
+       ]
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "움직임의 시각화 영상",
+       "caption_en": "Visualising movement (videos)",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1tqPeVp0jhk37PcA40EqdMck59Cc0S8Nb/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1yFv-bLFanAL9n5gXqh8RGQAfjnKgT26E/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1P5f7Qxe60KJPMjDxINDdLkqI6xzkvl8m/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1OQqESZGmREDiQo1KQynuBhJQaTZVHU2N/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1_314tO2XBdKWmKlFnF98zXR0w_3OlhOV/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음. 5개 영상, 마지막 행 1개. 지연 로딩."
+      },
+      {
+       "type": "heading",
+       "text": "움직임과 음악, 시각예술의 연결",
+       "text_en": "Connecting movement, music and visual art"
+      },
+      {
+       "type": "text",
+       "text": "일상의 사물과 목소리를 활용하여 소리를 만들고, 이를 조합하여 음악을 구성하였다. 움직임의 속도와 에너지, 음악의 리듬, 공간의 구성과 영상의 프레임을 연결하며 하나의 주제를 서로 다른 감각과 매체로 표현하는 실험을 진행하였다.\n\n이러한 과정은 음악과 움직임, 시각예술을 각각의 독립적인 표현 수단으로 익히는 것이 아니라, 서로 영향을 주고받으며 새로운 표현을 만들어내는 관계로 탐구하는 과정이었다.",
+       "text_en": "Students made sounds with everyday objects and their voices, and combined them into music. Linking the speed and energy of movement, the rhythm of music, the composition of space and the frame of the camera, they experimented with expressing one theme through different senses and media.\n\nRather than learning music, movement and visual art as separate means of expression, this was a process of exploring them as relationships that influence one another and create something new."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "음악·사운드 실험",
+       "caption_en": "Music and sound experiments",
+       "items": [
+        {
+         "src": "images/p005/03_sound_01.webp",
+         "alt": "사운드 수업 강의 장면",
+         "alt_en": "A lecture in the sound session",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/03_sound_02.webp",
+         "alt": "탬버린과 그릇 등으로 소리를 만드는 학생들",
+         "alt_en": "Students making sounds with a tambourine, bowls and other objects",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p005/03_sound_03.webp",
+         "alt": "일상의 사물로 소리를 실험하는 학생들",
+         "alt_en": "Students experimenting with sound using everyday objects",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "HEIC 원본, 웹용 변환."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "30초 미장센 영상",
+       "caption_en": "30-second mise-en-scène films",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1ql321K1lm9zMP3m0wpkRVOmVjlUpuc2x/view",
+         "caption": "희박함",
+         "caption_en": "Thinness"
+        },
+        {
+         "url": "https://drive.google.com/file/d/119jc1ImP1h8tG4p_0G-WHFXFYiygNRc0/view",
+         "caption": "어긋남",
+         "caption_en": "Dislocation"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1sCoSxt64ynf2IcZ8lEKHk_7r_w3n26iY/view",
+         "caption": "틈",
+         "caption_en": "Gap"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1DP64VO3O0hhH7XMRb9f2o9ngQRXHGm7q/view",
+         "caption": "불연속",
+         "caption_en": "Discontinuity"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1EwO6I-sXTtzEWzOd-wwEcpilZnwPR4k6/view",
+         "caption": "잔상",
+         "caption_en": "Afterimage"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1HzOzdYt0ZITqOUNSs2QD87bj0AMPIYNK/view",
+         "caption": "분산",
+         "caption_en": "Dispersion"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1Nt9PYXYxY1bAtaM7VuUsm3Ew8CVQvDQE/view",
+         "caption": "희석",
+         "caption_en": "Dilution"
+        },
+        {
+         "url": "https://drive.google.com/file/d/16fgFC7Sml-wJUyKXCLEy2LK5SsoTMR1m/view",
+         "caption": "발산",
+         "caption_en": "Radiation"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1bUEaLQY7hbj2dsdvCniqPnI950QLm6oM/view",
+         "caption": "역설",
+         "caption_en": "Paradox"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1WbHqyARYNFPC6x3vgE4qUO5HnFQkZzJD/view",
+         "caption": "잉여",
+         "caption_en": "Surplus"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1Fggn9cpEp8ROVBQ5jt2LoeEJp1UsyOxd/view",
+         "caption": "흡수",
+         "caption_en": "Absorption"
+        }
+       ],
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음. 영상별 제목: 희박함 / 어긋남 / 틈 / 불연속 / 잔상 / 분산 / 희석 / 발산 / 역설 / 잉여 / 흡수. 파일 번호 순서, 11개. 지연 로딩."
+      },
+      {
+       "type": "heading",
+       "text": "움직임을 만들어내는 장치",
+       "text_en": "Devices that make movement"
+      },
+      {
+       "type": "text",
+       "text": "몸의 움직임에 직접적인 영향을 미치는 신체장치와 공간 속에서 움직임을 변화시키는 무대장치를 탐구하였다.\n\n신체장치 워크숍에서는 다섯 가지 조형적 조건을 중심으로 실험을 진행하였다.\n\n학생들은 바퀴, 탄성밴드, 막대, 원단, 풍선 등의 재료를 활용하여 신체장치를 제작하고, 장치가 만들어내는 새로운 신체 감각과 움직임을 안무로 발전시켰다.",
+       "text_en": "We explored body devices, which act directly on the movement of the body, and stage devices, which change movement within a space.\n\nThe body device workshop centred on five formal conditions.\n\nUsing materials such as wheels, elastic bands, poles, fabric and balloons, students built body devices and developed the new bodily sensations and movements they produced into choreography."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "신체장치 — 이동과 회전",
+       "caption_en": "Body device — Movement and Rotation",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1uN4wA7bDeJTQq_9veoCPuNhq8v4AIm8F/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1BWgt6e9mfkHRwajIw6-UPxWjhb5vX8JZ/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "신체장치 — 탄성과 긴장",
+       "caption_en": "Body device — Elasticity and Tension",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1zmERjQl1KQqNVybXW9bXz6B5goQpnjY-/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/13OGAQ3atRpomNDjPdG3X5jtWUG9P1Wqz/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "신체장치 — 변형과 확장",
+       "caption_en": "Body device — Transformation and Extension",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1DsAjNQwT1OPhX_9Wb5TSsCs9Ca1eTRFk/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1eiHbM02mr8naVmh-mK-hsS9trqH3BURM/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "신체장치 — 제한과 구속",
+       "caption_en": "Body device — Constraint",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1iBlAsjib0MZPGUb8_5o3J-J7KExVWz-0/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/13N9kejHq79k3AbBmsXZB4jQATtdX13BU/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "신체장치 — 확대와 팽창",
+       "caption_en": "Body device — Expansion",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/196ulVsgI0KR0tzblFaFIltJdtRLnx_pq/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1twubKzZVkkUzYaYx9PmnY4LHi4Eks1aY/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "text",
+       "text": "무대장치 워크숍에서는 또 다른 다섯 가지 조건을 탐구하였다.\n\n공간에 설치된 장치의 특성을 관찰하고 해석하며, 신체와 공간의 관계에서 발생하는 긴장과 흐름, 리듬을 움직임으로 표현하였다.",
+       "text_en": "The stage device workshop explored another five conditions.\n\nObserving and interpreting the qualities of devices installed in the space, students expressed in movement the tension, flow and rhythm that arise between body and space."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1o_5IawjgaxU01M4KMUkniQ_c2cXdUJLR/view",
+       "caption": "무대장치 — 대칭과 반사",
+       "caption_en": "Stage device — Symmetry and Reflection",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/11AzTYlHcQrOj8-dRtLY8HJDN5xIFsD6f/view",
+       "caption": "무대장치 — 오름과 내림",
+       "caption_en": "Stage device — Ascending and Descending",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/16hDKE1CxEMc12Q7Pkeh8GGNZ2AA2GhBn/view",
+       "caption": "무대장치 — 중심과 공전",
+       "caption_en": "Stage device — Centre and Orbit",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1WGbGyloJ5Nk_uALhbbH8Bt19Rs8tE240/view",
+       "caption": "무대장치 — 위와 아래",
+       "caption_en": "Stage device — Above and Below",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1PxFOAf5JpI4gWZtoQDsIdJOZEgmiF0jo/view",
+       "caption": "무대장치 — 가림과 드러냄",
+       "caption_en": "Stage device — Hiding and Revealing",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "text",
+       "text": "이 과정에서 장치는 움직임을 보조하는 도구나 무대를 장식하는 오브제를 넘어, 새로운 움직임과 표현을 발견하게 하는 조건이 되었다.",
+       "text_en": "In this process, the devices became more than tools that support movement or objects that decorate a stage. They became conditions for discovering new movement and expression."
+      },
+      {
+       "type": "heading",
+       "text": "서로 다른 표현을 하나의 작품으로",
+       "text_en": "Different forms of expression in a single work"
+      },
+      {
+       "type": "text",
+       "text": "워크숍을 통해 탐구한 조형적 조건을 바탕으로 다섯 팀의 공동 창작 프로젝트를 진행하였다.\n\n대칭과 반사, 확대와 팽창, 중심과 공전, 탄성과 긴장, 오름과 내림이라는 주제에서 출발하여 각 팀은 자신들만의 이야기를 발전시켰다. 장치와 움직임을 디자인하고, 음악을 직접 구성하며, 공간과 조명을 포함한 종합적인 공연 작품으로 발전시켰다.\n\n하나의 정해진 표현을 향해 나아가는 것이 아니라, 만들고 움직이며 발견한 것을 다시 기획에 반영하는 과정의 연속이었다.",
+       "text_en": "Building on the formal conditions explored in the workshops, five teams worked on collaborative pieces.\n\nStarting from the themes of symmetry and reflection, expansion, centre and orbit, elasticity and tension, and ascending and descending, each team developed a story of its own. They designed devices and movement, composed their own music, and developed complete performances that included space and lighting.\n\nRather than moving towards one fixed form of expression, it was a continuous process of feeding what they discovered by making and moving back into the plan."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "공동 창작 과정 사진",
+       "caption_en": "Collaborative process (photos)",
+       "items": [
+        {
+         "src": "images/p005/07_process_09.webp",
+         "alt": "붉은 조명의 촬영 현장과 카메라",
+         "alt_en": "Cameras on a red-lit film set",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p005/07_process_10.webp",
+         "alt": "조명 아래에서 리허설하는 팀",
+         "alt_en": "A team rehearsing under a spotlight",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "HEIC 원본, 웹용 변환."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "공동 창작 과정 영상",
+       "caption_en": "Collaborative process (videos)",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1zDfuuqMbxX_sbqK3TFtS1z_xNPTV1LxA/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1q3ncvCRLt9WBJQ47cL_J0rYLKv02Xxba/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1wA8nITkzJr1aj2HU0ZWWF34pnQLaSS1G/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1DWVHxMU_oc_aKjeOBzhYrvqYGfYdyssD/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1Xvf5inXNIVXu1JHYDo3zize1AWctL2PE/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1SOVVSmZqh4aaQqu74wnLqk8wjIp2tMP0/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1iM_nRC5RaRJu64n6cvp9luh1hejFv_1x/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1LxATghuZQQrI9TmY_xo6mWkhm_8kHc82/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1jboYvU-6n4J9lbX8syRL8WSstSylMTqW/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/16SzafGVwV20paEeXZjQftwVETVX4HxYa/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음. 10개 영상. 지연 로딩."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "함께 만들어 무대에 서다",
+     "heading_en": "Making it together and taking the stage",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "한 학기 동안 진행된 실험은 다섯 팀의 공연 작품으로 완성되었으며, 2025년 6월 10일 서울대학교 중앙도서관에서 열린 결과 발표회를 통해 관객들과 만났다.\n\n움직임과 음악, 장치, 공간이 결합된 작품은 학생들이 서로의 표현에 반응하고 조율하며 만들어낸 공동 창작의 결과였다. 일상의 학습 공간이 하나의 공연 무대로 전환되었고, 학생들은 자신들이 만들어낸 새로운 표현을 관객과 공유하였다.",
+       "text_en": "The semester’s experiments became five performance pieces, presented to an audience on 10 June 2025 at the Seoul National University Central Library.\n\nCombining movement, music, devices and space, the works were the result of collaboration in which students responded to and attuned themselves to one another’s expression. An everyday learning space became a stage, and the students shared the new forms of expression they had made with the audience."
+      },
+      {
+       "type": "heading",
+       "text": "Team 01 — 대칭과 반사",
+       "text_en": "Team 01 — Symmetry and Reflection"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "대칭과 반사 공연 사진",
+       "caption_en": "Symmetry and Reflection, performance",
+       "items": [
+        {
+         "src": "images/p005/08_performance_team01_symmetryreflection_01.webp",
+         "alt": "밴드로 이어진 다섯 명과 대칭으로 투사된 영상",
+         "alt_en": "Five performers linked by bands, with a mirrored projection behind",
+         "w": 2400,
+         "h": 1598
+        },
+        {
+         "src": "images/p005/08_performance_team01_symmetryreflection_02.webp",
+         "alt": "가면을 쓴 두 사람이 사각 틀을 사이에 두고 마주 선 장면",
+         "alt_en": "Two masked performers facing each other through a rectangular frame",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team01_symmetryreflection_03.webp",
+         "alt": "사각 틀을 밀며 움직이는 가면 쓴 공연자들",
+         "alt_en": "Masked performers moving while pushing a rectangular frame",
+         "w": 2400,
+         "h": 1600
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1Wlhko0hakSxjKmZjPb2PsgpcUlhn2lMO/view",
+       "caption": "대칭과 반사 공연 영상",
+       "caption_en": "Symmetry and Reflection, performance film",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "heading",
+       "text": "Team 02 — 확대와 팽창",
+       "text_en": "Team 02 — Expansion"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "확대와 팽창 공연 사진",
+       "caption_en": "Expansion, performance",
+       "items": [
+        {
+         "src": "images/p005/08_performance_team02_expansion_01.webp",
+         "alt": "흰 치마를 입은 공연자들이 눕고 도는 장면",
+         "alt_en": "Performers in white skirts lying down and turning",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team02_expansion_02.webp",
+         "alt": "부풀린 흰 치마를 펼치며 춤추는 공연자들",
+         "alt_en": "Performers dancing as they spread out full white skirts",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team02_expansion_03.webp",
+         "alt": "손을 모으고 팔을 뻗은 공연자들",
+         "alt_en": "Performers joining hands and stretching out their arms",
+         "w": 2400,
+         "h": 1600
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/148PCPbB25x1TAe59_Zllmq2fWBdfgy7I/view",
+       "caption": "확대와 팽창 공연 영상",
+       "caption_en": "Expansion, performance film",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "heading",
+       "text": "Team 03 — 중심과 공전",
+       "text_en": "Team 03 — Centre and Orbit"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "중심과 공전 공연 사진",
+       "caption_en": "Centre and Orbit, performance",
+       "items": [
+        {
+         "src": "images/p005/08_performance_team03_centerorbit_01.webp",
+         "alt": "흰 우산으로 얼굴을 가린 공연자들",
+         "alt_en": "Performers hiding behind white umbrellas",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team03_centerorbit_02.webp",
+         "alt": "우산을 뻗고 한쪽 다리로 도는 공연자들",
+         "alt_en": "Performers turning on one leg with umbrellas held out",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team03_centerorbit_03.webp",
+         "alt": "조명을 받은 우산들",
+         "alt_en": "Umbrellas lit by spotlights",
+         "w": 2400,
+         "h": 1600
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1zdVHpMtLyaSgyfSvi9iF6wy81qN_y3CW/view",
+       "caption": "중심과 공전 공연 영상",
+       "caption_en": "Centre and Orbit, performance film",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "heading",
+       "text": "Team 04 — 탄성과 긴장",
+       "text_en": "Team 04 — Elasticity and Tension"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "탄성과 긴장 공연 사진",
+       "caption_en": "Elasticity and Tension, performance",
+       "items": [
+        {
+         "src": "images/p005/08_performance_team04_elasticitytension_01.webp",
+         "alt": "붉은 밴드를 바닥에 두고 마주 선 공연자들",
+         "alt_en": "Performers facing each other with red bands on the floor",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team04_elasticitytension_02.webp",
+         "alt": "가운데로 모인 붉은 밴드를 당기는 공연자들",
+         "alt_en": "Performers pulling red bands gathered at the centre",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team04_elasticitytension_03.webp",
+         "alt": "흰 천을 맞잡고 움직이는 공연자들",
+         "alt_en": "Performers moving while holding a stretched white cloth",
+         "w": 2400,
+         "h": 1600
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1Qn4zdJBdBwneWjrUaWl2fYNP_sa2eG94/view",
+       "caption": "탄성과 긴장 공연 영상",
+       "caption_en": "Elasticity and Tension, performance film",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "heading",
+       "text": "Team 05 — 오름과 내림",
+       "text_en": "Team 05 — Ascending and Descending"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "오름과 내림 공연 사진",
+       "caption_en": "Ascending and Descending, performance",
+       "items": [
+        {
+         "src": "images/p005/08_performance_team05_ascenddescend_01.webp",
+         "alt": "흰 상자 계단 위로 오르는 두 공연자",
+         "alt_en": "Two performers climbing white box steps",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team05_ascenddescend_02.webp",
+         "alt": "상자 계단 위 베일을 쓴 공연자와 주변의 움직임",
+         "alt_en": "A veiled performer on box steps, with others moving around",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p005/08_performance_team05_ascenddescend_03.webp",
+         "alt": "흰 천을 뒤집어쓰고 계단에 앉은 공연자들",
+         "alt_en": "Performers covered in white cloth sitting on the steps",
+         "w": 2400,
+         "h": 1600
+        }
+       ]
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1B0ZZgXgB70hrPOlQlDa3a3DGGOElDBsN/view",
+       "caption": "오름과 내림 공연 영상",
+       "caption_en": "Ascending and Descending, performance film",
+       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+      },
+      {
+       "type": "text",
+       "text": "수업에 참여한 학생들은 서로 다른 아이디어가 하나로 모이는 과정에서 창의성의 실마리를 발견하고, 정해진 답을 찾기보다 예기치 못한 상황을 수용하며 스스로 작업의 방향을 찾아가는 경험을 이야기하였다.\n\n이 수업에서 무대는 단순히 완성된 결과물을 평가받는 장소가 아니다. 불확실한 과정에서 출발한 탐구를 하나의 작품으로 완수하고, 그것을 다른 사람에게 보여주는 경험의 장이다.\n\n신체조형은 학생들에게 새로운 표현 기술을 가르치는 것을 넘어, 자신이 표현할 수 있다고 생각했던 것의 경계를 다시 탐구하고, 혼자서는 발견하기 어려운 가능성을 다른 사람들과 함께 만들어보는 교육적 실험이다.",
+       "text_en": "Students who took part spoke of finding the beginnings of creativity as different ideas came together, and of accepting the unexpected and finding the direction of their work themselves rather than looking for a set answer.\n\nIn this course, the stage is not simply a place where finished work is assessed. It is a place to carry an inquiry that began in uncertainty through to a finished piece, and to show it to others.\n\nPhysical Graphics is an educational experiment that goes beyond teaching new skills of expression: it asks students to re-examine the limits of what they thought they could express, and to make, together with others, possibilities that are hard to find alone."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p005/09_members_all.webp",
+        "alt": "공연을 마친 수업 구성원 단체 사진",
+        "alt_en": "Group photo of the class after the performance",
+        "w": 2400,
+        "h": 1600,
+        "caption": "수업 참여 구성원",
+        "caption_en": "Everyone who took part in the course"
+       },
+       "note": "학생 공개 동의 확인."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
+   "links": [
+    {
+     "label": "“몸으로 느껴보세요”…연극 같은 수업이 시작됐다",
+     "label_en": "“Feel it with your body”: a class like a play begins (in Korean)",
+     "source": "서울대학교 총동창회",
+     "source_en": "SNU Alumni Association",
+     "type": "Media",
+     "url": "https://www.snua.or.kr/magazine?md=v&seqidx=12607"
+    }
+   ],
+   "credits": [
+    {
+     "role": "담당교수",
+     "role_en": "Professor",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    }
+   ],
+   "cover": {
+    "src": "images/p005/cover.webp",
+    "alt": "흰 천을 맞잡고 움직이는 학생들과 그 뒤에 투사된 영상",
+    "alt_en": "Students moving while holding a stretched white cloth, with their projected film behind them"
+   },
+   "format": "교양 수업",
+   "format_en": "Undergraduate course"
   },
   {
    "id": "learning-env-2025",

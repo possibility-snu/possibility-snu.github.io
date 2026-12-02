@@ -40,6 +40,34 @@ def media_name(fid, names):
     return stem.lower()
 
 
+YT = re.compile(r'https?://(?:www\.)?(?:youtube\.com|youtu\.be)/\S+')
+
+
+def media_urls(cell):
+    """줄바꿈 순서대로 영상 주소. 드라이브는 /view 주소로 정리, 유튜브는 그대로."""
+    out = []
+    for tok in re.split(r'\s+', cell or ''):
+        if YT.match(tok):
+            out.append(tok)
+        else:
+            m = DRIVE_ID.search(tok)
+            if m:
+                out.append(f'https://drive.google.com/file/d/{m.group(1)}/view')
+    return out
+
+
+def media_url(cell, fid):
+    u = media_urls(cell)
+    return u[0] if u else f'https://drive.google.com/file/d/{fid}/view'
+
+
+def video_titles(note, n):
+    """Note의 '영상별 제목: A / B / C.' → [A, B, C]. 없으면 빈 제목."""
+    m = re.search(r'영상별 제목\s*:\s*([^.]+)', note or '')
+    t = [x.strip() for x in m.group(1).split('/')] if m else []
+    return (t + [''] * n)[:n]
+
+
 def rows(ws):
     it = ws.iter_rows(values_only=True)
     head = [str(h or '').strip() for h in next(it)]
@@ -68,7 +96,8 @@ def public(text, where):
 
 def parse_credits(text):
     out = []
-    for line in re.split(r'\n+', text or ''):
+    for line in re.split(r'[\n;]+', text or ''):
+        line = line.strip()
         if '확인 필요' in line and ':' not in line:
             warnings.append(f'Credits: {line.strip()}')
             continue
@@ -137,7 +166,8 @@ def build(xlsx, pid, slug, names):
             p['sections'].append(sec)
         t, lay, content, note = r['Block Type'].lower(), r['Layout'], r['Content'], r['Note']
         ids = drive_ids(r['Media Link'])
-        zoom = any(w in (note + content) for w in ('추출', '다이어그램', '그래프', '도식', '지도', '유형', '확대'))
+        # 확대 보기: Note에 그래픽·도식이라고 적힌 이미지만 (본문 제목의 '확대' 같은 말에 걸리지 않게)
+        zoom = any(w in note for w in ('추출', '다이어그램', '그래프', '도식', '클릭 확대'))
         b = None
         if t == 'heading':
             if not sec['heading'] and not sec['blocks']:
@@ -155,14 +185,19 @@ def build(xlsx, pid, slug, names):
             b = {'type': 'textimage', 'layout': lay, 'text': content, 'text_en': '',
                  'image': image(ids[0], '', zoom) if ids else None}
         elif t == 'video':
+            # 원본 주소만 적는다. 유튜브에 올린 뒤에는 url만 유튜브 주소로 바꾸면 된다.
             fid = ids[0] if ids else ''
             b = {'type': 'video', 'layout': lay or 'Full Width',
-                 'embed': f'https://drive.google.com/file/d/{fid}/preview',
-                 'url': f'https://drive.google.com/file/d/{fid}/view',
-                 'caption': content, 'caption_en': ''}
+                 'url': media_url(r['Media Link'], fid), 'caption': content, 'caption_en': ''}
         elif t == 'video group':
-            b = {'type': 'videogroup', 'layout': lay or 'Equal 2', 'caption': content, 'caption_en': '',
-                 'items': [{'src': img_path(i, 'mp4'), 'poster': img_path(i, 'webp', '_poster'), 'alt': content, 'alt_en': ''} for i in ids]}
+            urls = media_urls(r['Media Link'])
+            titles = video_titles(note, len(urls))
+            loop = '자동' in note and '자동재생 없음' not in note
+            if loop:   # 모션 포스터: 사이트에 올린 mp4를 소리 없이 반복 재생
+                items = [{'src': img_path(i, 'mp4'), 'poster': img_path(i, 'webp', '_poster'), 'alt': content, 'alt_en': ''} for i in ids]
+            else:      # 누르면 재생, 원래 소리 그대로
+                items = [{'url': u, 'caption': tt, 'caption_en': ''} for u, tt in zip(urls, titles)]
+            b = {'type': 'videogroup', 'layout': lay or 'Equal 2', 'caption': content, 'caption_en': '', 'items': items}
         else:
             print(f'! 모르는 Block Type: {r["Block Type"]}', file=sys.stderr)
             continue
@@ -213,11 +248,11 @@ def carry_en(new, old):
                 if bo.get(k):
                     bn[k] = bo[k]
             if bn.get('image') and bo.get('image'):
-                for k in ('alt', 'alt_en', 'caption', 'caption_en', 'zoom'):
+                for k in ('alt', 'alt_en', 'caption', 'caption_en'):
                     if k in bo['image']:
                         bn['image'][k] = bo['image'][k]
             for i_new, i_old in zip(bn.get('items', []), bo.get('items', [])):
-                for k in ('alt', 'alt_en', 'caption', 'caption_en', 'zoom'):
+                for k in ('alt', 'alt_en', 'caption', 'caption_en'):
                     if k in i_old and i_old[k]:
                         i_new[k] = i_old[k]
 

@@ -166,6 +166,61 @@
     return `<figure class="${extraClass}"${style ? ` style="${style}"` : ''}>${pic}${cap ? `<figcaption>${esc(cap)}</figcaption>` : ''}</figure>`;
   }
 
+  /* ---------- 영상: 드라이브·유튜브 공통 ----------
+     자료에는 원본 주소(url)만 적는다. 드라이브 주소를 유튜브 주소로 바꾸면 그대로 유튜브로 재생된다.
+     처음에는 미리보기 그림과 재생 버튼만 그리고(가벼움), 누르면 그 자리에 플레이어를 넣는다. */
+  function videoSource(url) {
+    const u = String(url || '');
+    let m = u.match(/(?:youtu\.be\/|youtube(?:-nocookie)?\.com\/(?:watch\?(?:.*&)?v=|embed\/|shorts\/|live\/))([\w-]{11})/);
+    if (m) {
+      return { kind: 'youtube', id: m[1],
+        embed: `https://www.youtube-nocookie.com/embed/${m[1]}?autoplay=1&rel=0&playsinline=1`,
+        thumb: `https://i.ytimg.com/vi/${m[1]}/hqdefault.jpg`, open: `https://www.youtube.com/watch?v=${m[1]}` };
+    }
+    m = u.match(/drive\.google\.com\/(?:file\/d\/|open\?id=|uc\?id=)([\w-]{20,})/);
+    if (m) {
+      return { kind: 'drive', id: m[1],
+        embed: `https://drive.google.com/file/d/${m[1]}/preview`,
+        thumb: `https://drive.google.com/thumbnail?id=${m[1]}&sz=w1280`, open: `https://drive.google.com/file/d/${m[1]}/view` };
+    }
+    return { kind: 'link', embed: u, thumb: '', open: u };
+  }
+  function clip(v, label) {
+    const src = videoSource(v.url || v.embed);
+    const poster = v.poster ? `${ROOT}${v.poster}` : src.thumb;
+    const ratio = v.ratio ? ` style="aspect-ratio:${esc(String(v.ratio).replace(':', ' / '))}"` : '';
+    return `<div class="clip" data-embed="${esc(src.embed)}" data-kind="${src.kind}"${ratio}${v.ratio ? ' data-fixed="1"' : ''}>
+      ${poster ? `<img src="${esc(poster)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''}
+      <button type="button" class="clip-play" aria-label="${esc(label || '')} ${t('play')}"><span aria-hidden="true">▶</span></button>
+      <a class="clip-open" href="${esc(src.open)}" target="_blank" rel="noopener">${src.kind === 'youtube' ? 'YouTube' : src.kind === 'drive' ? 'Drive' : ''} ↗</a>
+    </div>`;
+  }
+  function initClips(root) {
+    root.querySelectorAll('.clip').forEach((c) => {
+      const img = c.querySelector('img');
+      if (img) {
+        // 미리보기 그림의 비율로 칸을 맞춘다(세로 영상은 세로로). 그림이 없으면 16:9.
+        const fit = () => {
+          if (c.dataset.fixed || !img.naturalWidth) return;
+          const r = img.naturalWidth / img.naturalHeight;
+          c.style.aspectRatio = `${img.naturalWidth} / ${img.naturalHeight}`;
+          c.style.setProperty('--r', r.toFixed(4));
+          c.classList.toggle('tall', r < 1);
+        };
+        img.complete ? fit() : img.addEventListener('load', fit);
+        img.addEventListener('error', () => img.remove());
+      }
+      c.querySelector('.clip-play').addEventListener('click', () => {
+        // 다른 영상이 재생 중이면 멈춘다(그림으로 되돌림) — 한 번에 하나씩
+        root.querySelectorAll('.clip.on').forEach((o) => { if (o !== c) reset(o); });
+        c.dataset.html = c.dataset.html || c.innerHTML;
+        c.classList.add('on');
+        c.innerHTML = `<iframe src="${c.dataset.embed}" title="video" allow="autoplay; fullscreen; encrypted-media; picture-in-picture" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
+      });
+    });
+    function reset(o) { o.classList.remove('on'); o.innerHTML = o.dataset.html; initClips(o.parentElement); }
+  }
+
   function block(b) {
     const L = esc(b.layout || '');
     switch (b.type) {
@@ -193,21 +248,32 @@
           ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
       }
       case 'video': {
-        // 누르면 재생. 자동재생 없음. src(사이트 안 파일) 또는 embed(드라이브 플레이어)
+        // 누르면 재생. 자동재생 없음. 로컬 mp4(src) 또는 드라이브·유튜브 주소(url)
         const cap = pick(b, 'caption');
-        const player = b.src
-          ? `<video src="${ROOT}${esc(b.src)}" ${b.poster ? `poster="${ROOT}${esc(b.poster)}"` : ''} controls playsinline preload="metadata"></video>`
-          : `<iframe src="${esc(b.embed)}" title="${esc(cap)}" loading="lazy" allow="fullscreen; encrypted-media; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe>`;
-        return `<div class="b-video" data-layout="${L || 'Full Width'}">
-          <div class="frame">${player}</div>
-          <p class="b-cap"><span>${esc(cap)}</span>${b.url ? ` <a href="${esc(b.url)}" target="_blank" rel="noopener">${t('videoAlt')} ↗</a>` : ''}</p></div>`;
+        if (b.src) {
+          return `<div class="b-video" data-layout="${L || 'Full Width'}">
+            <div class="frame"><video src="${ROOT}${esc(b.src)}" ${b.poster ? `poster="${ROOT}${esc(b.poster)}"` : ''} controls playsinline preload="none"></video></div>
+            ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
+        }
+        return `<div class="b-video" data-layout="${L || 'Full Width'}">${clip(b, cap)}
+          ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
       }
       case 'videogroup': {
-        // 모션 포스터처럼 짧은 영상 묶음: 소리 없이 자동·반복 재생, 각 영상에 재생/정지 버튼.
-        // 움직임 줄이기 설정이면 자동재생하지 않는다(initMotion 참고).
         const cap = pick(b, 'caption');
+        const items = b.items || [];
+        // 주소(url)가 있는 영상: 누르면 재생, 소리 그대로. 한 영상씩 따로 재생된다.
+        if (items.some((v) => v.url)) {
+          return `<div class="b-group b-clips">
+            <div class="grid" data-layout="${L || 'Equal 2'}" data-count="${items.length}">${items.map((v) => {
+              const c = pick(v, 'caption');
+              return `<figure>${clip(v, c || cap)}${c ? `<figcaption>${esc(c)}</figcaption>` : ''}</figure>`;
+            }).join('')}</div>
+            ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
+        }
+        // 사이트에 올린 짧은 영상(모션 포스터): 소리 없이 자동·반복 재생, 재생/정지 버튼.
+        // 움직임 줄이기 설정이면 자동재생하지 않는다(initMotion 참고).
         return `<div class="b-group b-videogroup">
-          <div class="grid" data-layout="${L || 'Equal 2'}" data-count="${(b.items || []).length}">${(b.items || []).map((v) => `
+          <div class="grid" data-layout="${L || 'Equal 2'}" data-count="${items.length}">${items.map((v) => `
             <figure class="motion">
               <video src="${ROOT}${esc(v.src)}" ${v.poster ? `poster="${ROOT}${esc(v.poster)}"` : ''} muted loop playsinline preload="metadata" aria-label="${esc(pick(v, 'alt'))}"></video>
               <button type="button" class="motion-toggle" aria-pressed="false">${t('pause')}</button>
@@ -390,6 +456,7 @@
     dlg.addEventListener('click', (e) => { if (e.target === dlg) dlg.close(); });
     initMotion(box);
     initCover(box);
+    initClips(box);
     layoutRows(box);
     narrow.addEventListener('change', () => layoutRows(box));
   }
