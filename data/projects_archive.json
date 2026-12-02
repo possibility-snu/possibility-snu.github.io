@@ -1,0 +1,278 @@
+{
+ "note": "2026-12-02 최종 22개에서 빠진 작업의 예전 초안. 사이트에서 읽지 않는다.",
+ "projects": [
+  {
+   "id": "disco-doughnut-2025",
+   "visible": false,
+   "year": 2025,
+   "title": "DISCO on the Doughnut Workshop",
+   "title_en": "",
+   "areas": [
+    "social"
+   ],
+   "format": "워크숍",
+   "format_en": "Workshop",
+   "partners": "",
+   "partners_en": "",
+   "summary": "사회문제와 환경문제를 동시에 해결하는 접근은 기업 임직원들에게 어려운 과제다. 도넛워크숍을 기업의 관점에서 구성하면 리더들이 기업의 문제를 전체적으로 조망하고, 아이디어의 현실성을 떠나 책임 있는 입장에서 기업 전체를 바라보는 안목을 갖게 된다.",
+   "summary_en": "Tackling social and environmental problems at once is too hard for company employees. Framed from the company’s perspective, the Doughnut Workshop lets leaders survey the company’s problems as a whole and, beyond the feasibility of ideas, see the entire company from a position of responsibility.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "speculative-brand-2025",
+   "visible": false,
+   "year": 2025,
+   "title": "Purpose-driven Brand / Speculative Brand",
+   "title_en": "",
+   "areas": [
+    "education"
+   ],
+   "format": "학부 수업",
+   "format_en": "Undergraduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "브랜드 디자인은 현실적인 목표와 현실 문제해결의 세부전공이다. 미래로 설정한 브랜드디자인은 세계관과 디자인 컨셉을 자유롭게 하고, 브랜드를 매체로 활용하는 조건이 되어 더 높은 창의성을 기대할 수 있다.",
+   "summary_en": "Brand design is a discipline of realistic goals and real-world problem solving. Setting brand design in the future frees up world-building and concepts, and turns the brand into a medium, inviting greater creativity.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "doughnut-explorers-2025",
+   "visible": false,
+   "year": 2025,
+   "title": "도넛탐험대",
+   "title_en": "Doughnut Explorers",
+   "areas": [
+    "social",
+    "education"
+   ],
+   "format": "워크숍",
+   "format_en": "Workshop",
+   "partners": "",
+   "partners_en": "",
+   "summary": "사회문제와 환경문제를 동시에 해결하는 접근은 어린이들에게 어려운 과제다. 도넛워크숍을 어린이 눈높이에 맞추고 상상력과 만드는 재미로 이끌어 가면, 어린이의 열린 사고는 어른 이상의 문제해결능력을 발휘한다.",
+   "summary_en": "Tackling social and environmental problems at once is too hard for children. Pitched at children’s level and led by imagination and the fun of making, the Doughnut Workshop lets children’s open thinking solve problems beyond what adults expect.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "learning-env-2025",
+   "visible": false,
+   "year": 2025,
+   "title": "혁신적 학습환경",
+   "title_en": "Innovative Learning Environments",
+   "areas": [
+    "education"
+   ],
+   "format": "베리타스 수업",
+   "format_en": "Veritas course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "디자인씽킹은 디자이너들에게 필요한 리서치 방법이자 사고 프로세스다. 디자인씽킹이 전공을 떠나 공감, 협업, 프로토타이핑과 검증이라는 사고과정의 학습으로 교양수업이 될 때 신입생들에게 교육효과가 기대된다.",
+   "summary_en": "Design thinking is a research and thinking process for designers. Taught beyond the major as a way of thinking, through empathy, collaboration, prototyping and testing, design thinking can work as general education for first-year students.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "sustainable-snu-2024",
+   "visible": false,
+   "year": 2024,
+   "title": "Sustainable SNU: 지속가능한 서울대학교를 위한 우리의 제안",
+   "title_en": "Sustainable SNU: Our proposals for a sustainable campus",
+   "areas": [
+    "education",
+    "social"
+   ],
+   "format": "베리타스 수업",
+   "format_en": "Veritas course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "디자인씽킹은 디자이너들에게 필요한 리서치 방법이자 사고 프로세스다. 디자인씽킹이 전공을 떠나 공감, 협업, 프로토타이핑과 검증이라는 사고과정의 학습으로 교양수업이 될 때 신입생들에게 교육효과가 기대된다.",
+   "summary_en": "Design thinking is a research and thinking process for designers. Taught beyond the major as a way of thinking, through empathy, collaboration, prototyping and testing, design thinking can work as general education for first-year students.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "music-form-2022",
+   "visible": false,
+   "year": 2022,
+   "title": "Factfulness / Music / Future",
+   "title_en": "",
+   "areas": [
+    "education"
+   ],
+   "format": "학부 수업",
+   "format_en": "Undergraduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "디자인과의 기초조형교육은 시각에 기반한다. 음악을 조형적으로 다루어 보는 경험은 조형의 범주를 넓히고, 이 과정이 창의성을 높인다.",
+   "summary_en": "Foundation design education is based on the visual. Treating music as form widens what form can be, and the process raises creativity.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "new-plastic-2022",
+   "visible": false,
+   "year": 2022,
+   "title": "Material Design / New Plastic",
+   "title_en": "",
+   "areas": [
+    "circular"
+   ],
+   "format": "대학원 수업",
+   "format_en": "Graduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "디자이너는 친환경소재를 선택하는 입장이지, 만드는 것은 어렵다. 디자이너가 스스로 필요한 소재를 만들어 보는 과정에서 새로운 가능성이 발견되고, 기존 소재개발에서는 접근할 수 없던 새로운 소재개발도 가능해진다.",
+   "summary_en": "Designers choose eco materials; making them is out of reach. When designers make the materials they need, new possibilities appear, even materials that conventional material development would not reach.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "gwanak-3-2022",
+   "visible": false,
+   "year": 2022,
+   "title": "관악구 소셜디자인 프로젝트 #3",
+   "title_en": "Gwanak Social Design Project #3",
+   "areas": [
+    "social"
+   ],
+   "format": "학부 수업",
+   "format_en": "Undergraduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "지역사회는 대학과의 소셜디자인 협업에 냉소적이고, 효과도 미미할 것이다. 파트너와의 유대가 높아질수록 결과의 실질적인 효과가 커진다.",
+   "summary_en": "Local communities are cynical about university collaborations, and the impact will be small. The stronger the bond with partners, the greater the real impact.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "circular-packaging-2021",
+   "visible": false,
+   "year": 2021,
+   "title": "Circular Packaging",
+   "title_en": "",
+   "areas": [
+    "circular"
+   ],
+   "format": "대학원 수업",
+   "format_en": "Graduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "특정 제품의 과대포장은 심각하지만, 소비자들이 기업을 변화시키기는 힘들다. 불만을 제기하는 것을 넘어 디자이너가 대안을 만들어 먼저 제안하면 설득력을 높일 수 있다. 유연한 마이크로 시위가 될 수 있다.",
+   "summary_en": "Overpackaging is serious, but consumers can hardly change companies. Going beyond complaints, designers can build alternatives and propose them first. It becomes a more persuasive, flexible micro-protest.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "gwanak-2-2021",
+   "visible": false,
+   "year": 2021,
+   "title": "관악구 소셜디자인 프로젝트 #2",
+   "title_en": "Gwanak Social Design Project #2",
+   "areas": [
+    "social"
+   ],
+   "format": "학부 수업",
+   "format_en": "Undergraduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "지역사회는 대학과의 소셜디자인 협업에 냉소적이고, 효과도 미미할 것이다. 특정 주제에 대한 해결 방법을 찾고 매뉴얼로 만드는 것은 지역사회에서 높은 가치를 지닌다.",
+   "summary_en": "Local communities are cynical about university collaborations, and the impact will be small. Finding solutions to a specific issue and turning them into manuals is highly valued by the community.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "climate-game-2021",
+   "visible": false,
+   "year": 2021,
+   "title": "방구를 참아라 / 노인과 바다플라스틱",
+   "title_en": "Hold Your Fart / The Old Man and the Sea Plastic",
+   "areas": [
+    "social",
+    "circular"
+   ],
+   "format": "산학연구",
+   "format_en": "Industry–academic research",
+   "partners": "한국문화예술위원회(아르코)",
+   "partners_en": "Arts Council Korea (ARKO)",
+   "summary": "환경을 주제로 한 캠페인은 계도적이고 이미 스트레스 요인이 되어, 시민들의 관심을 받기 어렵다. 중독성 있고 위트 있는 게임으로 환경 이슈를 다루면 즐거운 각성이 가능하다.",
+   "summary_en": "Environmental campaigns are preachy, already a source of stress, and struggle to get attention. Addictive, witty games about environmental issues make a joyful awakening possible.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "plastic-zero-2020",
+   "visible": false,
+   "year": 2020,
+   "title": "Plastic Zero / Action Research",
+   "title_en": "",
+   "areas": [
+    "circular"
+   ],
+   "format": "대학원 수업",
+   "format_en": "Graduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "",
+   "summary_en": "",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "gwanak-1-2020",
+   "visible": false,
+   "year": 2020,
+   "title": "관악구 소셜디자인 프로젝트 #1",
+   "title_en": "Gwanak Social Design Project #1",
+   "areas": [
+    "social"
+   ],
+   "format": "학부 수업",
+   "format_en": "Undergraduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "지역사회는 대학과의 소셜디자인 협업에 냉소적이다. 지역이 꼭 필요로 하는 사업을 발굴하고, 파트너십을 통해 책임 있는 프로젝트로 만들고, 1회성 협업이 아니도록 정례화했다.",
+   "summary_en": "Local communities are cynical about social design collaborations with universities. We found projects the community truly needed, made them accountable through partnerships, and made the collaboration a regular one rather than a one-off.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "behind-eco-2019",
+   "visible": false,
+   "year": 2019,
+   "title": "Behind Eco Design / Investigative Research",
+   "title_en": "",
+   "areas": [
+    "circular"
+   ],
+   "format": "대학원 수업",
+   "format_en": "Graduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "친환경디자인은 옳고 반드시 따라야 한다. 탐사적 리서치 결과 잘못된 속설들이 존재했고, 디자이너는 정보를 검증하고 정확한 정보를 생성할 수 있다.",
+   "summary_en": "Eco design is right and must be followed. Investigative research revealed false beliefs. Designers can verify information and produce accurate information themselves.",
+   "images": [],
+   "links": []
+  },
+  {
+   "id": "changsin-purme-2019",
+   "visible": false,
+   "year": 2019,
+   "title": "창신아지트 / 푸르메농장",
+   "title_en": "Changsin Agit / Purme Farm",
+   "areas": [
+    "social"
+   ],
+   "format": "학부 수업",
+   "format_en": "Undergraduate course",
+   "partners": "",
+   "partners_en": "",
+   "summary": "100% 현실 소셜디자인을 수업 안으로 가져오는 것은 어렵다. 학교 밖 교실이 가능해지도록 교내 지원사업을 찾고, 사전에 파트너십을 구축하고 그들이 수업에 참여하도록 했다.",
+   "summary_en": "Bringing fully real social design into a class is hard. We found campus funding to make a classroom outside the school possible, built partnerships in advance, and brought the partners into the class.",
+   "images": [],
+   "links": []
+  }
+ ]
+}

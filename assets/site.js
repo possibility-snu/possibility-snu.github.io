@@ -63,6 +63,11 @@
     return cache[name];
   }
 
+  // 연도: 단일 연도는 2025, 여러 해는 2019–2022. start_year/end_year가 없으면 year 하나.
+  const yStart = (p) => Number(p.start_year || p.year);
+  const yEnd = (p) => Number(p.end_year || p.year);
+  const yearsText = (p) => (yStart(p) === yEnd(p) ? String(yEnd(p)) : `${yStart(p)}–${yEnd(p)}`);
+  const inYear = (p, y) => y >= yStart(p) && y <= yEnd(p);   // 진행한 모든 해에서 검색된다
   const areasText = (p) => (p.areas || []).map((k) => AREA_LABEL[k]).join(' · ');
 
   /* ---------- 작업 목록 (첫 화면) ---------- */
@@ -72,11 +77,14 @@
     if (!list) return;
     const [{ projects: all }, { series: allSeries }] = await Promise.all([getData('projects'), getData('series')]);
     // 목록에는 36개 전부 보인다. 공개 전 작업은 흐리게, 링크 없이.
-    const projects = all;
+    // 기본 정렬: 종료 연도 내림차순, 같으면 자료 파일 순서
+    const projects = all.map((p, i) => [p, i]).sort((a, b) => yEnd(b[0]) - yEnd(a[0]) || a[1] - b[1]).map((x) => x[0]);
     const byId = Object.fromEntries(projects.map((p) => [p.id, p]));
     const series = allSeries.map((s) => ({ ...s, items: s.projects.map((id) => byId[id]).filter(Boolean) }))
       .filter((s) => s.items.length);
-    const years = [...new Set(projects.map((p) => p.year))].sort((a, b) => b - a);
+    const years = [...new Set(projects.flatMap((p) => {
+      const ys = []; for (let y = yStart(p); y <= yEnd(p); y++) ys.push(y); return ys;
+    }))].sort((a, b) => b - a);
 
     const params = new URLSearchParams(location.search);
     const state = {
@@ -108,7 +116,7 @@
 
     const row = (p) => {
       const inner = `
-        <span class="row-year">${esc(p.year)}</span>
+        <span class="row-year">${esc(yearsText(p))}</span>
         <span class="row-title">${esc(pick(p, 'title'))}</span>
         <span class="row-meta">${esc(areasText(p))}</span>`;
       if (p.visible) return `<li><a class="row" href="project.html?id=${encodeURIComponent(p.id)}${draftQ}">${inner}</a></li>`;
@@ -132,7 +140,7 @@
       }
       list.classList.remove('series-list');
       const rows = projects.filter((p) =>
-        (!state.area || (p.areas || []).includes(state.area)) && (!state.year || p.year === state.year));
+        (!state.area || (p.areas || []).includes(state.area)) && (!state.year || inYear(p, state.year)));
       list.innerHTML = rows.length ? rows.map(row).join('') : `<li class="empty">${t('empty')}</li>`;
     }
 
@@ -391,7 +399,11 @@
 
     const title = pick(p, 'title');
     document.title = `${title} · ${EN ? 'Third Possibility' : '제3의 가능성'}`;
-    const metaLine = [pick(p, 'period') || p.year, areasText(p)].filter(Boolean).map(esc).join('&ensp;/&ensp;');
+    // 연도는 YYYY 또는 YYYY–YYYY. 기간 원문(Period)이 더 자세하면 괄호로 덧붙인다.
+    const per = pick(p, 'period');
+    const yt = yearsText(p);
+    const when = per && per.replace(/\s/g, '') !== yt ? `${yt} (${per})` : yt;
+    const metaLine = [when, areasText(p)].filter(Boolean).map(esc).join('&ensp;/&ensp;');
     const partners = pick(p, 'partners');
 
     const sections = (p.sections || []).map((s, i) => `
@@ -427,7 +439,7 @@
     const rel = (p.related || []).map((r) => projects.find((x) => x.id === r)).filter(shown);
     const relHtml = rel.length ? `<section class="tail"><p class="label">${t('related')}</p>
       <ul class="rows">${rel.map((r) => `<li><a href="project.html?id=${encodeURIComponent(r.id)}${draftQ}">
-        <small>${esc(r.year)}</small><span>${esc(pick(r, 'title'))}</span><i aria-hidden="true">→</i></a></li>`).join('')}</ul></section>` : '';
+        <small>${esc(yearsText(r))}</small><span>${esc(pick(r, 'title'))}</span><i aria-hidden="true">→</i></a></li>`).join('')}</ul></section>` : '';
 
     const nav = (p.sections || []).length ? `<nav class="p-nav" aria-label="Sections">${(p.sections || []).map((s, i) =>
       `<a href="#${esc(s.key)}">${String(i + 1).padStart(2, '0')} ${t(s.key)}</a>`).join('')}${ka.length ? `<a href="#knowledge">${t('knowledge')}</a>` : ''}</nav>` : '';

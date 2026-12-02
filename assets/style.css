@@ -80,7 +80,7 @@ a.row:hover { background: var(--hover); text-decoration: none; }
 .series-sum { color: var(--ink-2); margin: 4px 0 14px; max-width: var(--measure); }
 .series .list { margin-bottom: 0; }
 @media (max-width: 640px) {
-  .row { grid-template-columns: 4.5rem minmax(0, 1fr); }
+  .row { grid-template-columns: 5.6rem minmax(0, 1fr); }
   .row-meta { grid-column: 2; text-align: left; margin-top: -10px; }
 }
 

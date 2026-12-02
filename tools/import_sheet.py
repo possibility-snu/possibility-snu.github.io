@@ -143,6 +143,9 @@ def build(xlsx, pid, slug, names):
     p = {
         'id': slug, 'pid': pid, 'visible': False,
         'year': int(year.group(0)) if year else None,
+        # Archive 11부터 Index L·M열: Start Year / End Year (단일 연도는 같은 값)
+        'start_year': int(ix['Start Year']) if ix.get('Start Year') else (int(year.group(0)) if year else None),
+        'end_year': int(ix['End Year']) if ix.get('End Year') else (int(year.group(0)) if year else None),
         'period': ix.get('Period', ''), 'period_en': '',
         'title': ix.get('Title', ''), 'title_en': '',
         'subtitle': ix.get('Subtitle', ''), 'subtitle_en': '',
@@ -270,8 +273,11 @@ def main():
     data = json.load(open(pj, encoding='utf-8'))
     old = next((x for x in data['projects'] if x['id'] == a.slug), None)
     carry_en(p, old)
+    p['year'] = p.get('end_year') or p['year']
     if old:
         p['visible'] = old.get('visible', False)
+        for k in ('period', 'period_en'):   # 사이트에서 다듬은 기간 표기는 지킨다
+            if old.get(k): p[k] = old[k]
         # 사이트에서 빼기로 한 미디어(드라이브 ID)는 엑셀에 남아 있어도 다시 넣지 않는다
         if old.get('cover', {}).get('video') or old.get('cover', {}).get('embed'):   # 대표 영상은 사이트에서 정한 값을 지킨다
             p['cover'] = old['cover']
