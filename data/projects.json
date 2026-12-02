@@ -1011,44 +1011,38 @@
        "text_en": "The stage device workshop explored another five conditions.\n\nObserving and interpreting the qualities of devices installed in the space, students expressed in movement the tension, flow and rhythm that arise between body and space."
       },
       {
-       "type": "video",
-       "layout": "Full Width",
-       "url": "https://drive.google.com/file/d/1o_5IawjgaxU01M4KMUkniQ_c2cXdUJLR/view",
-       "caption": "무대장치 — 대칭과 반사",
-       "caption_en": "Stage device — Symmetry and Reflection",
-       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
-      },
-      {
-       "type": "video",
-       "layout": "Full Width",
-       "url": "https://drive.google.com/file/d/11AzTYlHcQrOj8-dRtLY8HJDN5xIFsD6f/view",
-       "caption": "무대장치 — 오름과 내림",
-       "caption_en": "Stage device — Ascending and Descending",
-       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
-      },
-      {
-       "type": "video",
-       "layout": "Full Width",
-       "url": "https://drive.google.com/file/d/16hDKE1CxEMc12Q7Pkeh8GGNZ2AA2GhBn/view",
-       "caption": "무대장치 — 중심과 공전",
-       "caption_en": "Stage device — Centre and Orbit",
-       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
-      },
-      {
-       "type": "video",
-       "layout": "Full Width",
-       "url": "https://drive.google.com/file/d/1WGbGyloJ5Nk_uALhbbH8Bt19Rs8tE240/view",
-       "caption": "무대장치 — 위와 아래",
-       "caption_en": "Stage device — Above and Below",
-       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
-      },
-      {
-       "type": "video",
-       "layout": "Full Width",
-       "url": "https://drive.google.com/file/d/1PxFOAf5JpI4gWZtoQDsIdJOZEgmiF0jo/view",
-       "caption": "무대장치 — 가림과 드러냄",
-       "caption_en": "Stage device — Hiding and Revealing",
-       "note": "Drive 원본 보존, YouTube 게시 후 링크 교체. 클릭 재생, 자동재생 없음."
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "무대장치",
+       "caption_en": "Stage devices",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1o_5IawjgaxU01M4KMUkniQ_c2cXdUJLR/view",
+         "caption": "대칭과 반사",
+         "caption_en": "Symmetry and Reflection"
+        },
+        {
+         "url": "https://drive.google.com/file/d/11AzTYlHcQrOj8-dRtLY8HJDN5xIFsD6f/view",
+         "caption": "오름과 내림",
+         "caption_en": "Ascending and Descending"
+        },
+        {
+         "url": "https://drive.google.com/file/d/16hDKE1CxEMc12Q7Pkeh8GGNZ2AA2GhBn/view",
+         "caption": "중심과 공전",
+         "caption_en": "Centre and Orbit"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1WGbGyloJ5Nk_uALhbbH8Bt19Rs8tE240/view",
+         "caption": "위와 아래",
+         "caption_en": "Above and Below"
+        },
+        {
+         "url": "https://drive.google.com/file/d/1PxFOAf5JpI4gWZtoQDsIdJOZEgmiF0jo/view",
+         "caption": "가림과 드러냄",
+         "caption_en": "Hiding and Revealing"
+        }
+       ],
+       "note": "2026-12-02 사이트에서 무대장치 Video 5개를 Video Group(Equal 2)으로 묶음. 엑셀도 같이 바꿀 것."
       },
       {
        "type": "text",
@@ -1376,7 +1370,7 @@
       },
       {
        "type": "image",
-       "layout": "Large",
+       "layout": "Small",
        "image": {
         "src": "images/p005/09_members_all.webp",
         "alt": "공연을 마친 수업 구성원 단체 사진",
@@ -1386,7 +1380,7 @@
         "caption": "수업 참여 구성원",
         "caption_en": "Everyone who took part in the course"
        },
-       "note": "학생 공개 동의 확인."
+       "note": "학생 공개 동의 확인. / 2026-12-02 Small로 변경"
       }
      ]
     }

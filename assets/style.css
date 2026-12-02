@@ -154,7 +154,7 @@ figcaption, .b-cap { font-size: 12px; color: var(--ink-2); line-height: 1.5; mar
 .lb-close { display: block; margin: 0 0 10px auto; padding: 6px 14px; border: 1px solid var(--hair); background: var(--paper); font: inherit; font-size: 13px; cursor: pointer; }
 
 /* 영상 */
-.b-video { margin: 48px 0 8px; }
+.b-video { margin: 48px 0 44px; }
 .b-video[data-layout="Large"] { width: 80%; }
 .b-video[data-layout="Standard"] { width: 60%; }
 .b-video .frame { aspect-ratio: 16 / 9; background: #171717; }
