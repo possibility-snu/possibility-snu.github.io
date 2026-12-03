@@ -245,6 +245,7 @@
   }
 
   function block(b) {
+    if (b.hidden) return '';   // 공개 승인 전 블록
     const L = esc(b.layout || '');
     switch (b.type) {
       case 'heading':
@@ -380,7 +381,7 @@
     return `<div class="p-cover p-cover-video">
       <video src="${ROOT}${esc(c.video)}" ${c.poster ? `poster="${ROOT}${esc(c.poster)}"` : ''} muted loop playsinline preload="auto" aria-label="${esc(pick(c, 'alt'))}"></video>
       <div class="cover-ctrl">
-        <button type="button" data-act="sound" aria-pressed="false">${t('soundOn')}</button>
+        ${c.muted ? '' : `<button type="button" data-act="sound" aria-pressed="false">${t('soundOn')}</button>`}
         <button type="button" data-act="play">${t('pause')}</button>
         ${c.url ? `<a href="${esc(c.url)}" target="_blank" rel="noopener">${t('fullVideo')} ↗</a>` : ''}
       </div></div>`;
@@ -390,7 +391,7 @@
     const box = root.querySelector('.p-cover-video');
     if (!box) return;
     const v = box.querySelector('video');
-    const bSound = box.querySelector('[data-act="sound"]');
+    const bSound = box.querySelector('[data-act="sound"]') || document.createElement('button');
     const bPlay = box.querySelector('[data-act="play"]');
     const sync = () => {
       bPlay.textContent = v.paused ? t('play') : t('pause');

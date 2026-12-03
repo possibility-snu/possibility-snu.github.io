@@ -2118,26 +2118,516 @@
   },
   {
    "id": "graphic-fashion-2019",
+   "pid": "P010",
    "visible": false,
    "year": 2019,
+   "start_year": 2019,
+   "end_year": 2019,
+   "period": "2019",
+   "period_en": "",
    "title": "Graphic Fashion in 창신동",
    "title_en": "Graphic Fashion in Changsin-dong",
+   "subtitle": "서울대학교 대학원 디자인스튜디오 41 × 쉐어원 창신",
+   "subtitle_en": "SNU Graduate Design Studio 41 × Share One Changsin",
    "areas": [
     "social",
     "education"
    ],
-   "format": "대학원 수업",
-   "format_en": "Graduate course",
-   "partners": "",
-   "partners_en": "",
-   "summary": "수업이 상업화되는 것은 어렵다. 수업의 결과물을 상업화하는 것을 목표로 정하고, 수업 안에서 생산자–디자이너–학교의 3자 계약관계를 구성했다.",
-   "summary_en": "A class can’t become a commercial venture. We set commercialization as the class goal and built a three-way contract between makers, designers and the school inside the class.",
-   "images": [],
-   "links": [],
-   "pid": "P010",
-   "start_year": 2019,
-   "end_year": 2019,
-   "period": "2019"
+   "partners": "쉐어원 창신(어반하이브리드)",
+   "partners_en": "Share One Changsin (Urban Hybrid)",
+   "summary": "쇠퇴해가는 창신동 봉제산업의 새로운 가능성을 탐구한 디자인 프로젝트. 지역 제작자와 디자이너가 서로의 전문성을 공유하는 수평적인 협업 관계를 구축하고, 공동 창작에서 제품 개발, 브랜드 론칭, 판매와 수익 분배에 이르는 전 과정을 실험하였다. 이를 통해 지역의 소규모 제조 인프라를 기반으로 하는 새로운 생산 생태계의 가능성을 탐색하였다.",
+   "summary_en": "A design project that explored new possibilities for Changsin-dong's declining garment industry. Local makers and designers built a horizontal working relationship in which each shared their expertise, and tested the whole process together: co-creation, product development, launching a brand, selling, and sharing the revenue. Through this, we explored the possibility of a new production ecosystem built on the area's small-scale manufacturing infrastructure.",
+   "status": "원고·미디어 연결 / Cover 정지 프레임·계약서 공개·Credits 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "쇠퇴하는 산업, 여전히 남아 있는 기술",
+     "heading_en": "A declining industry, skills that remain",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "창신동은 한국의 의류 제조산업을 이끌어 온 대표적인 봉제산업 밀집 지역이다. 산업구조의 변화와 생산시설의 해외 이전으로 지역의 산업은 점차 쇠퇴하고 있었지만, 오랜 경험을 통해 축적된 뛰어난 기술력을 가진 제작자들은 여전히 그곳에 존재하고 있었다.\n\n이들의 기술을 단순히 보존해야 할 전통산업의 자산이 아니라, 변화하는 시대에 새로운 가치를 만들어낼 수 있는 자원으로 바라보았다. 획일적인 제품을 대량으로 생산하는 방식에서 벗어나 다양하고 개성 있는 제품을 소량으로 생산하는 방식이 중요해진다면, 창신동의 소규모 생산 인프라는 오히려 경쟁력 있는 산업적 조건이 될 수 있지 않을까?\n\n이러한 문제의식에서 출발하여 그래픽디자이너와 지역의 봉제 제작자가 함께 새로운 제품을 개발하고, 지역 제조산업의 또 다른 가능성을 탐구하는 프로젝트를 기획하였다.",
+       "text_en": "Changsin-dong is one of the best-known clusters of the garment-sewing industry that has driven Korea's clothing manufacturing. With changes in the industry and production moving overseas, its industry had been in steady decline, yet makers with outstanding skills built up over long experience were still there.\n\nWe saw their skills not as an asset of a traditional industry to be preserved, but as a resource that could create new value in a changing time. If making diverse, distinctive products in small quantities becomes more important than mass-producing uniform ones, could Changsin-dong's small-scale production infrastructure in fact become a competitive industrial condition?\n\nStarting from this question, we planned a project in which graphic designers and local sewing makers developed new products together and explored other possibilities for local manufacturing."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "창신동 지역 및 봉제산업",
+       "caption_en": "Changsin-dong and its sewing industry",
+       "items": [
+        {
+         "src": "images/p010/01_local_01.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/01_local_02.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/01_local_03.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "디자이너와 제작자가 하나의 팀이 되다",
+     "heading_en": "Designers and makers become one team",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "서울대학교 대학원 디자인스튜디오 41은 지역산업 혁신 플랫폼인 쉐어원 창신과 협력하여 9명의 학생 디자이너와 5명의 지역 제작자가 함께하는 공동 창작 프로젝트를 진행하였다.\n\n일반적인 디자인과 생산의 관계에서는 디자이너가 완성한 디자인을 제작자에게 전달하고, 제작자는 이를 구현하는 역할을 맡는다. 이번 프로젝트에서는 이러한 일방적인 관계에서 벗어나 기획 단계부터 제품의 완성까지 서로의 전문성을 공유하며 하나의 팀으로 작업하는 방식을 시도하였다.\n\n디자이너는 제작자의 기술과 소재에 대한 이해를 통해 새로운 표현의 가능성을 발견하고, 제작자는 디자이너와의 실험을 통해 자신의 기술이 기존 산업의 영역을 넘어 확장될 수 있는 가능성을 경험하였다.",
+       "text_en": "SNU Graduate Design Studio 41 worked with Share One Changsin, a platform for innovation in local industry, on a co-creation project bringing together nine student designers and five local makers.\n\nIn the usual relationship between design and production, the designer hands a finished design to the maker, who carries it out. In this project we stepped away from that one-way relationship and tried working as one team, sharing each other's expertise from planning through to the finished product.\n\nDesigners found new possibilities for expression by understanding the makers' skills and materials, and makers experienced, through experiments with designers, how their skills could extend beyond the boundaries of the existing industry."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "협업 과정",
+       "caption_en": "The collaborative process",
+       "items": [
+        {
+         "src": "images/p010/02_collaboration_01.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/02_collaboration_02.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/02_collaboration_03.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/02_collaboration_04.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/02_collaboration_05.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/02_collaboration_06.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "협업의 조건을 디자인하다",
+       "text_en": "Designing the terms of collaboration"
+      },
+      {
+       "type": "text",
+       "text": "수평적인 협업 관계가 공동 창작의 과정에서만 머무르지 않도록 제도적인 조건도 함께 설계하였다. 디자이너와 제작자는 공동으로 개발한 결과물의 저작권과 판매 수익을 공유하는 계약을 체결하였다.\n\n디자인과 제작에 참여하는 각자의 역할과 기여를 인정하고, 함께 만들어낸 가치가 공정하게 분배되는 협업 모델을 실험한 것이다.",
+       "text_en": "So that the horizontal relationship would not end with the co-creation process, we also designed its institutional conditions. Designers and makers signed agreements to share the copyright and sales revenue of the products they developed together.\n\nIt was an experiment in a model of collaboration that recognises each person's role and contribution to design and making, and distributes the value created together fairly."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p010/03_agreement.webp",
+        "alt": "협업 계약서",
+        "alt_en": "",
+        "caption": "협업 계약서",
+        "caption_en": "Collaboration agreement",
+        "zoom": true
+       },
+       "note": "공개 보류: 개인정보·민감 계약 조건 확인 및 승인 후 공개용 페이지 이미지 추출. 미승인 시 블록 숨김. 원본 PDF 공개 링크 금지.",
+       "hidden": true
+      },
+      {
+       "type": "heading",
+       "text": "그래픽디자인과 봉제기술의 만남",
+       "text_en": "Where graphic design meets sewing"
+      },
+      {
+       "type": "text",
+       "text": "그래픽 패션이라는 주제 아래 그래픽디자인의 표현 방식과 봉제기술을 결합한 다양한 제품을 개발하였다. 그래픽 패턴을 활용한 의류뿐 아니라 신체의 움직임에 따라 변화하는 시각적 패턴, 소비자가 디자인에 참여하는 제품, 패브릭을 활용한 반려동물용 제품 등 기존 봉제산업에서 시도하지 않았던 제품의 가능성을 탐구하였다.\n\n서로 다른 전문성이 만나는 과정은 단순히 디자인을 구현하는 것을 넘어 새로운 제품의 유형과 표현 방식을 발견하는 계기가 되었다.",
+       "text_en": "Under the theme of Graphic Fashion, we developed a range of products that combine the expressive language of graphic design with sewing techniques. Beyond clothing using graphic patterns, we explored products the sewing industry had not tried before: visual patterns that change as the body moves, products that consumers take part in designing, and fabric products for pets.\n\nThe meeting of different kinds of expertise went beyond carrying out designs; it became an occasion to discover new types of products and new ways of expressing them."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "고다현 / 양재령 — Moire",
+       "caption_en": "Dahyun Ko / Jaeryeong Yang — Moire",
+       "items": [
+        {
+         "src": "images/p010/04_products_01_1.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_01_2.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_01_3.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_01_4.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ],
+       "note": "작품별 독립 캡션; 기사 확인 매칭."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "김민경",
+       "caption_en": "Minkyung Kim",
+       "items": [
+        {
+         "src": "images/p010/04_products_02_1.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_02_2.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ],
+       "note": "작품별 독립 캡션; 제작자 및 작품명 추후 확인."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "김숙현 / 최유진 — Nosart",
+       "caption_en": "Sukhyun Kim / Yujin Choi — Nosart",
+       "items": [
+        {
+         "src": "images/p010/04_products_03_1.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_03_2.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ],
+       "note": "작품별 독립 캡션; 기사 확인 매칭."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p010/04_products_04_1.webp",
+        "alt": "신수현",
+        "alt_en": "",
+        "caption": "신수현",
+        "caption_en": "Suhyun Shin"
+       },
+       "note": "작품별 독립 캡션; 제작자 및 작품명 추후 확인."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "위은혜 / 최유진",
+       "caption_en": "Eunhye Wi / Yujin Choi",
+       "items": [
+        {
+         "src": "images/p010/04_products_05_1.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_05_2.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_05_3.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ],
+       "note": "작품별 독립 캡션; 기사 확인 매칭."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p010/04_products_06_1.webp",
+        "alt": "정영신",
+        "alt_en": "",
+        "caption": "정영신",
+        "caption_en": "Youngshin Jung"
+       },
+       "note": "작품별 독립 캡션; 제작자 및 작품명 추후 확인."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "진현서 / 최유진 — The Scheme & patterns",
+       "caption_en": "Hyunseo Jin / Yujin Choi — The Scheme & patterns",
+       "items": [
+        {
+         "src": "images/p010/04_products_07_1.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_07_2.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_07_3.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ],
+       "note": "작품별 독립 캡션; 기사 확인 매칭."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "최명지",
+       "caption_en": "Myungji Choi",
+       "items": [
+        {
+         "src": "images/p010/04_products_08_1.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/04_products_08_2.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ],
+       "note": "작품별 독립 캡션; 제작자 및 작품명 추후 확인."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p010/04_products_09_1.webp",
+        "alt": "한윤경",
+        "alt_en": "",
+        "caption": "한윤경",
+        "caption_en": "Yoonkyung Han"
+       },
+       "note": "작품별 독립 캡션; 제작자 및 작품명 추후 확인."
+      },
+      {
+       "type": "heading",
+       "text": "지역에서 시작된 쇼케이스",
+       "text_en": "A showcase that began in the neighbourhood"
+      },
+      {
+       "type": "text",
+       "text": "공동 창작의 결과물은 2019년 6월 5일 창신동 건양쌀롱에서 열린 쇼케이스를 통해 처음 공개되었으며, 이후 6월 12일부터 14일까지 서울대학교에서 전시되었다.\n\n전시는 완성된 제품과 함께 디자이너와 제작자의 협업 과정 및 이야기를 소개하는 자리였다. 제품의 새로운 가능성뿐 아니라 그 제품이 만들어지는 관계와 과정의 가치를 함께 보여주고자 하였다.",
+       "text_en": "The results of the co-creation were first shown at a showcase at Geonyang Salon in Changsin-dong on 5 June 2019, and then exhibited at Seoul National University from 12 to 14 June.\n\nThe exhibition presented the finished products together with the process and stories of the designers' and makers' collaboration. We wanted to show not only the new possibilities of the products, but also the value of the relationships and process through which they were made."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "쇼케이스 엽서",
+       "caption_en": "Showcase postcards",
+       "items": [
+        {
+         "src": "images/p010/05_postcard_01.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_postcard_02.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_postcard_03.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_postcard_04.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_postcard_05.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_postcard_06.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_postcard_07.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_postcard_08.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_postcard_09.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ]
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "창신동 쇼케이스 현장",
+       "caption_en": "The showcase in Changsin-dong",
+       "items": [
+        {
+         "src": "images/p010/05_showcase_1.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_showcase_2.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_showcase_3.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/05_showcase_4.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "전시에서 실제 비즈니스로",
+     "heading_en": "From exhibition to real business",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "프로젝트는 대학원 수업의 결과 발표에 머무르지 않고 실제 생산과 판매로 이어졌다. 2019년 겨울 공동 창작의 결과물을 기반으로 SNUX 브랜드를 론칭하고 팝업스토어를 운영하였다.\n\n개발한 제품을 실제로 판매하였으며, 앞서 체결한 계약에 따라 디자이너와 제작자가 판매 수익을 분배하는 과정까지 실행하였다. 이를 통해 디자인교육이 공동 창작에서 제품 개발, 브랜드 구축, 유통과 수익 분배에 이르는 현실의 비즈니스 과정과 연결될 수 있음을 확인하였다.",
+       "text_en": "The project did not stop at presenting the results of a graduate course; it led to real production and sales. In winter 2019, we launched the brand SNUX based on the results of the co-creation and ran a pop-up store.\n\nWe actually sold the products we had developed and, under the agreements signed earlier, carried through the process of sharing the sales revenue between designers and makers. This confirmed that design education can connect with real business processes, from co-creation and product development to brand building, distribution and revenue sharing."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "겨울 팝업스토어",
+       "caption_en": "Winter pop-up store",
+       "items": [
+        {
+         "src": "images/p010/08_popup_01.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/08_popup_02.webp",
+         "alt": "",
+         "alt_en": ""
+        },
+        {
+         "src": "images/p010/08_popup_03.webp",
+         "alt": "",
+         "alt_en": ""
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "브랜드를 넘어 남겨진 가능성",
+       "text_en": "Possibilities that outlasted the brand"
+      },
+      {
+       "type": "text",
+       "text": "SNUX는 지속적인 브랜드로 성장하지는 못했다. 그러나 프로젝트를 통해 실험한 디자이너와 제작자의 수평적인 협업 방식은 이후 개별적인 협업과 새로운 비즈니스 모델로 이어졌다.\n\n창신동에 집적된 소규모 생산 인프라와 제작자들의 기술력이 디자이너의 창의성과 결합한다면, 다양하고 개성 있는 제품을 생산하는 마이크로 생산 시스템으로 발전할 수 있다는 가능성도 발견하였다.\n\n이 프로젝트는 지역산업의 문제에 디자인 결과물로 개입하는 것을 넘어, 새로운 창작의 관계와 생산의 방식을 설계함으로써 지역산업의 미래를 탐구한 실험이었다.",
+       "text_en": "SNUX did not grow into a lasting brand. But the horizontal way of working between designers and makers that the project tested led on to individual collaborations and new business models.\n\nWe also found that if the small-scale production infrastructure concentrated in Changsin-dong and the makers' skills were combined with designers' creativity, they could develop into a micro-production system making diverse, distinctive products.\n\nGoing beyond intervening in a local industry's problems with design outcomes, this project was an experiment in exploring the future of local industry by designing new creative relationships and ways of producing."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p010/09_team_01.webp",
+        "alt": "참여 디자이너 및 제작자",
+        "alt_en": "",
+        "caption": "참여 디자이너 및 제작자",
+        "caption_en": "Designers and makers"
+       },
+       "note": "단체 사진, 35% 폭, 원본 비율 유지."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
+   "links": [
+    {
+     "label": "지역과 공생하는 디자이너들",
+     "label_en": "Designers living alongside the neighbourhood (in Korean)",
+     "source": "디자인프레스 / 2019.06.18",
+     "source_en": "Design Press · 18 Jun 2019",
+     "type": "Media",
+     "url": "https://m.blog.naver.com/designpress2016/221564011659"
+    },
+    {
+     "label": "Graphic Fashion “POPUP-STORE” DDP DESIGN FAIR 참여",
+     "label_en": "Graphic Fashion “POPUP-STORE” at DDP Design Fair (in Korean)",
+     "source": "서울대학교 미술대학",
+     "source_en": "SNU College of Fine Arts",
+     "type": "Institution",
+     "url": "https://art.snu.ac.kr/%EC%9D%B4%EC%9E%A5%EC%84%AD-%EA%B5%90%EC%88%98%EC%99%80-%EB%94%94%EC%9E%90%EC%9D%B8%EC%8A%A4%ED%8A%9C%EB%94%94%EC%98%A441%ED%8C%80-graphic-fashion-popup-store-%EB%A1%9C-ddp-design-f/"
+    }
+   ],
+   "credits": [
+    {
+     "role": "지도교수",
+     "role_en": "Professor",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "참여 디자이너",
+     "role_en": "Designers",
+     "names": "고다현, 김민경, 김숙현, 신수현, 위은혜, 정영신, 진현서, 최명지, 한윤경",
+     "names_en": "Dahyun Ko, Minkyung Kim, Sukhyun Kim, Suhyun Shin, Eunhye Wi, Youngshin Jung, Hyunseo Jin, Myungji Choi, Yoonkyung Han"
+    },
+    {
+     "role": "사진촬영",
+     "role_en": "Photography",
+     "names": "손현경 (DDP 전시 기록)",
+     "names_en": "Hyunkyung Son (DDP exhibition)"
+    }
+   ],
+   "cover": {
+    "video": "images/p010/cover.mp4",
+    "poster": "images/p010/cover_poster.webp",
+    "src": "images/p010/cover_poster.webp",
+    "muted": true,
+    "alt": "Graphic Fashion in 창신동 대표 영상",
+    "alt_en": "Graphic Fashion in Changsin-dong, key film",
+    "note": "Cover 전용: 상세 페이지 무음 자동재생·반복·playsinline. 목록용 정지 프레임 별도 추출 후 Index H11에 URL 입력. 일반 본문 영상과 중복 배치하지 않음."
+   },
+   "format": "대학원 디자인 스튜디오",
+   "format_en": "Graduate design studio"
   },
   {
    "id": "dff-2018",

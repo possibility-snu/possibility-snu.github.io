@@ -37,7 +37,13 @@ def media_name(fid, names):
         return None
     stem = Path(title).stem
     stem = re.sub(r'^P\d{3}_', '', stem)
-    return stem.lower()
+    return ascii_name(stem)
+
+
+def ascii_name(stem):
+    """웹 주소용: 한글 등은 빼고 영문·숫자·밑줄만. P010_04_Products_01_고다현_작품_1 → 04_products_01_1"""
+    s = re.sub(r'[^A-Za-z0-9_-]+', '_', stem)
+    return re.sub(r'_+', '_', s).strip('_').lower()
 
 
 YT = re.compile(r'https?://(?:www\.)?(?:youtube\.com|youtu\.be)/\S+')
@@ -96,14 +102,14 @@ def public(text, where):
 
 def parse_credits(text):
     out = []
-    for line in re.split(r'[\n;]+', text or ''):
+    for line in re.split(r'\n+|;(?![^()]*\))', text or ''):   # 괄호 안의 ; 는 나누지 않는다
         line = line.strip()
         if '확인 필요' in line and ':' not in line:
             warnings.append(f'Credits: {line.strip()}')
             continue
         if ':' in line:
             role, names = line.split(':', 1)
-            out.append({'role': role.strip(), 'names': names.strip()})
+            out.append({'role': role.strip(), 'names': public(names, f'Credits {role.strip()}')})
         elif line.strip():
             out.append({'role': '', 'names': line.strip(), 'note': '역할 미정'})
     return out
@@ -161,6 +167,14 @@ def build(xlsx, pid, slug, names):
 
     sec = None
     for r in rows(find_tab(wb, pid)):
+        if r['Section'].lower() == 'overview' and r['Block Type'].lower() == 'video':
+            # 대표 영상: 사이트에 올린 mp4를 상세 페이지 맨 위에서 소리 없이 자동·반복 재생.
+            # 목록·카드에는 영상에서 뽑은 정지 프레임(cover.src)을 쓴다.
+            vid = drive_ids(r['Media Link'])
+            stem = f'{folder}cover'
+            p['cover'] = {'video': f'{stem}.mp4', 'poster': f'{stem}_poster.webp', 'src': f'{stem}_poster.webp',
+                          'muted': True, 'alt': r['Content'] or p['title'], 'alt_en': '', 'note': r['Note']}
+            continue
         key = SECTION_KEY.get(r['Section'].lower())
         if not key:
             continue
@@ -206,6 +220,9 @@ def build(xlsx, pid, slug, names):
             continue
         if note:
             b['note'] = note          # 편집 지시. 화면에는 보이지 않는다.
+        if '숨김' in note or '공개 보류' in note:
+            b['hidden'] = True        # 공개 승인 전 블록: 자료에는 두고 화면에는 그리지 않는다
+            warnings.append(f'숨김 블록: {content}')
         sec['blocks'].append(b)
 
     ka = [r for r in rows(wb['Knowledge Assets']) if r['Project ID'] == pid]
@@ -279,8 +296,8 @@ def main():
         for k in ('period', 'period_en'):   # 사이트에서 다듬은 기간 표기는 지킨다
             if old.get(k): p[k] = old[k]
         # 사이트에서 빼기로 한 미디어(드라이브 ID)는 엑셀에 남아 있어도 다시 넣지 않는다
-        if old.get('cover', {}).get('video') or old.get('cover', {}).get('embed'):   # 대표 영상은 사이트에서 정한 값을 지킨다
-            p['cover'] = old['cover']
+        if (old.get('cover', {}).get('video') or old.get('cover', {}).get('embed')) and not p.get('cover', {}).get('video'):
+            p['cover'] = old['cover']   # 사이트에서 정한 대표 영상은 지킨다(시트에 대표 영상 줄이 없을 때)
         if old.get('exclude'):
             p['exclude'] = old['exclude']
             for s in p['sections']:

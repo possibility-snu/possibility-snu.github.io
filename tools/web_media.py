@@ -19,7 +19,10 @@ GRAPHIC = re.compile(r'(mapping|type|diagram|graph|chart|prologue|map)', re.I)
 
 
 def site_name(path):
-    return re.sub(r'^P\d{3}_', '', path.stem).lower()
+    # 한글 등은 빼고 영문·숫자·밑줄만 (import_sheet.py 의 ascii_name 과 같은 규칙)
+    s = re.sub(r'^P\d{3}_', '', path.stem)
+    s = re.sub(r'[^A-Za-z0-9_-]+', '_', s)
+    return re.sub(r'_+', '_', s).strip('_').lower()
 
 
 def image(src, dst):
