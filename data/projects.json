@@ -2361,7 +2361,7 @@
       },
       {
        "type": "image",
-       "layout": "Large",
+       "layout": "Small",
        "image": {
         "src": "images/p010/04_products_04_1.webp",
         "alt": "신수현",
@@ -2405,7 +2405,7 @@
       },
       {
        "type": "image",
-       "layout": "Large",
+       "layout": "Small",
        "image": {
         "src": "images/p010/04_products_06_1.webp",
         "alt": "정영신",
@@ -2472,7 +2472,7 @@
       },
       {
        "type": "image",
-       "layout": "Large",
+       "layout": "Small",
        "image": {
         "src": "images/p010/04_products_09_1.webp",
         "alt": "한윤경",
