@@ -32,7 +32,7 @@ L = {
              desc='A design lab at the Department of Design, Seoul National University, exploring and creating possibilities that do not yet exist.',
              foot_l='Third Possibility · Department of Design, College of Fine Arts, Seoul National University',
              intro='We practise and study design that seeks to reshape the landscape of possibilities.',
-             statement='A third possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible<sup>limits</sup>, what is so familiar that we never think of it otherwise<sup>givens</sup>, what we have not yet known or experienced<sup>the unknown</sup>: we explore within and beyond these, discovering and creating possibilities that had not been considered before.',
+             statement='Third Possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible<sup>limits</sup>, what is so familiar that we never think of it otherwise<sup>givens</sup>, what we have not yet known or experienced<sup>the unknown</sup>: we explore within and beyond these, discovering and creating possibilities that had not been considered before.',
              featured='Selected projects', all_works='All projects',
              filter='Filter projects'),
 }
@@ -184,7 +184,7 @@ ABOUT_EN = '''<article class="page about wrap">
   <section>
     <h2>Philosophy</h2>
     <p class="lead">Design is an exploration that shapes the unknown.</p>
-    <p>A third possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible<sup>limits</sup>, what is so familiar that we never think of it otherwise<sup>givens</sup>, what we have not yet known or experienced<sup>the unknown</sup>: we explore within and beyond these, discovering and creating possibilities that had not been considered before.</p>
+    <p>Third Possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible<sup>limits</sup>, what is so familiar that we never think of it otherwise<sup>givens</sup>, what we have not yet known or experienced<sup>the unknown</sup>: we explore within and beyond these, discovering and creating possibilities that had not been considered before.</p>
   </section>
 
   <section>
