@@ -32,7 +32,7 @@ L = {
              desc='A design lab at the Department of Design, Seoul National University, exploring and creating possibilities that do not yet exist.',
              foot_l='Third Possibility · Department of Design, College of Fine Arts, Seoul National University',
              intro='We practise and study design that seeks to reshape the landscape of possibilities.',
-             statement='A third possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible<sup>limits</sup>, what is so familiar that we never think of it otherwise<sup>the taken-for-granted</sup>, what we have not yet known or experienced<sup>the unknown</sup>: we explore within and beyond these, discovering and creating possibilities that had not been considered before.',
+             statement='A third possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible<sup>limits</sup>, what is so familiar that we never think of it otherwise<sup>givens</sup>, what we have not yet known or experienced<sup>the unknown</sup>: we explore within and beyond these, discovering and creating possibilities that had not been considered before.',
              featured='Selected projects', all_works='All projects',
              filter='Filter projects'),
 }
@@ -119,7 +119,7 @@ ABOUT_KO = '''<article class="page about wrap">
   <section>
     <h2>디자인 철학 <span class="sub" lang="en">Philosophy</span></h2>
     <p class="lead">디자인은 미지의 세계를 만들어가는 탐험이다.</p>
-    <p>제3의 가능성은 주어진 선택지 사이에서 하나를 고르거나 중간을 찾는 일이 아니다. 어렵거나 불가능하다고 여겨지는 것(한계), 익숙해서 다르게 생각하지 않았던 것(당연함), 아직 알거나 경험하지 못한 것(미지). 그 안과 너머를 탐험하며, 이전에는 고려되지 않았던 가능성을 발견하고 만들어가는 일이다.</p>
+    <p>제3의 가능성은 주어진 선택지 사이에서 하나를 고르거나 중간을 찾는 일이 아니다. 어렵거나 불가능하다고 여겨지는 것<sup>한계</sup>, 익숙해서 다르게 생각하지 않았던 것<sup>당연함</sup>, 아직 알거나 경험하지 못한 것<sup>미지</sup>. 그 안과 너머를 탐험하며, 이전에는 고려되지 않았던 가능성을 발견하고 만들어가는 일이다.</p>
   </section>
 
   <section>
@@ -184,7 +184,7 @@ ABOUT_EN = '''<article class="page about wrap">
   <section>
     <h2>Philosophy</h2>
     <p class="lead">Design is an exploration that shapes the unknown.</p>
-    <p>A third possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible (limits), what is so familiar that we never think of it otherwise (the taken-for-granted), what we have not yet known or experienced (the unknown): we explore within and beyond these, discovering and creating possibilities that had not been considered before.</p>
+    <p>A third possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible<sup>limits</sup>, what is so familiar that we never think of it otherwise<sup>givens</sup>, what we have not yet known or experienced<sup>the unknown</sup>: we explore within and beyond these, discovering and creating possibilities that had not been considered before.</p>
   </section>
 
   <section>
