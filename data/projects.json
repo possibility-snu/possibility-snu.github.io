@@ -2256,14 +2256,15 @@
        "layout": "Standard",
        "image": {
         "src": "images/p010/03_agreement.webp",
-        "alt": "협업 계약서",
-        "alt_en": "",
+        "alt": "디자인소유권과 수익분배를 정한 협업 계약서 양식",
+        "alt_en": "Agreement form setting out design ownership and revenue sharing",
         "caption": "협업 계약서",
         "caption_en": "Collaboration agreement",
-        "zoom": true
+        "zoom": true,
+        "w": 1653,
+        "h": 2339
        },
-       "note": "공개 보류: 개인정보·민감 계약 조건 확인 및 승인 후 공개용 페이지 이미지 추출. 미승인 시 블록 숨김. 원본 PDF 공개 링크 금지.",
-       "hidden": true
+       "note": "공개 보류: 개인정보·민감 계약 조건 확인 및 승인 후 공개용 페이지 이미지 추출. 미승인 시 블록 숨김. 원본 PDF 공개 링크 금지."
       },
       {
        "type": "heading",
