@@ -2119,7 +2119,7 @@
   {
    "id": "graphic-fashion-2019",
    "pid": "P010",
-   "visible": false,
+   "visible": true,
    "year": 2019,
    "start_year": 2019,
    "end_year": 2019,
@@ -2159,17 +2159,23 @@
         {
          "src": "images/p010/01_local_01.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
         },
         {
          "src": "images/p010/01_local_02.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
         },
         {
          "src": "images/p010/01_local_03.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
         }
        ]
       }
@@ -2194,32 +2200,44 @@
         {
          "src": "images/p010/02_collaboration_01.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p010/02_collaboration_02.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
         },
         {
          "src": "images/p010/02_collaboration_03.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p010/02_collaboration_04.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
         },
         {
          "src": "images/p010/02_collaboration_05.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p010/02_collaboration_06.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         }
        ]
       },
@@ -2266,22 +2284,30 @@
         {
          "src": "images/p010/04_products_01_1.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1803,
+         "h": 2400
         },
         {
          "src": "images/p010/04_products_01_2.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1590
         },
         {
          "src": "images/p010/04_products_01_3.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 2400
         },
         {
          "src": "images/p010/04_products_01_4.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1590
         }
        ],
        "note": "작품별 독립 캡션; 기사 확인 매칭."
@@ -2295,12 +2321,16 @@
         {
          "src": "images/p010/04_products_02_1.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1603
         },
         {
          "src": "images/p010/04_products_02_2.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2074,
+         "h": 2400
         }
        ],
        "note": "작품별 독립 캡션; 제작자 및 작품명 추후 확인."
@@ -2314,12 +2344,16 @@
         {
          "src": "images/p010/04_products_03_1.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p010/04_products_03_2.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         }
        ],
        "note": "작품별 독립 캡션; 기사 확인 매칭."
@@ -2331,6 +2365,8 @@
         "src": "images/p010/04_products_04_1.webp",
         "alt": "신수현",
         "alt_en": "",
+        "w": 1578,
+        "h": 2054,
         "caption": "신수현",
         "caption_en": "Suhyun Shin"
        },
@@ -2345,17 +2381,23 @@
         {
          "src": "images/p010/04_products_05_1.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1697
         },
         {
          "src": "images/p010/04_products_05_2.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1602
         },
         {
          "src": "images/p010/04_products_05_3.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1601,
+         "h": 2400
         }
        ],
        "note": "작품별 독립 캡션; 기사 확인 매칭."
@@ -2367,6 +2409,8 @@
         "src": "images/p010/04_products_06_1.webp",
         "alt": "정영신",
         "alt_en": "",
+        "w": 1440,
+        "h": 1920,
         "caption": "정영신",
         "caption_en": "Youngshin Jung"
        },
@@ -2381,17 +2425,23 @@
         {
          "src": "images/p010/04_products_07_1.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p010/04_products_07_2.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1964
         },
         {
          "src": "images/p010/04_products_07_3.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1603
         }
        ],
        "note": "작품별 독립 캡션; 기사 확인 매칭."
@@ -2405,12 +2455,16 @@
         {
          "src": "images/p010/04_products_08_1.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
         },
         {
          "src": "images/p010/04_products_08_2.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 960,
+         "h": 640
         }
        ],
        "note": "작품별 독립 캡션; 제작자 및 작품명 추후 확인."
@@ -2422,6 +2476,8 @@
         "src": "images/p010/04_products_09_1.webp",
         "alt": "한윤경",
         "alt_en": "",
+        "w": 2400,
+        "h": 2109,
         "caption": "한윤경",
         "caption_en": "Yoonkyung Han"
        },
@@ -2446,47 +2502,65 @@
         {
          "src": "images/p010/05_postcard_01.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         },
         {
          "src": "images/p010/05_postcard_02.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         },
         {
          "src": "images/p010/05_postcard_03.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         },
         {
          "src": "images/p010/05_postcard_04.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         },
         {
          "src": "images/p010/05_postcard_05.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         },
         {
          "src": "images/p010/05_postcard_06.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         },
         {
          "src": "images/p010/05_postcard_07.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         },
         {
          "src": "images/p010/05_postcard_08.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         },
         {
          "src": "images/p010/05_postcard_09.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 1920,
+         "h": 1920
         }
        ]
       },
@@ -2499,22 +2573,30 @@
         {
          "src": "images/p010/05_showcase_1.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1603
         },
         {
          "src": "images/p010/05_showcase_2.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1603
         },
         {
          "src": "images/p010/05_showcase_3.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1608
         },
         {
          "src": "images/p010/05_showcase_4.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1603
         }
        ]
       }
@@ -2539,17 +2621,23 @@
         {
          "src": "images/p010/08_popup_01.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p010/08_popup_02.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         },
         {
          "src": "images/p010/08_popup_03.webp",
          "alt": "",
-         "alt_en": ""
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
         }
        ]
       },
@@ -2570,6 +2658,8 @@
         "src": "images/p010/09_team_01.webp",
         "alt": "참여 디자이너 및 제작자",
         "alt_en": "",
+        "w": 2400,
+        "h": 1602,
         "caption": "참여 디자이너 및 제작자",
         "caption_en": "Designers and makers"
        },
@@ -2609,6 +2699,12 @@
      "role_en": "Designers",
      "names": "고다현, 김민경, 김숙현, 신수현, 위은혜, 정영신, 진현서, 최명지, 한윤경",
      "names_en": "Dahyun Ko, Minkyung Kim, Sukhyun Kim, Suhyun Shin, Eunhye Wi, Youngshin Jung, Hyunseo Jin, Myungji Choi, Yoonkyung Han"
+    },
+    {
+     "role": "제작자",
+     "role_en": "Makers",
+     "names": "김선숙(파파야), 양재령(베롱), 여운옥(YD샘플실), 오현옥(창조패턴), 최유진(Hot Music Seoul)",
+     "names_en": "Seonsuk Kim (Papaya), Jaeryeong Yang (Berong), Unok Yeo (YD Sample Room), Hyunok Oh (Changjo Pattern), Yujin Choi (Hot Music Seoul)"
     },
     {
      "role": "사진촬영",
