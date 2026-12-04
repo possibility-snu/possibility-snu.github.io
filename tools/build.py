@@ -25,7 +25,7 @@ L = {
              foot_l='제3의 가능성 · 서울대학교 미술대학 디자인학부',
              intro='가능성의 지형을 바꾸려는 디자인을 실천하고 연구한다.',
              statement='제3의 가능성은 주어진 선택지 사이에서 하나를 고르거나 중간을 찾는 일이 아니다. 어렵거나 불가능하다고 여겨지는 것<sup>한계</sup>, 익숙해서 다르게 생각하지 않았던 것<sup>당연함</sup>, 아직 알거나 경험하지 못한 것<sup>미지</sup>. 그 안과 너머를 탐험하며, 이전에는 고려되지 않았던 가능성을 발견하고 만들어가는 일이다.',
-             featured='대표 프로젝트', all_works='모든 작업 보기',
+             featured='작업', all_works='모든 작업 보기',
              filter='작업 거르기'),
   'en': dict(root='../', other='../', name='Third Possibility', works='Projects', about='About',
              switch='KO', switch_label='한국어', skip='Skip to content', menu='Main menu',
@@ -33,7 +33,7 @@ L = {
              foot_l='Third Possibility · Department of Design, College of Fine Arts, Seoul National University',
              intro='We practise and study design that seeks to reshape the landscape of possibilities.',
              statement='Third Possibility is neither a choice between given options nor a middle ground between them. What seems difficult or impossible<sup>limits</sup>, what is so familiar that we never think of it otherwise<sup>givens</sup>, what we have not yet known or experienced<sup>the unknown</sup>: we explore within and beyond these, discovering and creating possibilities that had not been considered before.',
-             featured='Selected projects', all_works='All projects',
+             featured='Projects', all_works='All projects',
              filter='Filter projects'),
 }
 

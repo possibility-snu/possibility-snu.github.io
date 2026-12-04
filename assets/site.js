@@ -161,13 +161,13 @@
     draw();
   }
 
-  /* ---------- 홈: 대표 프로젝트 (projects.json 의 featured 순서) ---------- */
+  /* ---------- 홈: 공개된 모든 작업 (작업 목록과 같은 순서: 끝난 해 최근순, 같으면 자료 순서) ---------- */
   async function initHome() {
     const box = document.getElementById('featured');
     if (!box) return;
     const d = await getData('projects');
-    const byId = Object.fromEntries(d.projects.map((p) => [p.id, p]));
-    const items = (d.featured || []).map((id) => byId[id]).filter((p) => p && p.visible && p.cover);
+    const items = d.projects.map((p, i) => [p, i]).filter(([p]) => p.visible && p.cover)
+      .sort((a, b) => yEnd(b[0]) - yEnd(a[0]) || a[1] - b[1]).map((x) => x[0]);
     box.innerHTML = items.map((p) => `
       <li><a class="feature" href="project.html?id=${encodeURIComponent(p.id)}">
         <span class="feature-img"><img src="${ROOT}${esc(p.cover.src)}" alt="${esc(pick(p.cover, 'alt'))}" loading="lazy"></span>
