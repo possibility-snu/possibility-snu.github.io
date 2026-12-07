@@ -2424,20 +2424,14 @@
     {
      "role": "Sunshine 팀",
      "role_en": "Sunshine team",
-     "names": "김선형, 박진아, 심은비, 양수빈, 염승원",
-     "names_en": "Sunhyung Kim, Jina Park, Eunbi Shim, Subin Yang, Seungwon Yeom"
+     "names": "김수현, 김혜림, 박서진, 유지원, 김태현, 최규원",
+     "names_en": "Suhyun Kim, Hyerim Kim, Seojin Park, Jiwon Yoo, Taehyun Kim, Gyuwon Choi"
     },
     {
-     "role": "개발 협업",
-     "role_en": "Development",
-     "names": "이준원",
-     "names_en": "Junwon Lee"
-    },
-    {
-     "role": "대학동프로젝트 팀",
-     "role_en": "Daehak-dong Project team",
-     "names": "해피인, 관악공동행동, 빈민사목위원회",
-     "names_en": "Happy-in, Gwanak Joint Action, Committee for Ministry to the Urban Poor"
+     "role": "관악구 컨소시엄",
+     "role_en": "Gwanak consortium",
+     "names": "관악사회적경제통합지원센터, 관악위즐, CSC푸드, 에덴스푸드, 함께강동, 서울시사회적경제지원센터",
+     "names_en": "Gwanak Social Economy Support Center, Gwanak Wizzle, CSC Food, Eden's Food, Hamkke Gangdong, Seoul Social Economy Center"
     }
    ],
    "cover": {
