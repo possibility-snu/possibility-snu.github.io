@@ -2051,25 +2051,395 @@
   },
   {
    "id": "sunshine-2-2021",
-   "visible": false,
+   "pid": "P021",
+   "visible": true,
    "year": 2021,
+   "start_year": 2021,
+   "end_year": 2021,
+   "period": "2021",
+   "period_en": "",
    "title": "안부신호등",
-   "title_en": "Check-in Signal",
+   "title_en": "Greeting Signal",
+   "subtitle": "관악구 대학동 독거중장년 안부확인 프로그램",
+   "subtitle_en": "A check-in programme for middle-aged people living alone in Daehak-dong, Gwanak-gu",
    "areas": [
     "social"
    ],
+   "partners": "대학동 프로젝트, 해피인, 관악공동행동, 빈민사목위원회, 외부 개발자",
+   "partners_en": "Daehak-dong Project, Happy-in, Gwanak Joint Action, Committee for Ministry to the Urban Poor, external developer",
+   "summary": "관악구 대학동에 거주하는 독거 중장년의 사회적 고립 문제에서 출발한 소셜디자인 프로젝트. 지역 무료급식소에서 봉사하며 현장을 탐구하는 과정에서 지역사회가 이미 실천하고 있던 돌봄의 방식을 발견하였다. 기존의 종이 출석부에 담긴 안부 확인의 기능을 디지털 서비스로 발전시켜 일상적인 안부 확인과 위기 신호의 감지, 복지 정보 제공이 결합된 커뮤니티 케어 시스템을 개발하였다. 2021년 처음 구현된 서비스는 이후 매년 보완과 개선을 거치며 현재까지 운영되고 있다.",
+   "summary_en": "A social design project that began with the social isolation of middle-aged people living alone in Daehak-dong, Gwanak-gu. While volunteering at a local free meal centre and exploring the field, we discovered a form of care the community was already practising. We developed the check-in function of the existing paper attendance register into a digital service, creating a community care system that combines everyday check-ins, detection of warning signs and welfare information. First put into practice in 2021, the service has been refined and improved every year since and is still in operation today.",
+   "status": "원고·미디어 연결 / 서비스 2021–현재 운영 / 공개권한·발표자료 링크 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "고시생이 떠난 마을",
+     "heading_en": "A neighbourhood the exam students left",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "서울대학교 인근에 위치한 관악구 대학동은 오랜 기간 고시를 준비하는 학생들이 모여 살던 지역이다. 고시생들이 떠나고 빈방으로 남겨진 고시촌에는 경제적 어려움을 겪는 40~60대 중장년 1인 가구들이 자리 잡았다.\n\n이들이 경험하는 열악한 생활 여건과 경제적 어려움은 신체적·정서적 문제로 이어지고, 사회적 관계의 단절은 다시 생활 여건을 악화시키는 고립의 악순환을 형성하고 있었다.\n\n그러나 중장년 1인 가구를 위한 복지제도는 충분하지 않았으며, 사회적으로 고립된 사람들에게 필요한 도움을 전달하는 것 역시 쉽지 않았다.\n\n서울대학교 소셜디자인팀 선샤인은 이러한 지역사회의 문제에 주목하며 프로젝트를 시작하였다.\n\n사회적으로 고립된 사람들의 일상에 어떻게 다가갈 수 있을까?",
+       "text_en": "Daehak-dong in Gwanak-gu, near Seoul National University, was for many years a neighbourhood where students preparing for the state exams (gosi) lived together. After the exam students left, the empty rooms of the exam village were taken up by middle-aged single-person households in their 40s to 60s facing financial hardship.\n\nThe poor living conditions and financial difficulties they faced led to physical and emotional problems, and the breakdown of social relationships in turn worsened their living conditions, forming a vicious cycle of isolation.\n\nYet welfare provision for middle-aged single-person households was insufficient, and getting help to people who were socially isolated was also far from easy.\n\nSNU's social design team Sunshine began the project by focusing on this problem in the community.\n\nHow could we reach into the daily lives of people who are socially isolated?"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "대학동 고시촌 및 지역 환경",
+       "caption_en": "The Daehak-dong exam village and its surroundings",
+       "items": [
+        {
+         "src": "images/p021/01_background_01.webp",
+         "alt": "대학동 고시촌 및 지역 환경",
+         "alt_en": "The Daehak-dong exam village and its surroundings",
+         "w": 2400,
+         "h": 1111
+        },
+        {
+         "src": "images/p021/01_background_02.webp",
+         "alt": "대학동 고시촌 및 지역 환경",
+         "alt_en": "The Daehak-dong exam village and its surroundings",
+         "w": 2400,
+         "h": 1173
+        },
+        {
+         "src": "images/p021/01_background_03.webp",
+         "alt": "대학동 고시촌 및 지역 환경",
+         "alt_en": "The Daehak-dong exam village and its surroundings",
+         "w": 2400,
+         "h": 1167
+        }
+       ],
+       "note": "발표자료 p.3–5 언론사 사진과 일치하는 경우 권리 확인 후 공개; 미승인 시 숨김.",
+       "hidden": true
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "지역을 이해하는 사람들과 함께",
+     "heading_en": "Working with people who know the area",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "독거 중장년의 문제를 지속적으로 다루어 온 지역의 이해관계자들과 협업하기 위해 민관협력체인 ‘대학동 프로젝트’ 팀과 컨소시엄을 구성하였다.\n\n데스크 리서치를 통해 독거 중장년의 생활 여건과 사회적 관계의 문제가 서로 영향을 주고받으며 상황을 악화시키는 구조를 분석하였다. 이후 지역 전문가들과의 논의를 거쳐 건강 문제, 정보 소외, 사회적 고립이라는 세 가지 핵심 문제에 주목하였다.",
+       "text_en": "To work with local stakeholders who had long dealt with the problems of middle-aged people living alone, we formed a consortium with the 'Daehak-dong Project', a public–private partnership.\n\nThrough desk research, we analysed how the living conditions and social relationships of middle-aged people living alone affect each other and make the situation worse. After discussion with local experts, we focused on three core problems: health, information exclusion and social isolation."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p021/02_consortium_01.webp",
+        "alt": "지역 컨소시엄",
+        "alt_en": "Local consortium",
+        "w": 1500,
+        "h": 839,
+        "caption": "지역 컨소시엄",
+        "caption_en": "Local consortium",
+        "zoom": true
+       },
+       "note": "60% 폭"
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p021/03_research_01.webp",
+        "alt": "사회적 고립의 악순환 분석",
+        "alt_en": "Analysis of the vicious cycle of social isolation",
+        "w": 1466,
+        "h": 1302,
+        "caption": "사회적 고립의 악순환 분석",
+        "caption_en": "Analysis of the vicious cycle of social isolation",
+        "zoom": true
+       },
+       "note": "60% 폭; 세부 텍스트 가독성 확보."
+      },
+      {
+       "type": "heading",
+       "text": "무엇을 디자인할지 정하지 않은 채",
+       "text_en": "Without deciding what to design"
+      },
+      {
+       "type": "text",
+       "text": "현장 조사 과정에서 주목한 곳은 지역 무료급식소인 ‘해피인’이었다.\n\n해피인은 경제적 어려움을 겪는 지역 주민들에게 무료 도시락을 제공하고 복지 정보와 주거 문제에 대한 상담을 지원하는 공간이다. 코로나19 상황에서도 하루 100명 이상이 자발적으로 방문하고 있었다.\n\n선샤인 팀은 디자인을 통해 무엇을 할 수 있을지 구체적으로 정하지 않은 상태에서 해피인의 급식 봉사에 참여하기 시작하였다.\n\n함께 점심을 준비하고 도시락을 나누며 지역의 관계자들과 시간을 보냈다. 조사와 인터뷰를 통해 필요한 정보를 얻는 것에 그치지 않고, 지역사회의 일상적인 활동에 참여하며 그곳에서 이루어지고 있는 관계와 돌봄의 방식을 이해하고자 하였다.",
+       "text_en": "In our field research, we focused on 'Happy-in', a local free meal centre.\n\nHappy-in provides free lunch boxes to residents facing financial hardship and offers advice on welfare information and housing. Even during COVID-19, more than 100 people were visiting each day of their own accord.\n\nThe Sunshine team began volunteering at Happy-in's meal service without having decided specifically what design could do.\n\nWe prepared lunch together, handed out lunch boxes and spent time with the people involved locally. Rather than stopping at gathering information through surveys and interviews, we tried to understand the relationships and ways of caring that existed there by taking part in the community's everyday activities."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "해피인 현장 조사 및 급식 봉사",
+       "caption_en": "Field research and volunteering at Happy-in",
+       "items": [
+        {
+         "src": "images/p021/04_fieldwork_01.webp",
+         "alt": "해피인 현장 조사 및 급식 봉사",
+         "alt_en": "Field research and volunteering at Happy-in",
+         "w": 1497,
+         "h": 843
+        },
+        {
+         "src": "images/p021/04_fieldwork_02.webp",
+         "alt": "해피인 현장 조사 및 급식 봉사",
+         "alt_en": "Field research and volunteering at Happy-in",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p021/04_fieldwork_03.webp",
+         "alt": "해피인 현장 조사 및 급식 봉사",
+         "alt_en": "Field research and volunteering at Happy-in",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "02.HEIC 웹용 변환; 원본 유지."
+      },
+      {
+       "type": "heading",
+       "text": "종이 출석부에서 발견한 돌봄의 가능성",
+       "text_en": "A possibility for care found in a paper register"
+      },
+      {
+       "type": "text",
+       "text": "해피인의 일상적인 활동에 참여하던 중 발견한 것은 매일 정성스럽게 기록하고 관리하는 종이 출석부였다.\n\n해피인에서 출석부는 단순히 무료급식소를 방문한 사람의 수를 기록하는 도구가 아니었다. 평소 꾸준히 방문하던 사람이 며칠 동안 연속해서 나타나지 않는다면, 그 결석을 누군가의 일상에 문제가 생겼을 수 있다는 신호로 받아들이고 있었다.\n\n출석을 확인하는 일상적인 행위 안에 이미 안부를 살피고 위기 상황을 예측하려는 돌봄의 기능이 담겨 있었던 것이다.\n\n선샤인 팀은 이러한 지역사회의 자발적인 돌봄 방식에서 디자인이 개입할 수 있는 가능성을 발견하였다.\n\n기존 출석부의 기능을 디지털로 전환하고, 출석과 함께 간단한 안부를 확인할 수 있다면 어떨까? 일상적인 기록을 지속적으로 축적하여 개인의 상태 변화를 보다 체계적으로 살필 수 있다면 어떨까?\n\n새로운 서비스를 외부에서 도입하는 것이 아니라, 지역사회가 이미 실천하고 있던 돌봄의 방식을 발전시키는 방향으로 프로젝트의 구체적인 목표가 형성되었다.",
+       "text_en": "While taking part in Happy-in's daily activities, we discovered a paper attendance register that was carefully kept and managed every day.\n\nAt Happy-in, the register was not simply a tool for counting how many people visited the free meal centre. If someone who usually came regularly did not appear for several days in a row, that absence was taken as a sign that something might have gone wrong in their life.\n\nThe everyday act of taking attendance already contained a caring function: checking on people and anticipating crises.\n\nIn this voluntary form of care in the community, the Sunshine team found a possibility for design to step in.\n\nWhat if the register's function were made digital, and a simple check-in could be done along with attendance? What if everyday records were built up over time so that changes in each person's condition could be followed more systematically?\n\nThe project's specific goal took shape not as bringing in a new service from outside, but as developing a form of care the community was already practising."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p021/13_attendance_01.webp",
+        "alt": "해피인의 기존 종이 출석부",
+        "alt_en": "Happy-in's existing paper attendance register",
+        "w": 1068,
+        "h": 1424,
+        "caption": "해피인의 기존 종이 출석부",
+        "caption_en": "Happy-in's existing paper attendance register",
+        "zoom": true
+       },
+       "note": "35% 폭; 독립 블록. 개인정보 비식별 확인 후 공개."
+      },
+      {
+       "type": "heading",
+       "text": "출석 확인에서 안부 확인으로",
+       "text_en": "From checking attendance to checking in"
+      },
+      {
+       "type": "text",
+       "text": "해피인을 방문하는 사람들이 도시락을 받기 위해 기다리는 짧은 시간 동안 출석과 안부 확인이 함께 이루어지는 서비스 모델을 구상하였다.\n\n기존의 출석 기록에 신체적·정서적 상태와 사회적 관계를 살필 수 있는 간단한 질문을 더하고, 응답을 데이터로 축적하여 관리자가 개인의 상태 변화를 지속적으로 확인할 수 있도록 하였다.\n\n여기에 필요한 복지 정보를 문자로 안내하는 기능을 결합하였다.\n\n종이로 제작한 초기 인터페이스 프로토타입을 통해 서비스의 이용 과정과 기능을 구체화하였으며, 지역 컨소시엄과 여러 차례 피드백을 주고받으며 안부 질문과 지원 정보의 내용을 발전시켰다.",
+       "text_en": "We devised a service model in which attendance and a check-in take place together during the short time visitors wait to receive their lunch boxes at Happy-in.\n\nWe added simple questions about physical and emotional condition and social relationships to the existing attendance record, and stored the answers as data so that managers could follow changes in each person's condition over time.\n\nTo this we added a function for sending the necessary welfare information by text message.\n\nThrough an early paper prototype of the interface, we worked out the service's flow and functions, and developed the check-in questions and support information through several rounds of feedback with the local consortium."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p021/05_ideation_01.webp",
+        "alt": "서비스 아이디어 및 구조",
+        "alt_en": "Service idea and structure",
+        "w": 1500,
+        "h": 843,
+        "caption": "서비스 아이디어 및 구조",
+        "caption_en": "Service idea and structure"
+       }
+      },
+      {
+       "type": "group",
+       "layout": "Full Width Stack",
+       "caption": "종이 프로토타입 및 피드백",
+       "caption_en": "Paper prototype and feedback",
+       "items": [
+        {
+         "src": "images/p021/06_prototype_01.webp",
+         "alt": "종이 프로토타입 및 피드백",
+         "alt_en": "Paper prototype and feedback",
+         "w": 2482,
+         "h": 1278,
+         "zoom": true
+        },
+        {
+         "src": "images/p021/06_prototype_02.webp",
+         "alt": "종이 프로토타입 및 피드백",
+         "alt_en": "Paper prototype and feedback",
+         "w": 1280,
+         "h": 961
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "안부신호등의 탄생",
+       "text_en": "The birth of Greeting Signal"
+      },
+      {
+       "type": "text",
+       "text": "외부 개발자와의 협업을 통해 서비스 아이디어를 실제 작동하는 웹앱으로 구현하였다.\n\n‘안부신호등’은 독거 중장년의 신체적·심리적·사회적 상태를 간단한 질문으로 확인하고, 응답을 신호등의 색으로 표현하는 서비스이다.\n\n관리자는 출석 여부와 지속적으로 축적되는 안부 데이터를 통해 개인의 상태 변화를 파악할 수 있으며, 부정적인 신호가 반복될 경우 지역의 전문적인 복지 서비스와 연결할 수 있도록 설계하였다.",
+       "text_en": "Working with an external developer, we turned the service idea into a working web app.\n\n'Greeting Signal' is a service that checks the physical, psychological and social condition of middle-aged people living alone through simple questions, and shows the answers as traffic-light colours.\n\nManagers can see changes in each person's condition through their attendance and the check-in data that builds up over time, and the service was designed so that, if negative signals repeat, the person can be connected to professional welfare services in the area."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "현장에서 작동하는 서비스",
+     "heading_en": "A service that works on site",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "해피인 앞에 두 대의 태블릿을 설치하고 안부신호등 서비스를 운영하기 시작하였다. 선샤인 팀원들은 직접 방문자들에게 사용 방법을 안내하고 응답을 도왔다.\n\n현장 적용 첫날 66명의 안부 데이터를 수집하였으며, 이후 약 한 달간 총 13회에 걸쳐 서비스를 운영하면서 하루 평균 80~100명가량의 안부를 확인하였다.\n\n실제로 축적된 데이터에서는 부정적인 응답이 반복되는 방문자들을 발견할 수 있었다.",
+       "text_en": "We installed two tablets in front of Happy-in and began running the Greeting Signal service. Sunshine team members explained to visitors how to use it and helped them respond.\n\nOn the first day on site we collected check-in data from 66 people, and over about a month of 13 sessions we checked in with roughly 80 to 100 people a day on average.\n\nIn the data actually collected, we could find visitors whose negative answers were repeating."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "caption": "안부신호등 실제 운영 영상",
+       "caption_en": "Greeting Signal in operation",
+       "note": "인라인 재생, 클릭 재생, 소리 가능; 자동재생 없음.",
+       "src": "images/p021/08_pilot_01.mp4",
+       "poster": "images/p021/08_pilot_01_poster.webp"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "실제 서비스 운영 현장",
+       "caption_en": "The service running on site",
+       "items": [
+        {
+         "src": "images/p021/08_pilot_02.webp",
+         "alt": "실제 서비스 운영 현장",
+         "alt_en": "The service running on site",
+         "w": 1440,
+         "h": 812
+        },
+        {
+         "src": "images/p021/08_pilot_03.webp",
+         "alt": "실제 서비스 운영 현장",
+         "alt_en": "The service running on site",
+         "w": 750,
+         "h": 502
+        },
+        {
+         "src": "images/p021/08_pilot_04.webp",
+         "alt": "실제 서비스 운영 현장",
+         "alt_en": "The service running on site",
+         "w": 750,
+         "h": 499
+        },
+        {
+         "src": "images/p021/08_pilot_05.webp",
+         "alt": "실제 서비스 운영 현장",
+         "alt_en": "The service running on site",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p021/08_pilot_06.webp",
+         "alt": "실제 서비스 운영 현장",
+         "alt_en": "The service running on site",
+         "w": 1440,
+         "h": 810
+        }
+       ],
+       "note": "5장, 번호 02–06; 05.HEIC 웹용 변환; 원본 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p021/10_monitoring_01.webp",
+        "alt": "안부 데이터 모니터링",
+        "alt_en": "Monitoring the check-in data",
+        "w": 2032,
+        "h": 1742,
+        "caption": "안부 데이터 모니터링",
+        "caption_en": "Monitoring the check-in data",
+        "zoom": true
+       },
+       "note": "개인정보 비식별 확인 후 공개."
+      },
+      {
+       "type": "heading",
+       "text": "실행과 개선의 반복",
+       "text_en": "Running and improving, again and again"
+      },
+      {
+       "type": "text",
+       "text": "서비스를 실제로 운영하면서 초기 디자인 과정에서 예상하지 못했던 문제들이 드러났다.\n\n안부를 확인하는 과정이 기존 도시락 배급의 대기시간을 늘리지 않아야 한다는 점이 중요한 과제였다. 이에 이름의 초성을 활용한 검색 기능을 추가하여 본인 확인 절차를 간소화하였으며, 중복되는 질문을 통합하여 기존 여섯 가지 질문을 네 가지로 줄였다.\n\n- 몸 상태는 어떠셨나요?\n- 어제 기분은 어떠셨나요?\n- 어제 식사는 어떻게 하셨나요?\n- 어제 대화하신 적 있었나요?\n\n현장에서 발견한 문제를 지속적으로 반영하며 서비스의 이용 과정과 운영 방식을 개선하였다.",
+       "text_en": "Running the service revealed problems we had not anticipated in the early design.\n\nAn important task was making sure the check-in did not lengthen the wait for the lunch boxes. We added a search that uses the initial consonants of names to simplify identification, and merged overlapping questions, reducing the original six to four.\n\n- How was your health?\n- How did you feel yesterday?\n- How did you eat yesterday?\n- Did you talk with anyone yesterday?\n\nWe kept reflecting the problems found on site, improving how the service is used and run."
+      },
+      {
+       "type": "heading",
+       "text": "안부를 묻는 일상적인 관계",
+       "text_en": "An everyday relationship of asking after each other"
+      },
+      {
+       "type": "text",
+       "text": "안부신호등을 운영하는 과정에서 발견한 또 하나의 가치는 방문자들에게 일상적으로 안부를 묻는 행위 그 자체였다.\n\n위기 신호를 감지하기 위해 개발한 디지털 서비스가 사람과 사람 사이의 소통을 매개하고, 지역사회 안에서 일상적인 관계를 지속하는 역할을 하게 된 것이다.",
+       "text_en": "Another value we found in running Greeting Signal was the act of routinely asking visitors how they were.\n\nA digital service developed to detect warning signs came to mediate communication between people and to sustain everyday relationships within the community."
+      },
+      {
+       "type": "heading",
+       "text": "프로젝트를 넘어 지속되는 서비스",
+       "text_en": "A service that continues beyond the project"
+      },
+      {
+       "type": "text",
+       "text": "안부신호등은 2021년 소셜디자인 프로젝트를 통해 개발되었지만, 프로젝트의 종료와 함께 그 역할을 마치지 않았다.\n\n첫해의 프로젝트가 종료된 이후에도 매년 서비스를 보완하고 업그레이드하며 현재까지 지속적으로 관리·운영되고 있다.\n\n지역사회가 이미 가지고 있던 돌봄의 경험과 실천에 디자인과 디지털 기술을 결합함으로써, 일회적인 디자인 프로젝트가 아닌 지역의 일상 속에서 지속되는 서비스로 발전하였다.",
+       "text_en": "Greeting Signal was developed through a social design project in 2021, but its role did not end when the project ended.\n\nAfter the first year's project finished, the service has been refined and upgraded every year, and it is still being managed and run today.\n\nBy combining design and digital technology with the community's existing experience and practice of care, it grew from a one-off design project into a service that continues in the everyday life of the area."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p021/12_team_01.webp",
+        "alt": "선샤인 팀 단체사진",
+        "alt_en": "Sunshine team",
+        "w": 1080,
+        "h": 1080,
+        "caption": "선샤인 팀 단체사진",
+        "caption_en": "Sunshine team"
+       },
+       "note": "35% 폭; Outcomes 말미, Credits 앞."
+      }
+     ]
+    }
+   ],
+   "knowledge": [
+    "KA004"
+   ],
+   "links": [],
+   "credits": [
+    {
+     "role": "지도교수",
+     "role_en": "Professor",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "Sunshine 팀",
+     "role_en": "Sunshine team",
+     "names": "김선형, 박진아, 심은비, 양수빈, 염승원",
+     "names_en": "Sunhyung Kim, Jina Park, Eunbi Shim, Subin Yang, Seungwon Yeom"
+    },
+    {
+     "role": "개발 협업",
+     "role_en": "Development",
+     "names": "이준원",
+     "names_en": "Junwon Lee"
+    },
+    {
+     "role": "대학동프로젝트 팀",
+     "role_en": "Daehak-dong Project team",
+     "names": "해피인, 관악공동행동, 빈민사목위원회",
+     "names_en": "Happy-in, Gwanak Joint Action, Committee for Ministry to the Urban Poor"
+    }
+   ],
    "format": "소셜디자인클럽 선샤인",
    "format_en": "Social design club Sunshine",
-   "partners": "",
-   "partners_en": "",
-   "summary": "대외활동이 없는 대학동의 독거 중장년을 위한 소셜디자인은 접점을 찾을 수 없어 현장 중심 디자인이 어렵다. 그들의 유일한 외출이기도 한 무료급식소를 거점으로 현장 리서치를 오래 진행하면, 필요한 디자인을 발견할 수 있다.",
-   "summary_en": "Social design for middle-aged people living alone in Daehak-dong, who rarely go out, has no point of contact, so field-based design is hard. Long-term field research based at the free meal center, often their only outing, can reveal the design they need.",
-   "images": [],
-   "links": [],
-   "pid": "P021",
-   "start_year": 2021,
-   "end_year": 2021,
-   "period": "2021"
+   "related": [
+    "sunshine-1-2020",
+    "sunshine-3-2022",
+    "sunshine-4-2023"
+   ]
   },
   {
    "id": "green-bag-2020",
