@@ -25,6 +25,18 @@
    "sheet_visibility": "검토 전",
    "note": "2026.04, 국·영문 웹용 PDF, 3.1MB. 공개 권한 확인. 과학관 결과보고서는 내부 참고.",
    "type_ko": "전시 아카이브"
+  },
+  {
+   "id": "KA003",
+   "visible": false,
+   "type": "Presentation",
+   "year": "2020",
+   "title": "코로나 시대에 대학과 지역이 함께 하는 소셜디자인",
+   "title_en": "",
+   "url": "",
+   "project": "sunshine-1-2020",
+   "sheet_visibility": "검토 전",
+   "note": "2020 서울디자인위크 온라인 포럼, 41p. 공개용 파일 링크 연결 전에는 웹에서 숨김. 사용자 확인: 민감정보 제거 또는 가상 정보."
   }
  ]
 }

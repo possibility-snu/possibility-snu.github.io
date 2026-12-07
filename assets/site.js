@@ -49,8 +49,14 @@
     { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   // 영문 칸이 비어 있으면 국문을 쓴다
   const pick = (o, key) => (o ? ((EN && o[key + '_en']) ? o[key + '_en'] : (o[key] || '')) : '');
+  // 문단은 빈 줄로 나눈다. 모든 줄이 '- '로 시작하는 문단은 목록으로 그린다.
   const paras = (s) => String(s || '').split(/\n\s*\n/).map((p) => p.trim()).filter(Boolean)
-    .map((p) => `<p>${esc(p)}</p>`).join('');
+    .map((p) => {
+      const lines = p.split('\n').map((l) => l.trim());
+      return lines.every((l) => /^[-–•]\s/.test(l))
+        ? `<ul class="t-list">${lines.map((l) => `<li>${esc(l.replace(/^[-–•]\s+/, ''))}</li>`).join('')}</ul>`
+        : `<p>${esc(p)}</p>`;
+    }).join('');
   const shown = (o) => o && (o.visible || DRAFT);
   const draftQ = DRAFT ? '&draft=1' : '';
 

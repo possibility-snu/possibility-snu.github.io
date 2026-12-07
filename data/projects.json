@@ -2095,26 +2095,345 @@
   },
   {
    "id": "sunshine-1-2020",
-   "visible": false,
+   "pid": "P020",
+   "visible": true,
    "year": 2020,
+   "start_year": 2020,
+   "end_year": 2020,
+   "period": "2020.08–12",
+   "period_en": "Aug–Dec 2020",
    "title": "돌봄도시락",
-   "title_en": "Care Lunchbox",
+   "title_en": "Care Lunch Box",
+   "subtitle": "Community Care Lunch Box",
+   "subtitle_en": "Community Care Lunch Box",
    "areas": [
     "social",
     "circular"
    ],
+   "partners": "관악사회적경제통합지원센터, 지역 사회적기업 2곳, 협동조합 및 공공배송·사회복지 전문가",
+   "partners_en": "Gwanak Social Economy Support Center, two local social enterprises, a cooperative, and experts in public delivery and social welfare",
+   "summary": "코로나19로 인해 심화된 사회적 고립과 돌봄의 사각지대에 주목한 소셜디자인 프로젝트. 대학과 지역사회의 협업을 통해 기존 공공 도시락 배송에 기초적인 커뮤니티 케어를 결합하는 방식을 탐구하였다. 이 과정에서 다회용기의 순환 구조를 비대면 소통의 매개체로 활용하는 새로운 서비스 모델을 개발하고, 관악구에서 실제 시범사업을 진행하였다.",
+   "summary_en": "A social design project that looked at the social isolation and gaps in care that deepened during COVID-19. Working with the local community, the university explored how basic community care could be added to an existing public lunch-box delivery service. In the process, we developed a new service model that uses the circulation of reusable containers as a medium for contactless communication, and ran a pilot in Gwanak-gu.",
+   "status": "원고·미디어 연결 / 발표자료 공개 링크·Credits 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "코로나 시대, 이웃의 안부를 묻는 것",
+     "heading_en": "Asking after neighbours in the time of COVID",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "2020년 코로나19의 확산으로 비대면 활동이 일상화되면서 사회적 돌봄이 필요한 사람들의 고립은 더욱 심화되었다. 특히 집에서 홀로 지내는 어르신들에게 기본적인 식사를 지원하고 일상의 안부를 살피는 일은 더욱 중요해졌지만, 이를 위한 직접적인 접촉은 오히려 어려워지고 있었다.\n\n당시 서울시는 돌봄SOS센터 사업을 통해 식사 지원이 필요한 어르신들에게 도시락을 배송하고 있었다. 그러나 대부분 비대면으로 이루어지는 배송은 식사를 전달하는 것 이상의 돌봄으로 이어지기 어려운 구조였다.\n\n서울대학교 디자인팀은 이처럼 돌봄의 사각지대가 확대되는 상황에서 기존의 공공서비스를 통해 최소한의 커뮤니티 케어를 실현할 수 있는 방법을 고민하기 시작하였다.\n\n비대면 도시락 배송의 과정에서 이웃의 안부를 묻는 것이 가능할까?",
+       "text_en": "In 2020, as COVID-19 spread and contactless life became the norm, the isolation of people who needed social care grew deeper. For older people living alone in particular, providing basic meals and checking on how they were doing became more important, yet the direct contact this required was becoming harder.\n\nAt the time, the Seoul Metropolitan Government was delivering lunch boxes to older people who needed meal support through its Care SOS Center programme. But because most deliveries were contactless, the service had little room to lead to any care beyond handing over a meal.\n\nAs these gaps in care widened, the SNU design team began to ask how a minimum of community care could be achieved through existing public services.\n\nCould we ask after our neighbours in the course of a contactless lunch-box delivery?"
+      },
+      {
+       "type": "group",
+       "layout": "Full Width Stack",
+       "caption": "기존 도시락 배송 및 돌봄 환경",
+       "caption_en": "Existing lunch-box delivery and care conditions",
+       "items": [
+        {
+         "src": "images/p020/01_background_01.webp",
+         "alt": "",
+         "alt_en": "Existing lunch-box delivery and care conditions",
+         "w": 2212,
+         "h": 1244
+        },
+        {
+         "src": "images/p020/01_background_02.webp",
+         "alt": "",
+         "alt_en": "Existing lunch-box delivery and care conditions",
+         "w": 2400,
+         "h": 1350
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "열린 지역 협업의 시작",
+     "heading_en": "The start of an open local collaboration",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "이러한 문제의식에 공감하는 지역사회의 이해관계자들이 모였다. 서울대학교와 관악사회적경제통합지원센터를 중심으로 도시락을 생산하는 사회적기업, 공공배송에 관심을 가진 지역 협동조합이 함께 프로젝트를 시작하였다.\n\n프로젝트의 활동을 지역사회에 공유하면서 공공배송 및 사회복지 분야의 전문가들이 추가로 참여하였고, 서로 다른 전문성을 가진 구성원들이 함께 문제를 탐구하는 열린 컨소시엄으로 발전하였다.",
+       "text_en": "Local stakeholders who shared this concern came together. With Seoul National University and the Gwanak Social Economy Support Center at the centre, a social enterprise that produced the lunch boxes and a local cooperative interested in public delivery started the project together.\n\nAs we shared the project's activities with the community, experts in public delivery and social welfare joined, and the group grew into an open consortium in which members with different expertise explored the problem together."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p020/02_process_01.webp",
+        "alt": "소셜디자인 프로세스",
+        "alt_en": "Social design process",
+        "w": 2212,
+        "h": 676,
+        "caption": "소셜디자인 프로세스",
+        "caption_en": "Social design process",
+        "zoom": true
+       },
+       "note": "원본 구성 및 다이어그램 가독성 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p020/03_consortium_01.webp",
+        "alt": "지역 컨소시엄",
+        "alt_en": "Local consortium",
+        "w": 2692,
+        "h": 1512,
+        "caption": "지역 컨소시엄",
+        "caption_en": "Local consortium",
+        "zoom": true
+       }
+      },
+      {
+       "type": "heading",
+       "text": "배송의 현장 속으로",
+       "text_en": "Into the delivery routes"
+      },
+      {
+       "type": "text",
+       "text": "디자인팀은 기존 도시락 배송 과정을 직접 따라다니는 셰도잉(Shadowing)과 배송 업무를 직접 수행하는 현장 리서치를 진행하였다. 도시락의 생산과 운송, 전달 과정에서 발생하는 작은 접점들을 관찰하고 새로운 상호작용의 가능성을 탐색하였다.\n\n이와 함께 거점배송, 도보배송, 푸드테크 등 다양한 분야의 사례를 조사하며 기존 배송 방식의 틀을 넘어설 수 있는 대안을 모색하였다.\n\n돌봄도시락의 새로운 배송 방식을 고민하는 과정에서 또 하나의 문제에 주목하게 되었다. 코로나19로 인해 급증하고 있던 일회용 플라스틱의 사용이었다. 사회적 가치를 실현하는 공공서비스에서 발생하는 환경문제 역시 함께 개선할 수 있지 않을까라는 질문이 더해졌다.",
+       "text_en": "The design team shadowed the existing lunch-box deliveries and also carried out deliveries themselves as field research. We observed the small points of contact that arise in producing, transporting and handing over the lunch boxes, and looked for possibilities for new interactions.\n\nWe also studied cases from a range of fields, such as hub delivery, delivery on foot and food tech, looking for alternatives that could go beyond the existing way of delivering.\n\nWhile thinking about a new way to deliver the care lunch boxes, we came to focus on another problem: the use of single-use plastic, which had surged during COVID-19. A further question was added: could a public service that creates social value also improve the environmental problems it causes?"
+      },
+      {
+       "type": "group",
+       "layout": "Full Width Stack",
+       "caption": "현장 리서치 및 배송 과정 분석",
+       "caption_en": "Field research and analysis of the delivery process",
+       "items": [
+        {
+         "src": "images/p020/04_research_01.webp",
+         "alt": "",
+         "alt_en": "Field research and analysis of the delivery process",
+         "w": 2866,
+         "h": 730,
+         "zoom": true
+        },
+        {
+         "src": "images/p020/04_research_02.webp",
+         "alt": "",
+         "alt_en": "Field research and analysis of the delivery process",
+         "w": 2320,
+         "h": 1172,
+         "zoom": true
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "기존의 규칙을 해체하다",
+       "text_en": "Taking apart the existing rules"
+      },
+      {
+       "type": "text",
+       "text": "현장을 이해하는 과정에서 마주한 것은 이미 형성되어 있는 여러 가지 인식과 관습이었다. 비대면 배송에서 돌봄은 어렵고, 전문 배송인력이 필요하며, 새로운 서비스를 위해서는 앱 개발이 선행되어야 한다는 인식들이었다.\n\n디자인팀은 이러한 전제들을 다시 질문하는 과정을 ‘해체’라고 정의하였다.\n\n간단한 안부 질문도 지속적으로 축적된다면 돌봄을 위한 지표가 될 수 있지 않을까? 지역을 잘 아는 사람이 직접 걸어서 도시락을 배송할 수 있지 않을까? 복잡한 디지털 시스템 없이도 아날로그 방식으로 새로운 서비스를 실험할 수 있지 않을까? 공공 도시락 배송에서 다회용기를 사용하는 것은 정말 어려운 일일까?\n\n이러한 가설들은 지역 전문가들과의 논의와 검토를 통해 구체적인 서비스 아이디어로 발전하였다.",
+       "text_en": "In understanding the field, we encountered a number of established perceptions and habits: that care is hard in contactless delivery, that professional delivery staff are needed, and that a new service requires an app to be developed first.\n\nThe design team called the process of questioning these premises 'deconstruction'.\n\nIf simple questions about how someone is doing were collected over time, could they become an indicator for care? Could someone who knows the neighbourhood deliver the lunch boxes on foot? Could a new service be tested in an analogue way, without a complex digital system? Is using reusable containers in public lunch-box delivery really so difficult?\n\nThrough discussion and review with local experts, these hypotheses developed into concrete service ideas."
+      },
+      {
+       "type": "heading",
+       "text": "돌아오는 도시락에서 발견한 가능성",
+       "text_en": "A possibility found in the returning lunch box"
+      },
+      {
+       "type": "text",
+       "text": "다회용기 사용에 대한 논의는 프로젝트의 결정적인 아이디어로 이어졌다.\n\n일회용 도시락은 전달하는 것으로 배송이 끝나지만, 다회용 도시락은 식사를 마친 후 다시 돌아오는 과정이 필요하다. 이러한 순환 과정에 어르신들이 자신의 안부를 표현할 수 있는 셀프 체크리스트를 결합한다면, 직접 만나지 않고도 일상적인 소통이 가능해질 수 있었다.\n\n환경문제를 개선하기 위해 도입한 다회용기의 순환 구조가 처음 해결하고자 했던 사회적 돌봄의 문제에 새로운 실마리를 제공한 것이다.",
+       "text_en": "The discussion about reusable containers led to the project's decisive idea.\n\nWith a single-use lunch box, delivery ends when it is handed over, but a reusable one has to come back after the meal. If a self-checklist through which older people could express how they were doing was combined with this return journey, everyday communication could become possible without meeting in person.\n\nThe circulation of reusable containers, introduced to reduce an environmental problem, offered a new lead on the social care problem we had set out to address in the first place."
+      },
+      {
+       "type": "group",
+       "layout": "Full Width Stack",
+       "caption": "서비스 시나리오",
+       "caption_en": "Service scenario",
+       "items": [
+        {
+         "src": "images/p020/06_scenario_01.webp",
+         "alt": "",
+         "alt_en": "Service scenario",
+         "w": 2070,
+         "h": 1090,
+         "zoom": true
+        },
+        {
+         "src": "images/p020/06_scenario_02.webp",
+         "alt": "",
+         "alt_en": "Service scenario",
+         "w": 2608,
+         "h": 1182,
+         "zoom": true
+        }
+       ]
+      },
+      {
+       "type": "heading",
+       "text": "다섯 가지 일상의 안부",
+       "text_en": "Five everyday greetings"
+      },
+      {
+       "type": "text",
+       "text": "사회복지 전문가들과의 협의를 통해 어르신들의 일상을 살필 수 있는 다섯 가지 질문을 개발하였다.\n\n- 어제 하루 몸은 어떠셨나요?\n- 어제 식사는 어떻게 하셨나요?\n- 어제 외출은 하셨나요?\n- 어젯밤에 잘 주무셨나요?\n- 어제 하루 기분은 어떠셨어요?\n\n건강, 식사, 외출, 수면, 정서 상태에 대한 일상적인 답변이 지속적으로 축적되고, 이상 신호가 감지될 경우 돌봄매니저를 통해 전문적인 돌봄으로 연결되는 서비스 구조를 설계하였다.\n\n글을 읽기 어려운 어르신들도 참여할 수 있도록 질문을 그림으로 표현하고, 성별에 관계없이 자신에 대한 질문으로 받아들일 수 있도록 성 중립적인 일러스트레이션을 개발하였다.\n\n안부카드는 행정적인 설문지가 아닌 따뜻한 일상의 인사로 전달될 수 있도록 부드러운 원단으로 제작하였다. 이와 함께 다회용 도시락 용기를 선정하고, 안전한 배송을 위한 전용 가방을 제작하였다.",
+       "text_en": "Working with social welfare experts, we developed five questions to check on older people's daily lives.\n\n- How was your health yesterday?\n- How did you eat yesterday?\n- Did you go out yesterday?\n- Did you sleep well last night?\n- How did you feel yesterday?\n\nWe designed a service structure in which everyday answers about health, meals, going out, sleep and mood build up over time, and in which any warning signs are passed on through a care manager to professional care.\n\nSo that older people who find reading difficult could take part, we expressed the questions as pictures, and developed gender-neutral illustrations so that anyone could take the questions as being about themselves.\n\nThe greeting card was made from soft fabric so that it would arrive as a warm everyday greeting rather than an administrative questionnaire. We also selected reusable lunch-box containers and made a dedicated bag for safe delivery."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p020/07_greetingcard_01.webp",
+        "alt": "안부카드 디자인",
+        "alt_en": "Greeting card design",
+        "w": 3078,
+        "h": 1256,
+        "caption": "안부카드 디자인",
+        "caption_en": "Greeting card design",
+        "zoom": true
+       },
+       "note": "80% 폭, 글자 가독성 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p020/08_products_01.webp",
+        "alt": "다회용기 및 도시락 가방",
+        "alt_en": "Reusable containers and lunch-box bag",
+        "w": 2400,
+        "h": 747,
+        "caption": "다회용기 및 도시락 가방",
+        "caption_en": "Reusable containers and lunch-box bag"
+       }
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "지역사회에서 실행된 작은 실험",
+     "heading_en": "A small experiment carried out in the community",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "개발된 서비스 모델은 관악구 내 한 개 동에서 한 달간의 시범사업으로 구현되었다.\n\n도시락은 차량으로 지역 거점까지 운송되고, 이후 배송 담당자가 마을을 걸으며 각 가정에 전달하였다. 최초 배송 시 안부카드 사용 방법을 안내하고, 이후에는 대면 접촉을 최소화하면서 도시락과 안부카드를 함께 전달하고 회수하였다.\n\n시범사업 시작 후 약 3주가 지난 시점에서 안부카드의 회수율은 95% 이상이었다. 회수된 안부카드의 응답은 개인별로 기록하고 관리하였으며, 이상 신호가 감지될 경우 돌봄매니저를 통해 건강 상담이나 심리 상담 등 전문적인 돌봄으로 연결할 수 있도록 운영하였다.",
+       "text_en": "The service model was put into practice as a one-month pilot in one neighbourhood (dong) of Gwanak-gu.\n\nThe lunch boxes were taken by vehicle to a local hub, and a delivery person then walked through the neighbourhood, delivering them to each home. On the first delivery we explained how to use the greeting card; after that, the lunch box and greeting card were delivered and collected together with as little face-to-face contact as possible.\n\nAbout three weeks into the pilot, more than 95% of the greeting cards were being returned. Responses on the returned cards were recorded and managed for each person, and the service was run so that, when warning signs appeared, people could be connected through a care manager to professional care such as health or psychological counselling."
+      },
+      {
+       "type": "group",
+       "layout": "Full Width Stack",
+       "caption": "시범사업 현장",
+       "caption_en": "The pilot",
+       "items": [
+        {
+         "src": "images/p020/09_pilot_02.webp",
+         "alt": "",
+         "alt_en": "The pilot",
+         "w": 2400,
+         "h": 1349
+        },
+        {
+         "src": "images/p020/09_pilot_01.webp",
+         "alt": "",
+         "alt_en": "The pilot",
+         "w": 2400,
+         "h": 1350
+        },
+        {
+         "src": "images/p020/09_pilot_03.webp",
+         "alt": "",
+         "alt_en": "The pilot",
+         "w": 2400,
+         "h": 1349
+        }
+       ],
+       "note": "Pilot_01 동일 파일명 2개: 서로 다른 Drive ID로 모두 유지. 앞 두 파일 순서는 임시; 실제 이미지 확인 후 조정 가능."
+      },
+      {
+       "type": "group",
+       "layout": "Full Width Stack",
+       "caption": "안부카드 회수 및 데이터 관리",
+       "caption_en": "Collecting greeting cards and managing the data",
+       "items": [
+        {
+         "src": "images/p020/10_monitoring_01.webp",
+         "alt": "",
+         "alt_en": "Collecting greeting cards and managing the data",
+         "w": 2964,
+         "h": 1498,
+         "zoom": true
+        },
+        {
+         "src": "images/p020/10_monitoring_02.webp",
+         "alt": "",
+         "alt_en": "Collecting greeting cards and managing the data",
+         "w": 2868,
+         "h": 1004,
+         "zoom": true
+        }
+       ],
+       "note": "사용자 확인: 가상 정보 또는 민감정보 제거 완료."
+      },
+      {
+       "type": "heading",
+       "text": "작은 실험에서 정책 제안으로",
+       "text_en": "From a small experiment to a policy proposal"
+      },
+      {
+       "type": "text",
+       "text": "시범사업에서 발견한 가능성을 바탕으로 보다 넓은 지역에서 서비스를 운영하기 위한 디지털 시스템을 제안하였다.\n\n배송 담당자의 일정과 이동 동선을 관리하고, 안부카드의 사진 촬영을 통해 응답을 자동으로 기록하며, 이상 신호가 감지되었을 때 후속 돌봄으로 연결하는 애플리케이션을 디자인하였다.\n\n작은 규모의 실험에서는 단순한 아날로그 방식으로 서비스의 가능성을 검토하고, 그 경험을 기반으로 확장에 필요한 기술을 구체화하는 접근이었다.\n\n시범사업의 결과와 서비스 모델은 서울시에 정책으로 제안되었으나 채택되지는 않았다. 새로운 돌봄 모델을 보다 넓은 지역으로 확장하는 데에는 한계가 있었지만, 지역사회 안에서 실제 서비스를 구현하고 그 작동 가능성을 확인할 수 있었다.",
+       "text_en": "Based on the possibilities found in the pilot, we proposed a digital system for running the service across a wider area.\n\nWe designed an application that manages delivery staff's schedules and routes, records responses automatically from photos of the greeting cards, and connects people to follow-up care when warning signs are detected.\n\nThe approach was to test the service's potential in a simple analogue way at a small scale, and then, based on that experience, to specify the technology needed to scale it up.\n\nThe pilot's results and the service model were proposed to the Seoul Metropolitan Government as a policy, but were not adopted. There were limits to extending the new care model to a wider area, but we were able to put a real service into practice in the community and confirm that it could work."
+      },
+      {
+       "type": "heading",
+       "text": "지역사회 안에서 대학의 역할",
+       "text_en": "The university's role in the community"
+      },
+      {
+       "type": "text",
+       "text": "돌봄도시락은 대학이 지역사회의 문제를 발견하는 것을 넘어, 지역의 다양한 주체들과 함께 새로운 해결 방식을 탐구하고 사회 속에서 구현한 프로젝트이다.\n\n창의적인 질문을 던지고, 기존의 규칙을 다시 생각하고, 새로운 아이디어를 구체적으로 시각화하며 실제 실행으로 연결하는 과정에서 지역사회 안에서 디자인과 대학이 담당할 수 있는 역할을 탐구하였다.\n\n돌봄을 필요로 하는 작고 일상적인 문제들의 틈새를 파고들어, 학교가 아닌 실제 사회 속에서 집요하게 가능성을 찾아가는 일이었다.",
+       "text_en": "Care Lunch Box was a project in which the university went beyond identifying a community problem: it explored new solutions together with a range of local actors and put them into practice in society.\n\nThrough asking creative questions, rethinking existing rules, visualising new ideas concretely and connecting them to real implementation, we explored the role that design and the university can play within the community.\n\nIt meant working into the gaps of small, everyday problems that call for care, and persistently looking for possibilities in real society rather than at school."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p020/12_team_01.webp",
+        "alt": "참여 연구원 단체사진",
+        "alt_en": "Project team",
+        "w": 1080,
+        "h": 1079,
+        "caption": "참여 연구원 단체사진",
+        "caption_en": "Project team"
+       },
+       "note": "35% 폭. 모든 이미지 원본 비율 및 합성 편집 유지, 웹 최적화·Lazy Loading. 05/11 미디어 생략."
+      }
+     ]
+    }
+   ],
+   "knowledge": [
+    "KA003"
+   ],
+   "links": [],
+   "credits": [
+    {
+     "role": "디자인",
+     "role_en": "Design",
+     "names": "서울대학교 디자인팀 / Sunshine",
+     "names_en": "SNU design team / Sunshine"
+    }
+   ],
+   "cover": {
+    "src": "images/p020/cover.webp",
+    "alt": "돌봄도시락 대표 이미지",
+    "alt_en": "Care Lunch Box key image"
+   },
    "format": "소셜디자인클럽 선샤인",
    "format_en": "Social design club Sunshine",
-   "partners": "",
-   "partners_en": "",
-   "summary": "코로나 시기에 독거노인을 위한 커뮤니티 케어는 불가능하다. 지금 운영되고 있는 최소한의 프로그램들을 관찰해 접점을 찾고, 그 지점에서 방법을 찾으면 최소한의 케어가 가능해진다.",
-   "summary_en": "During COVID-19, community care for older people living alone is impossible. By observing the minimal programs still running, finding a point of contact and working from there, minimal care becomes possible.",
-   "images": [],
-   "links": [],
-   "pid": "P020",
-   "start_year": 2020,
-   "end_year": 2020,
-   "period": "2020"
+   "related": [
+    "sunshine-2-2021",
+    "sunshine-3-2022",
+    "sunshine-4-2023"
+   ]
   },
   {
    "id": "graphic-fashion-2019",
