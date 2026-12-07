@@ -2119,18 +2119,18 @@
        "caption_en": "Survey of packaging at 55 shops",
        "items": [
         {
-         "src": "images/p022/15_research_01.webp",
-         "alt": "55개 매장 포장 방식 조사",
-         "alt_en": "Survey of packaging at 55 shops",
-         "w": 2934,
-         "h": 1650,
-         "zoom": true
-        },
-        {
          "src": "images/p022/15_research_02.webp",
          "alt": "55개 매장 포장 방식 조사",
          "alt_en": "Survey of packaging at 55 shops",
          "w": 2932,
+         "h": 1650,
+         "zoom": true
+        },
+        {
+         "src": "images/p022/15_research_01.webp",
+         "alt": "55개 매장 포장 방식 조사",
+         "alt_en": "Survey of packaging at 55 shops",
+         "w": 2934,
          "h": 1650,
          "zoom": true
         },
@@ -2245,7 +2245,8 @@
          "zoom": true
         }
        ],
-       "note": "06 / 사용자 확정 Equal 2."
+       "note": "06 / 사용자 확정 Equal 2.",
+       "size": "Small"
       },
       {
        "type": "heading",
@@ -2383,39 +2384,11 @@
          "alt_en": "Launch event and performance"
         },
         {
-         "src": "images/p022/10_launch_07.webp",
-         "alt": "런칭 이벤트 및 퍼포먼스",
-         "alt_en": "Launch event and performance",
-         "w": 1088,
-         "h": 1596
-        },
-        {
-         "src": "images/p022/10_launch_08.webp",
-         "alt": "런칭 이벤트 및 퍼포먼스",
-         "alt_en": "Launch event and performance",
-         "w": 2206,
-         "h": 1474
-        },
-        {
          "src": "images/p022/10_launch_09.webp",
          "alt": "런칭 이벤트 및 퍼포먼스",
          "alt_en": "Launch event and performance",
          "w": 2202,
          "h": 1466
-        },
-        {
-         "src": "images/p022/10_launch_10.webp",
-         "alt": "런칭 이벤트 및 퍼포먼스",
-         "alt_en": "Launch event and performance",
-         "w": 1102,
-         "h": 1648
-        },
-        {
-         "src": "images/p022/10_launch_11.webp",
-         "alt": "런칭 이벤트 및 퍼포먼스",
-         "alt_en": "Launch event and performance",
-         "w": 1068,
-         "h": 1600
         },
         {
          "src": "images/p022/10_launch_12.webp",
@@ -2535,7 +2508,8 @@
          "h": 1800
         }
        ],
-       "note": "14 / 두 번째 HEIC 웹용 변환. Outcomes 말미, Credits 앞. 04/05/07/12 미디어 생략, 본문 유지."
+       "note": "14 / 두 번째 HEIC 웹용 변환. Outcomes 말미, Credits 앞. 04/05/07/12 미디어 생략, 본문 유지.",
+       "size": "Small"
       }
      ]
     }

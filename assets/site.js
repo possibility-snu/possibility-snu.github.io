@@ -279,7 +279,8 @@
           ? `<div class="jgrid" data-n="${eq[1]}">${items.map((im) =>
               figure(im, '', `--r:${(im.w / im.h).toFixed(4)}`)).join('')}</div>`
           : `<div class="grid" data-layout="${L}" data-count="${items.length}">${items.map((im) => figure(im)).join('')}</div>`;
-        return `<div class="b-group">${title ? `<h3 class="b-heading">${esc(title)}</h3>` : ''}
+        // size: 'Small' 이면 묶음 전체 폭을 줄인다(2장이면 한 장이 Small(35%) 정도)
+        return `<div class="b-group"${b.size ? ` data-size="${esc(b.size)}"` : ''}>${title ? `<h3 class="b-heading">${esc(title)}</h3>` : ''}
           ${body}
           ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
       }
