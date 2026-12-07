@@ -2416,10 +2416,28 @@
    "links": [],
    "credits": [
     {
-     "role": "디자인",
-     "role_en": "Design",
-     "names": "서울대학교 디자인팀 / Sunshine",
-     "names_en": "SNU design team / Sunshine"
+     "role": "지도교수",
+     "role_en": "Professor",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "Sunshine 팀",
+     "role_en": "Sunshine team",
+     "names": "김선형, 박진아, 심은비, 양수빈, 염승원",
+     "names_en": "Sunhyung Kim, Jina Park, Eunbi Shim, Subin Yang, Seungwon Yeom"
+    },
+    {
+     "role": "개발 협업",
+     "role_en": "Development",
+     "names": "이준원",
+     "names_en": "Junwon Lee"
+    },
+    {
+     "role": "대학동프로젝트 팀",
+     "role_en": "Daehak-dong Project team",
+     "names": "해피인, 관악공동행동, 빈민사목위원회",
+     "names_en": "Happy-in, Gwanak Joint Action, Committee for Ministry to the Urban Poor"
     }
    ],
    "cover": {
