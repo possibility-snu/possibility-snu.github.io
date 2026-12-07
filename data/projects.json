@@ -2128,26 +2128,17 @@
        "text_en": "In 2020, as COVID-19 spread and contactless life became the norm, the isolation of people who needed social care grew deeper. For older people living alone in particular, providing basic meals and checking on how they were doing became more important, yet the direct contact this required was becoming harder.\n\nAt the time, the Seoul Metropolitan Government was delivering lunch boxes to older people who needed meal support through its Care SOS Center programme. But because most deliveries were contactless, the service had little room to lead to any care beyond handing over a meal.\n\nAs these gaps in care widened, the SNU design team began to ask how a minimum of community care could be achieved through existing public services.\n\nCould we ask after our neighbours in the course of a contactless lunch-box delivery?"
       },
       {
-       "type": "group",
-       "layout": "Equal 2",
-       "caption": "기존 도시락 배송 및 돌봄 환경",
-       "caption_en": "Existing lunch-box delivery and care conditions",
-       "items": [
-        {
-         "src": "images/p020/01_background_01.webp",
-         "alt": "",
-         "alt_en": "Existing lunch-box delivery and care conditions",
-         "w": 2212,
-         "h": 1244
-        },
-        {
-         "src": "images/p020/01_background_02.webp",
-         "alt": "",
-         "alt_en": "Existing lunch-box delivery and care conditions",
-         "w": 2400,
-         "h": 1350
-        }
-       ]
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p020/01_background_01.webp",
+        "alt": "",
+        "alt_en": "Existing lunch-box delivery and care conditions",
+        "w": 2212,
+        "h": 1244,
+        "caption": "기존 도시락 배송 및 돌봄 환경",
+        "caption_en": "Existing lunch-box delivery and care conditions"
+       }
       }
      ]
     },
