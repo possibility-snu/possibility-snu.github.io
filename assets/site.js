@@ -224,6 +224,12 @@
       <a class="clip-open" href="${esc(src.open)}" target="_blank" rel="noopener">${src.kind === 'youtube' ? 'YouTube' : src.kind === 'drive' ? 'Drive' : ''} ↗</a>
     </div>`;
   }
+  // 사이트에 올린 영상(controls)은 한 번에 하나만 재생
+  document.addEventListener('play', (e) => {
+    if (e.target.tagName !== 'VIDEO' || !e.target.controls) return;
+    document.querySelectorAll('video[controls]').forEach((v) => { if (v !== e.target) v.pause(); });
+  }, true);
+
   function initClips(root) {
     root.querySelectorAll('.clip').forEach((c) => {
       const img = c.querySelector('img');
@@ -297,6 +303,15 @@
             <div class="grid" data-layout="${L || 'Equal 2'}" data-count="${items.length}">${items.map((v) => {
               const c = pick(v, 'caption');
               return `<figure>${clip(v, c || cap)}${c ? `<figcaption>${esc(c)}</figcaption>` : ''}</figure>`;
+            }).join('')}</div>
+            ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
+        }
+        // 사이트에 올린 영상 중 play: 'click' 인 묶음: 누르면 재생, 소리 있음, 자동재생 없음.
+        if (b.play === 'click') {
+          return `<div class="b-group b-clips">
+            <div class="grid" data-layout="${L || 'Equal 3'}" data-count="${items.length}">${items.map((v) => {
+              const c = pick(v, 'caption');
+              return `<figure><div class="frame"${v.w ? ` style="aspect-ratio:${v.w}/${v.h}"` : ''}><video src="${ROOT}${esc(v.src)}" ${v.poster ? `poster="${ROOT}${esc(v.poster)}"` : ''} controls playsinline preload="none" aria-label="${esc(pick(v, 'alt') || c || cap)}"></video></div>${c ? `<figcaption>${esc(c)}</figcaption>` : ''}</figure>`;
             }).join('')}</div>
             ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
         }

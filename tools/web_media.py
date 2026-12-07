@@ -15,7 +15,7 @@ from pathlib import Path
 from PIL import Image, ImageOps
 
 ROOT = Path(__file__).resolve().parent.parent
-GRAPHIC = re.compile(r'(mapping|type|diagram|graph|chart|prologue|map|process|consortium|research|scenario|greetingcard|monitoring|consortium|attendance|prototype)', re.I)
+GRAPHIC = re.compile(r'(mapping|type|diagram|graph|chart|prologue|map|process|consortium|research|scenario|greetingcard|monitoring|consortium|attendance|prototype|branding|participation)', re.I)
 
 
 def site_name(path):

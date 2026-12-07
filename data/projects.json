@@ -2012,26 +2012,533 @@
   },
   {
    "id": "sunshine-3-2022",
-   "visible": false,
+   "pid": "P022",
+   "visible": true,
    "year": 2022,
+   "start_year": 2022,
+   "end_year": 2022,
+   "period": "2022",
+   "period_en": "",
    "title": "제로웨이스트 인헌시장",
-   "title_en": "Zero Waste Inheon Market",
+   "title_en": "Zero Waste Inhun Market",
+   "subtitle": "일회용 포장 없는 전통시장 만들기",
+   "subtitle_en": "Making a traditional market without single-use packaging",
    "areas": [
     "social",
     "circular"
    ],
+   "partners": "인헌시장 상인회",
+   "partners_en": "Inhun Market Merchants’ Association",
+   "summary": "제로웨이스트를 일상의 소비문화로 확산하기 위한 소셜디자인 프로젝트. 지역 전통시장인 인헌시장의 상인회와 협력하여 55개 전체 매장의 포장 및 판매 방식을 조사하고, 제로웨이스트 실천을 가로막는 다양한 요인을 탐구하였다. 이를 바탕으로 ‘용기내는 생활 캠페인’을 기획하고 실제 시장에서 운영하며, 소비자와 상인이 함께 만들어가는 친환경 소비문화의 가능성을 실험하였다.",
+   "summary_en": "A social design project to spread zero waste as an everyday consumer culture. Working with the merchants' association of Inhun Market, a local traditional market, we surveyed how all 55 shops package and sell their goods and explored the many factors that stand in the way of zero-waste practice. Based on this, we planned the 'Brave Container Life' campaign and ran it in the real market, testing the possibility of an eco-friendly consumer culture made together by shoppers and merchants.",
+   "status": "원고·미디어 연결 / 대표 정지 이미지 추출 필요 / 발표자료 링크 및 공개 범위 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "일회용 포장재 없는 전통시장은 가능할까?",
+     "heading_en": "Could a traditional market do without single-use packaging?",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "2022년 서울대학교 소셜디자인팀 선샤인은 자원순환과 쓰레기를 줄여나가는 일상의 문화, 제로웨이스트에 주목하였다.\n\n제로웨이스트가 실질적인 사회적 변화로 이어지기 위해서는 특정한 공간이나 일부 사람들의 실천에 머무르지 않고, 일상의 다양한 공간에서 변화가 일어나야 한다고 생각하였다.\n\n이에 상대적으로 제로웨이스트 움직임이 적었던 전통시장에 주목하였다.\n\n전통시장은 다양한 식재료와 음식을 소량으로 구매할 수 있는 지역의 일상적인 소비 공간인 동시에, 비닐봉투와 일회용 포장 용기가 빈번하게 사용되는 공간이기도 하다.\n\n학교 인근에 위치한 인헌시장에 이러한 문제의식을 전달하고, 일회용 포장재를 줄이는 데 관심을 가지고 있던 시장 상인회와 함께 프로젝트를 시작하였다.\n\n전통시장에서도 즐거운 제로웨이스트가 시작될 수 있을까?",
+       "text_en": "In 2022, SNU's social design team Sunshine focused on zero waste: an everyday culture of circulating resources and reducing rubbish.\n\nWe believed that for zero waste to lead to real social change, it could not stay within particular places or the practice of a few people; change needed to happen across the many spaces of everyday life.\n\nSo we turned to traditional markets, where the zero-waste movement had been relatively absent.\n\nA traditional market is an everyday local place to buy a wide range of ingredients and food in small quantities, but it is also a place where plastic bags and single-use containers are used all the time.\n\nWe shared this concern with Inhun Market, near the university, and started the project with the market's merchants' association, which was already interested in reducing single-use packaging.\n\nCould an enjoyable kind of zero waste begin in a traditional market too?"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "인헌시장 및 기존 소비 모습",
+       "caption_en": "Inhun Market and how people shopped",
+       "items": [
+        {
+         "src": "images/p022/01_background.webp",
+         "alt": "인헌시장 및 기존 소비 모습",
+         "alt_en": "Inhun Market and how people shopped",
+         "w": 1500,
+         "h": 843
+        },
+        {
+         "src": "images/p022/01_background_02.webp",
+         "alt": "인헌시장 및 기존 소비 모습",
+         "alt_en": "Inhun Market and how people shopped",
+         "w": 1500,
+         "h": 685
+        }
+       ],
+       "note": "01 / 원본 비율 및 편집 유지."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "직접 용기를 내어보는 것",
+     "heading_en": "Bringing our own containers",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "제로웨이스트 문화와 전통시장의 소비 방식을 이해하기 위해 데스크 리서치와 함께 현장 조사에 많은 시간을 할애하였다.\n\n관악구에서 제로웨이스트숍을 운영하며 다양한 지역 활동을 진행하고 있는 ‘1.5℃’의 대표를 만나 제로웨이스트 문화와 실천 과정의 어려움에 대해 이야기를 나누었다.\n\n또한 거의 매주 인헌시장을 방문하여 시장의 일상적인 모습을 관찰하고, 직접 다회용기를 가져가 장을 보며 소비자의 입장에서 제로웨이스트를 실천하는 경험을 하였다.",
+       "text_en": "To understand zero-waste culture and how people shop in traditional markets, we spent a great deal of time on field research alongside desk research.\n\nWe met the head of '1.5℃', which runs a zero-waste shop in Gwanak-gu and carries out a range of local activities, and talked about zero-waste culture and the difficulties of putting it into practice.\n\nWe also visited Inhun Market almost every week to observe its daily life, and did our own shopping there with reusable containers, experiencing zero-waste practice from a shopper's point of view."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "현장 리서치 및 직접 장보기",
+       "caption_en": "Field research and shopping ourselves",
+       "items": [
+        {
+         "src": "images/p022/02_fieldwork.webp",
+         "alt": "현장 리서치 및 직접 장보기",
+         "alt_en": "Field research and shopping ourselves",
+         "w": 1500,
+         "h": 677
+        },
+        {
+         "src": "images/p022/02_fieldwork_02.webp",
+         "alt": "현장 리서치 및 직접 장보기",
+         "alt_en": "Field research and shopping ourselves",
+         "w": 1500,
+         "h": 570
+        }
+       ],
+       "note": "02"
+      },
+      {
+       "type": "heading",
+       "text": "55개 매장의 포장 방식을 탐구하다",
+       "text_en": "Studying how 55 shops package their goods"
+      },
+      {
+       "type": "text",
+       "text": "전통시장에서 제로웨이스트를 실천하기 위해서는 우선 시장에서 상품이 판매되고 포장되는 방식을 구체적으로 이해할 필요가 있었다.\n\n선샤인 팀은 인헌시장 내 55개 전체 매장의 포장 및 판매 방식을 조사하였다. 업종별 상품의 포장 과정, 다회용기와 장바구니의 사용 가능 여부, 소비자의 구매 방식과 일회용품 사용 실태를 분석하였다.\n\n이를 바탕으로 시장의 업종을 여섯 가지 유형으로 분류하였다.\n\n- 과일·채소\n- 축산·수산\n- 현장 요리\n- 반찬류\n- 떡·빵\n- 곡물·건어물\n\n각 업종의 대표 상점을 추천받아 상인들과 심층 인터뷰를 진행하였다.\n\n소비자가 다회용기를 가져올 경우 판매 과정에서 어떤 어려움이나 긍정적인 효과가 발생하는지, 상인들은 기존의 판매 방식에 어느 정도의 변화를 수용할 수 있는지, 이미 제로웨이스트를 실천하고 있는 소비자가 있는지 등을 함께 살펴보았다.",
+       "text_en": "To practise zero waste in a traditional market, we first needed a concrete understanding of how goods are sold and packaged there.\n\nThe Sunshine team surveyed how all 55 shops in Inhun Market package and sell their goods. We analysed the packaging process for each type of product, whether reusable containers and shopping bags could be used, how shoppers buy, and how much single-use packaging was being used.\n\nOn this basis we grouped the market's shops into six types.\n\n- Fruit and vegetables\n- Meat and fish\n- Food cooked on site\n- Side dishes\n- Rice cakes and bread\n- Grains and dried seafood\n\nWe asked for a representative shop of each type to be recommended and carried out in-depth interviews with the merchants.\n\nWe looked at what difficulties or benefits arise when a shopper brings a reusable container, how much change to their usual way of selling merchants could accept, and whether any shoppers were already practising zero waste."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "55개 매장 포장 방식 조사",
+       "caption_en": "Survey of packaging at 55 shops",
+       "items": [
+        {
+         "src": "images/p022/15_research_01.webp",
+         "alt": "55개 매장 포장 방식 조사",
+         "alt_en": "Survey of packaging at 55 shops",
+         "w": 2934,
+         "h": 1650,
+         "zoom": true
+        },
+        {
+         "src": "images/p022/15_research_02.webp",
+         "alt": "55개 매장 포장 방식 조사",
+         "alt_en": "Survey of packaging at 55 shops",
+         "w": 2932,
+         "h": 1650,
+         "zoom": true
+        },
+        {
+         "src": "images/p022/15_research_03.webp",
+         "alt": "55개 매장 포장 방식 조사",
+         "alt_en": "Survey of packaging at 55 shops",
+         "w": 2930,
+         "h": 1648,
+         "zoom": true
+        },
+        {
+         "src": "images/p022/15_research_04.webp",
+         "alt": "55개 매장 포장 방식 조사",
+         "alt_en": "Survey of packaging at 55 shops",
+         "w": 2932,
+         "h": 1650,
+         "zoom": true
+        },
+        {
+         "src": "images/p022/15_research_05.webp",
+         "alt": "55개 매장 포장 방식 조사",
+         "alt_en": "Survey of packaging at 55 shops",
+         "w": 2934,
+         "h": 1650,
+         "zoom": true
+        },
+        {
+         "src": "images/p022/15_research_06.webp",
+         "alt": "55개 매장 포장 방식 조사",
+         "alt_en": "Survey of packaging at 55 shops",
+         "w": 2932,
+         "h": 1648,
+         "zoom": true
+        }
+       ],
+       "note": "15 / 3열×2행; 번호순이 아니라 이 콘텐츠 순서에 배치. 세부 텍스트 가독성 확보."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "상인 인터뷰 및 상인회 협업",
+       "caption_en": "Merchant interviews and work with the merchants' association",
+       "items": [
+        {
+         "src": "images/p022/03_consortium_01.webp",
+         "alt": "상인 인터뷰 및 상인회 협업",
+         "alt_en": "Merchant interviews and work with the merchants' association",
+         "w": 1500,
+         "h": 412
+        },
+        {
+         "src": "images/p022/03_consortium_02.webp",
+         "alt": "상인 인터뷰 및 상인회 협업",
+         "alt_en": "Merchant interviews and work with the merchants' association",
+         "w": 1500,
+         "h": 652
+        }
+       ],
+       "note": "03"
+      },
+      {
+       "type": "heading",
+       "text": "행동의 변화를 가로막는 것들",
+       "text_en": "What stands in the way of changing behaviour"
+      },
+      {
+       "type": "text",
+       "text": "현장 조사와 상인 인터뷰를 통해 제로웨이스트에 대한 상인들의 긍정적인 인식과 다양한 실천 가능성을 확인할 수 있었다.\n\n그러나 여기에서 새로운 질문이 생겨났다.\n\n제로웨이스트의 장점이 분명하고 상인들도 변화에 긍정적이라면, 왜 전통시장에서는 이러한 소비문화가 형성되지 않고 있는 것일까?\n\n선샤인 팀은 실제 행동이 일어나지 않는 이유를 역으로 탐구하며 네 가지 원인을 도출하였다.\n\n제로웨이스트를 직접 경험해 본 적이 없다는 점, 실천을 위한 구체적인 정보가 부족하다는 점, 소비자가 느끼는 심리적 부담과 번거로움, 그리고 친환경적인 소비 방식이 세련되지 못하다는 인식이었다.\n\n이에 대응하여 한 번의 경험 제공, 정보와 가이드의 공유, 판매 방식의 변화, 새로운 시각적 경험이라는 디자인 방향을 설정하였다.",
+       "text_en": "Through field research and interviews, we found that merchants viewed zero waste positively and saw many ways it could be practised.\n\nBut this raised a new question.\n\nIf the benefits of zero waste are clear and merchants are open to change, why has this kind of consumer culture not formed in traditional markets?\n\nThe Sunshine team worked backwards from why the behaviour was not happening, and identified four causes.\n\nPeople had never actually experienced zero waste; there was a lack of concrete information on how to practise it; shoppers felt psychological pressure and inconvenience; and eco-friendly ways of shopping were seen as unstylish.\n\nIn response, we set four design directions: providing a first experience, sharing information and guidance, changing how goods are sold, and offering a new visual experience."
+      },
+      {
+       "type": "heading",
+       "text": "한 번의 경험을 디자인하다",
+       "text_en": "Designing a first experience"
+      },
+      {
+       "type": "text",
+       "text": "네 가지 디자인 방향을 바탕으로 제로웨이스트 펍, 다회용기 대여 및 수거 시스템, 친환경 포장 방식, 제로웨이스트 가이드, 재사용하고 싶은 장바구니 등 열 가지의 아이디어를 도출하였다.\n\n이러한 아이디어를 네 가지 프로젝트안으로 구체화하고, 인헌시장 관계자들과의 논의를 통해 실제 구현 가능성을 검토하였다.\n\n이 과정에서 제로웨이스트 펍과 시장에서 발생하는 쓰레기를 새로운 자원으로 활용하는 아이디어에 집중하여 추가적인 현실 검토를 진행하였다.\n\n특히 제로웨이스트 펍은 다회용기와 텀블러를 가져온 사람들이 시장의 음식과 음료를 함께 즐기는 경험을 통해 제로웨이스트 실천의 계기를 제공하고자 했던 아이디어였다.\n\n환경문제의 심각성을 알리는 것에 앞서, 사람들이 제로웨이스트를 직접 경험하고 그 경험을 통해 새로운 행동의 가능성을 발견하도록 하는 것이 중요한 디자인 전략이었다.\n\n이러한 탐구를 거쳐 최종적으로 실제 시장에서 운영할 수 있는 캠페인 모델을 개발하였다.",
+       "text_en": "Based on the four design directions, we came up with ten ideas, including a zero-waste pub, a system for lending and collecting reusable containers, eco-friendly packaging, a zero-waste guide, and shopping bags people would want to reuse.\n\nWe developed these ideas into four project proposals and reviewed how feasible they were through discussion with people involved in Inhun Market.\n\nIn this process, we focused on the zero-waste pub and on an idea for using the market's own waste as a new resource, and examined them further against real conditions.\n\nThe zero-waste pub in particular was an idea meant to offer a starting point for zero-waste practice: people who brought their own containers and tumblers would enjoy the market's food and drink together.\n\nRather than first stressing how serious environmental problems are, a key design strategy was to let people experience zero waste directly and discover new possibilities for action through that experience.\n\nThrough this exploration, we finally developed a campaign model that could be run in the real market."
+      },
+      {
+       "type": "heading",
+       "text": "용기내는 생활 캠페인",
+       "text_en": "The 'Brave Container Life' campaign"
+      },
+      {
+       "type": "text",
+       "text": "‘용기내는 생활 캠페인’은 소비자가 다회용기나 장바구니를 가지고 시장을 방문하도록 유도하고, 실제 구매 과정에서 일회용 포장재의 사용을 줄이는 경험을 제공하는 캠페인이다.\n\n참여 매장에서 다회용기를 사용한 소비자에게 종량제 봉투를 리워드로 제공하였다.\n\n캠페인의 취지와 참여 방법을 안내하는 가이드를 제작하고, 참여 매장을 쉽게 알아볼 수 있도록 캠페인 스티커를 디자인하였다. 인헌시장 지도와 함께 제로웨이스트를 실천할 수 있는 매장 정보도 제공하였다.",
+       "text_en": "The 'Brave Container Life' campaign encourages shoppers to come to the market with reusable containers or shopping bags, and gives them the experience of using less single-use packaging when they actually buy. (In Korean, yonggi means both 'container' and 'courage'.)\n\nShoppers who used a reusable container at a participating shop were given a pay-as-you-throw rubbish bag as a reward.\n\nWe made a guide explaining the campaign's purpose and how to take part, and designed campaign stickers so that participating shops were easy to recognise. Along with a map of Inhun Market, we also provided information on shops where zero waste could be practised."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "캠페인 브랜딩",
+       "caption_en": "Campaign branding",
+       "items": [
+        {
+         "src": "images/p022/06_branding_01.webp",
+         "alt": "캠페인 브랜딩",
+         "alt_en": "Campaign branding",
+         "w": 1262,
+         "h": 1790,
+         "zoom": true
+        },
+        {
+         "src": "images/p022/06_branding_02.webp",
+         "alt": "캠페인 브랜딩",
+         "alt_en": "Campaign branding",
+         "w": 1262,
+         "h": 1792,
+         "zoom": true
+        }
+       ],
+       "note": "06 / 사용자 확정 Equal 2."
+      },
+      {
+       "type": "heading",
+       "text": "시장 안에서 만들어지는 새로운 물건들",
+       "text_en": "New things made inside the market"
+      },
+      {
+       "type": "text",
+       "text": "소비자의 행동 변화와 함께 시장에서 사용되는 포장 방식에도 변화를 시도하였다.\n\n시장에서 발생하는 쌀포대를 활용하여 새로운 장바구니를 제작하고, 기존의 검은 비닐봉투를 대신할 수 있는 종이봉투를 매장에 제공하였다.\n\n시장에서 발생하는 자원을 새로운 용도로 활용하고, 기존의 판매 방식에서 일회용 포장재의 사용을 줄일 수 있는 대안을 실험하였다.",
+       "text_en": "Alongside changes in shoppers' behaviour, we also tried changing the packaging used in the market.\n\nWe made new shopping bags from rice sacks discarded in the market, and supplied shops with paper bags to replace the usual black plastic bags.\n\nWe experimented with alternatives that put the market's own resources to new uses and reduce single-use packaging within existing ways of selling."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "쌀포대 장바구니 및 종이봉투",
+       "caption_en": "Rice-sack shopping bags and paper bags",
+       "items": [
+        {
+         "src": "images/p022/08_products_01.webp",
+         "alt": "쌀포대 장바구니 및 종이봉투",
+         "alt_en": "Rice-sack shopping bags and paper bags",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p022/08_products_02.webp",
+         "alt": "쌀포대 장바구니 및 종이봉투",
+         "alt_en": "Rice-sack shopping bags and paper bags",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p022/08_products_03.webp",
+         "alt": "쌀포대 장바구니 및 종이봉투",
+         "alt_en": "Rice-sack shopping bags and paper bags",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "08 / HEIC 3개 웹용 변환; 원본 보존."
+      },
+      {
+       "type": "heading",
+       "text": "즐거운 경험으로 시작하는 제로웨이스트",
+       "text_en": "Zero waste that starts with an enjoyable experience"
+      },
+      {
+       "type": "text",
+       "text": "캠페인의 시작을 알리기 위해 시장 안에서 런칭 이벤트를 진행하였다.\n\n버려진 비닐과 포장재 등을 활용하여 쓰레기 몬스터 의상을 제작하고, 팀원들이 직접 이를 입고 시장을 돌아다니는 퍼포먼스를 진행하였다.\n\n시장 입구에 설치한 캠페인 부스에서는 방문자들이 참여할 수 있는 이벤트와 함께 캠페인의 취지와 참여 방법을 안내하였다.\n\n환경문제를 무겁고 당위적인 메시지로 전달하기보다는, 시장을 방문한 사람들이 호기심과 즐거움을 통해 자연스럽게 캠페인에 관심을 가지고 참여하도록 유도하였다.",
+       "text_en": "To mark the start of the campaign, we held a launch event in the market.\n\nWe made 'rubbish monster' costumes from discarded plastic and packaging, and team members wore them for a performance as they walked around the market.\n\nAt a campaign booth by the market entrance, we ran an event visitors could join and explained the campaign's purpose and how to take part.\n\nRather than delivering environmental problems as a heavy message of obligation, we encouraged people visiting the market to take an interest and join in naturally, through curiosity and fun."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 4",
+       "caption": "쓰레기 몬스터",
+       "caption_en": "Rubbish monsters",
+       "items": [
+        {
+         "src": "images/p022/09_monster_01.webp",
+         "alt": "쓰레기 몬스터",
+         "alt_en": "Rubbish monsters",
+         "w": 1236,
+         "h": 1634
+        },
+        {
+         "src": "images/p022/09_monster_02.webp",
+         "alt": "쓰레기 몬스터",
+         "alt_en": "Rubbish monsters",
+         "w": 1380,
+         "h": 1692
+        },
+        {
+         "src": "images/p022/09_monster_03.webp",
+         "alt": "쓰레기 몬스터",
+         "alt_en": "Rubbish monsters",
+         "w": 1354,
+         "h": 1668
+        },
+        {
+         "src": "images/p022/09_monster_04.webp",
+         "alt": "쓰레기 몬스터",
+         "alt_en": "Rubbish monsters",
+         "w": 1224,
+         "h": 1632
+        }
+       ],
+       "note": "09 / 4열×1행."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "런칭 이벤트 및 퍼포먼스",
+       "caption_en": "Launch event and performance",
+       "items": [
+        {
+         "src": "images/p022/10_launch_01.webp",
+         "alt": "런칭 이벤트 및 퍼포먼스",
+         "alt_en": "Launch event and performance",
+         "w": 2200,
+         "h": 1292
+        },
+        {
+         "src": "images/p022/10_launch_07.webp",
+         "alt": "런칭 이벤트 및 퍼포먼스",
+         "alt_en": "Launch event and performance",
+         "w": 1088,
+         "h": 1596
+        },
+        {
+         "src": "images/p022/10_launch_08.webp",
+         "alt": "런칭 이벤트 및 퍼포먼스",
+         "alt_en": "Launch event and performance",
+         "w": 2206,
+         "h": 1474
+        },
+        {
+         "src": "images/p022/10_launch_09.webp",
+         "alt": "런칭 이벤트 및 퍼포먼스",
+         "alt_en": "Launch event and performance",
+         "w": 2202,
+         "h": 1466
+        },
+        {
+         "src": "images/p022/10_launch_10.webp",
+         "alt": "런칭 이벤트 및 퍼포먼스",
+         "alt_en": "Launch event and performance",
+         "w": 1102,
+         "h": 1648
+        },
+        {
+         "src": "images/p022/10_launch_11.webp",
+         "alt": "런칭 이벤트 및 퍼포먼스",
+         "alt_en": "Launch event and performance",
+         "w": 1068,
+         "h": 1600
+        },
+        {
+         "src": "images/p022/10_launch_12.webp",
+         "alt": "런칭 이벤트 및 퍼포먼스",
+         "alt_en": "Launch event and performance",
+         "w": 2208,
+         "h": 1464
+        }
+       ],
+       "note": "10 / 3열×4행; 원본 비율 유지, 웹 최적화·Lazy Loading."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "13일 동안의 시장 실험",
+     "heading_en": "A 13-day experiment in the market",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "2022년 10월 29일부터 11월 10일까지 총 13일간 인헌시장에서 ‘용기내는 생활 캠페인’을 운영하였다.\n\n총 16개 매장이 캠페인에 참여하였으며, 캠페인 기간 동안 572회의 참여가 기록되었다. 참여 횟수는 리워드 제공 건수를 기준으로 집계하였다.\n\n소비자들은 직접 가져온 다회용기에 다양한 식재료와 음식을 담아 구매하며 제로웨이스트를 일상적인 시장 이용 과정에서 경험하였다.",
+       "text_en": "We ran the 'Brave Container Life' campaign at Inhun Market for 13 days, from 29 October to 10 November 2022.\n\nSixteen shops took part, and 572 instances of participation were recorded during the campaign. Participation was counted by the number of rewards given out.\n\nShoppers bought a range of ingredients and food in containers they had brought themselves, experiencing zero waste as part of their everyday use of the market."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p022/11_participation.webp",
+        "alt": "소비자의 다회용기 사용 기록",
+        "alt_en": "Shoppers' reusable-container records",
+        "w": 1080,
+        "h": 1080,
+        "caption": "소비자의 다회용기 사용 기록",
+        "caption_en": "Shoppers' reusable-container records",
+        "zoom": true
+       },
+       "note": "11 / 사용자 확정 60% 폭."
+      },
+      {
+       "type": "heading",
+       "text": "소비자의 경험과 인식의 변화",
+       "text_en": "Changes in shoppers' experience and perceptions"
+      },
+      {
+       "type": "text",
+       "text": "캠페인 이후 소비자들의 경험을 조사하였다.\n\n처음에는 번거롭게 느껴졌던 다회용기 사용이 반복적인 경험을 통해 익숙해지고, 오히려 구매한 음식을 바로 보관할 수 있어 편리하다는 반응이 있었다.\n\n캠페인에 참여하면서 제로웨이스트 실천이 가능하다는 자신감을 얻고, 이후에도 친환경적인 소비 행동을 지속하고 싶다는 의견도 확인할 수 있었다.",
+       "text_en": "After the campaign, we surveyed shoppers about their experience.\n\nUsing reusable containers, which at first felt like a hassle, became familiar through repetition; some even said it was convenient, because they could store the food they bought straight away.\n\nWe also heard that taking part in the campaign gave people confidence that zero waste was possible, and that they wanted to keep shopping in an eco-friendly way afterwards."
+      },
+      {
+       "type": "heading",
+       "text": "상인과 함께 만들어가는 변화",
+       "text_en": "Change made together with merchants"
+      },
+      {
+       "type": "text",
+       "text": "시장 상인들 역시 캠페인을 통해 소비자의 행동 변화를 경험하였다.\n\n다회용기를 사용하는 소비자가 늘어나면서 일회용 포장재의 사용과 비용을 줄일 수 있다는 가능성에 주목하였으며, 친환경적인 소비문화의 형성을 위해서는 상인과 소비자 모두의 변화가 필요하다는 점에 공감하였다.\n\n일부 상인은 캠페인이 지속되기를 희망하고 향후 협력에 대한 긍정적인 의견을 제시하였다.\n\n제로웨이스트 인헌시장은 환경문제에 대한 일방적인 메시지를 전달하는 것을 넘어, 사람들이 새로운 행동을 직접 경험할 수 있는 조건을 디자인하고, 그 경험을 통해 지역의 상인과 소비자가 함께 변화의 가능성을 발견하는 소셜디자인 실험이었다.",
+       "text_en": "Merchants also saw shoppers' behaviour change through the campaign.\n\nAs more shoppers used reusable containers, merchants noted the possibility of cutting the use and cost of single-use packaging, and agreed that forming an eco-friendly consumer culture needs change from both merchants and shoppers.\n\nSome merchants hoped the campaign would continue and spoke positively about working together in future.\n\nZero Waste Inhun Market went beyond delivering a one-way message about environmental problems. It was a social design experiment that designed the conditions for people to experience a new behaviour directly, and through that experience let local merchants and shoppers discover the possibility of change together."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 3",
+       "caption": "캠페인 인터뷰 영상",
+       "caption_en": "Campaign interviews",
+       "items": [
+        {
+         "caption": "",
+         "caption_en": "",
+         "src": "images/p022/13_interview_01.mp4",
+         "poster": "images/p022/13_interview_01_poster.webp",
+         "w": 1280,
+         "h": 720,
+         "alt": "캠페인 인터뷰 영상 1",
+         "alt_en": "Campaign interview 1"
+        },
+        {
+         "caption": "",
+         "caption_en": "",
+         "src": "images/p022/13_interview_02.mp4",
+         "poster": "images/p022/13_interview_02_poster.webp",
+         "w": 1280,
+         "h": 720,
+         "alt": "캠페인 인터뷰 영상 2",
+         "alt_en": "Campaign interview 2"
+        },
+        {
+         "caption": "",
+         "caption_en": "",
+         "src": "images/p022/13_interview_03.mp4",
+         "poster": "images/p022/13_interview_03_poster.webp",
+         "w": 1280,
+         "h": 720,
+         "alt": "캠페인 인터뷰 영상 3",
+         "alt_en": "Campaign interview 3"
+        }
+       ],
+       "note": "13 / MOV 3개 웹용 MP4 변환; 개별 클릭 재생, 소리 포함, 자동재생 없음. 영상 비율·내용·공개 동의 확인 후 게시. 모바일 반응형.",
+       "play": "click"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "선샤인 팀 단체사진",
+       "caption_en": "Sunshine team",
+       "items": [
+        {
+         "src": "images/p022/14_team.webp",
+         "alt": "선샤인 팀 단체사진",
+         "alt_en": "Sunshine team",
+         "w": 1500,
+         "h": 943
+        },
+        {
+         "src": "images/p022/14_team2.webp",
+         "alt": "선샤인 팀 단체사진",
+         "alt_en": "Sunshine team",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "14 / 두 번째 HEIC 웹용 변환. Outcomes 말미, Credits 앞. 04/05/07/12 미디어 생략, 본문 유지."
+      }
+     ]
+    }
+   ],
+   "knowledge": [
+    "KA005"
+   ],
+   "links": [],
+   "credits": [
+    {
+     "role": "지도교수",
+     "role_en": "Professor",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "Sunshine 팀",
+     "role_en": "Sunshine team",
+     "names": "구승연, 배정안, 전아련, 정선영, 정유정, 한의헌",
+     "names_en": "Seungyeon Koo, Jeongan Bae, Aryeon Jeon, Sunyoung Jung, Yujeong Jung, Euiheon Han"
+    }
+   ],
+   "cover": {
+    "video": "images/p022/cover.mp4",
+    "poster": "images/p022/cover_poster.webp",
+    "src": "images/p022/cover_poster.webp",
+    "muted": true,
+    "alt": "제로웨이스트 인헌시장 대표 영상",
+    "alt_en": "Zero Waste Inhun Market, key film",
+    "note": "Cover 전용: 상세 페이지 무음 자동재생·반복·playsinline. 약 116MB 원본은 웹용 최적화. 목록용 정지 프레임 별도 추출 후 Index H23 입력; 본문 중복 배치 금지."
+   },
    "format": "소셜디자인클럽 선샤인",
    "format_en": "Social design club Sunshine",
-   "partners": "",
-   "partners_en": "",
-   "summary": "재래시장의 비닐 사용처럼 굳어진 습관은 바꾸기 어렵다. 보상과 재미, 그리고 리더 집단의 실천으로 습관을 바꿔 본다.",
-   "summary_en": "Entrenched habits, like plastic bag use in traditional markets, are hard to change. Change the habit through rewards, fun and leaders practicing first.",
-   "images": [],
-   "links": [],
-   "pid": "P022",
-   "start_year": 2022,
-   "end_year": 2022,
-   "period": "2022"
+   "related": [
+    "sunshine-1-2020",
+    "sunshine-2-2021",
+    "sunshine-4-2023"
+   ]
   },
   {
    "id": "public-communication-design",
