@@ -2129,7 +2129,7 @@
       },
       {
        "type": "group",
-       "layout": "Full Width Stack",
+       "layout": "Equal 2",
        "caption": "기존 도시락 배송 및 돌봄 환경",
        "caption_en": "Existing lunch-box delivery and care conditions",
        "items": [
@@ -2163,7 +2163,7 @@
       },
       {
        "type": "image",
-       "layout": "Full Width",
+       "layout": "Standard",
        "image": {
         "src": "images/p020/02_process_01.webp",
         "alt": "소셜디자인 프로세스",
@@ -2178,7 +2178,7 @@
       },
       {
        "type": "image",
-       "layout": "Full Width",
+       "layout": "Standard",
        "image": {
         "src": "images/p020/03_consortium_01.webp",
         "alt": "지역 컨소시엄",
@@ -2320,7 +2320,7 @@
       },
       {
        "type": "group",
-       "layout": "Full Width Stack",
+       "layout": "Equal 3",
        "caption": "시범사업 현장",
        "caption_en": "The pilot",
        "items": [
