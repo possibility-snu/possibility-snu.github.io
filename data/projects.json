@@ -2110,8 +2110,7 @@
          "h": 1167
         }
        ],
-       "note": "발표자료 p.3–5 언론사 사진과 일치하는 경우 권리 확인 후 공개; 미승인 시 숨김.",
-       "hidden": true
+       "note": "발표자료 p.3–5 언론사 사진과 일치하는 경우 권리 확인 후 공개; 미승인 시 숨김."
       }
      ]
     },
@@ -2439,7 +2438,12 @@
     "sunshine-1-2020",
     "sunshine-3-2022",
     "sunshine-4-2023"
-   ]
+   ],
+   "cover": {
+    "src": "images/p021/cover.webp",
+    "alt": "안부신호등 대표 이미지",
+    "alt_en": "Greeting Signal key image"
+   }
   },
   {
    "id": "green-bag-2020",
