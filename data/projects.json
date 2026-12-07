@@ -2230,24 +2230,20 @@
        "text_en": "We devised a service model in which attendance and a check-in take place together during the short time visitors wait to receive their lunch boxes at Happy-in.\n\nWe added simple questions about physical and emotional condition and social relationships to the existing attendance record, and stored the answers as data so that managers could follow changes in each person's condition over time.\n\nTo this we added a function for sending the necessary welfare information by text message.\n\nThrough an early paper prototype of the interface, we worked out the service's flow and functions, and developed the check-in questions and support information through several rounds of feedback with the local consortium."
       },
       {
-       "type": "image",
-       "layout": "Full Width",
-       "image": {
-        "src": "images/p021/05_ideation_01.webp",
-        "alt": "서비스 아이디어 및 구조",
-        "alt_en": "Service idea and structure",
-        "w": 1500,
-        "h": 843,
-        "caption": "서비스 아이디어 및 구조",
-        "caption_en": "Service idea and structure"
-       }
-      },
-      {
        "type": "group",
-       "layout": "Full Width Stack",
-       "caption": "종이 프로토타입 및 피드백",
-       "caption_en": "Paper prototype and feedback",
+       "layout": "Equal 3",
+       "caption": "서비스 아이디어와 종이 프로토타입",
+       "caption_en": "Service idea and paper prototype",
        "items": [
+        {
+         "src": "images/p021/05_ideation_01.webp",
+         "alt": "서비스 아이디어 및 구조",
+         "alt_en": "Service idea and structure",
+         "w": 1500,
+         "h": 843,
+         "caption": "서비스 아이디어 및 구조",
+         "caption_en": "Service idea and structure"
+        },
         {
          "src": "images/p021/06_prototype_01.webp",
          "alt": "종이 프로토타입 및 피드백",
@@ -2286,15 +2282,6 @@
        "type": "text",
        "text": "해피인 앞에 두 대의 태블릿을 설치하고 안부신호등 서비스를 운영하기 시작하였다. 선샤인 팀원들은 직접 방문자들에게 사용 방법을 안내하고 응답을 도왔다.\n\n현장 적용 첫날 66명의 안부 데이터를 수집하였으며, 이후 약 한 달간 총 13회에 걸쳐 서비스를 운영하면서 하루 평균 80~100명가량의 안부를 확인하였다.\n\n실제로 축적된 데이터에서는 부정적인 응답이 반복되는 방문자들을 발견할 수 있었다.",
        "text_en": "We installed two tablets in front of Happy-in and began running the Greeting Signal service. Sunshine team members explained to visitors how to use it and helped them respond.\n\nOn the first day on site we collected check-in data from 66 people, and over about a month of 13 sessions we checked in with roughly 80 to 100 people a day on average.\n\nIn the data actually collected, we could find visitors whose negative answers were repeating."
-      },
-      {
-       "type": "video",
-       "layout": "Full Width",
-       "caption": "안부신호등 실제 운영 영상",
-       "caption_en": "Greeting Signal in operation",
-       "note": "인라인 재생, 클릭 재생, 소리 가능; 자동재생 없음.",
-       "src": "images/p021/08_pilot_01.mp4",
-       "poster": "images/p021/08_pilot_01_poster.webp"
       },
       {
        "type": "group",
@@ -2342,7 +2329,7 @@
       },
       {
        "type": "image",
-       "layout": "Full Width",
+       "layout": "Standard",
        "image": {
         "src": "images/p021/10_monitoring_01.webp",
         "alt": "안부 데이터 모니터링",
