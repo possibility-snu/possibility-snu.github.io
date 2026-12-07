@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-07",
  "note": "Archive 11 기준 3개 시리즈. projects 순서 = 편집 순서. Doughnut Design(S004)은 보류.",
  "series": [
   {
@@ -50,13 +50,15 @@
     "sunshine-1-2020",
     "sunshine-2-2021",
     "sunshine-3-2022",
-    "sunshine-4-2023"
+    "sunshine-4-2023",
+    "bottle-campus-2023"
    ],
    "pids": [
     "P020",
     "P021",
     "P022",
-    "P002"
+    "P002",
+    "P001"
    ]
   }
  ]
