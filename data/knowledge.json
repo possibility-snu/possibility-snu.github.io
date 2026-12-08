@@ -61,6 +61,18 @@
    "project": "sunshine-3-2022",
    "sheet_visibility": "검토 전",
    "note": "최종 발표자료 15p. 공개용 링크 및 공개 권한 확인 전 웹에서 숨김. 초기 리서치 발표자료는 내부 참고."
+  },
+  {
+   "id": "KA006",
+   "visible": false,
+   "type": "Online Activity Guide",
+   "year": "2024",
+   "title": "캠퍼스컵 크루 2024년 활동 매뉴얼",
+   "title_en": "",
+   "url": "https://app.notion.com/p/46545fc7439c484b89c381d2254e2b9f",
+   "project": "campus-cup-2024",
+   "sheet_visibility": "검토 전",
+   "note": "학생 발표자료 PDF 및 AI 디자인 원본 포함. 공개용 복제본·권한 검토 전 웹 숨김."
   }
  ]
 }

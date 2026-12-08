@@ -1466,26 +1466,722 @@
   },
   {
    "id": "campus-cup-2024",
-   "visible": false,
+   "pid": "P003",
+   "visible": true,
    "year": 2024,
+   "start_year": 2024,
+   "end_year": 2024,
+   "period": "2024",
+   "period_en": "",
    "title": "Campus Cup",
    "title_en": "Campus Cup",
+   "subtitle": "",
+   "subtitle_en": "",
    "areas": [
     "social",
     "circular"
    ],
+   "partners": "부천시, 가톨릭대학교, 부천대학교, 서울신학대학교, 유한대학교",
+   "partners_en": "Bucheon City, The Catholic University of Korea, Bucheon University, Seoul Theological University, Yuhan University",
+   "summary": "부천시의 4개 대학을 대상으로 다회용컵 사용문화를 정착시키기 위한 브랜딩 및 참여 디자인 프로젝트. 보틀캠퍼스 연구에서 축적한 경험을 바탕으로 캠페인의 브랜드 아이덴티티를 구축하고, 학생 서포터즈 모집, 친환경 체험 프로그램, 발대식 및 활동 가이드라인을 디자인하였다. 학생들이 캠페인의 주체가 되어 각자의 캠퍼스에서 지속가능한 문화를 만들어가고, 스스로 활동을 발전시킬 수 있는 초기 조건을 마련하고자 하였다.",
+   "summary_en": "A branding and participatory design project to establish a culture of reusable cups at four universities in Bucheon. Drawing on the experience built up in the Bottle Campus research, we created the campaign's brand identity and designed student supporter recruitment, eco-friendly activity programmes, a launch ceremony and activity guidelines. The aim was to set up the initial conditions for students to lead the campaign, build a sustainable culture on their own campuses and develop the activities themselves.",
+   "status": "원고·미디어 연결 / 세부 크레디트·공개권한 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "하나의 대학에서 네 개의 대학으로",
+     "heading_en": "From one university to four",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "2023년 환경부 연구과제로 진행한 보틀캠퍼스 프로젝트에서는 대학 내 다회용컵 순환시스템의 다양한 가능성을 탐구하고 서울대학교 캠퍼스에서 이를 실험하였다.\n\n이후 2024년 부천시는 경기도의 ‘1회용품 없는 특화지구 조성사업’을 통해 관내 4개 대학에 다회용컵 순환시스템을 도입하고자 하였다.\n\n가톨릭대학교, 부천대학교, 서울신학대학교, 유한대학교가 함께 참여하는 사업으로, 하나의 지자체가 여러 대학의 캠퍼스에서 동시에 다회용컵으로의 전환을 시도하는 사례였다.\n\n부천시는 다회용컵 사용문화를 정착시키기 위한 초기 브랜딩과 캠페인 기획을 보틀캠퍼스 연구팀에 요청하였다.",
+       "text_en": "The Bottle Campus project, carried out in 2023 as research for the Ministry of Environment, explored a range of possibilities for a reusable-cup circulation system within universities and tested them on the SNU campus.\n\nIn 2024, Bucheon City set out to introduce a reusable-cup circulation system at four universities in the city through Gyeonggi Province's programme for creating zones free of single-use products.\n\nWith The Catholic University of Korea, Bucheon University, Seoul Theological University and Yuhan University taking part together, it was a case of one local government attempting the switch to reusable cups on several university campuses at once.\n\nBucheon City asked the Bottle Campus research team for the initial branding and campaign planning needed to establish a culture of using reusable cups."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p003/01_background_01.webp",
+        "alt": "사업 배경",
+        "alt_en": "Background",
+        "w": 2400,
+        "h": 577,
+        "caption": "사업 배경",
+        "caption_en": "Background",
+        "zoom": true
+       },
+       "note": "01 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "정책에서 문화로",
+       "text_en": "From policy to culture"
+      },
+      {
+       "type": "text",
+       "text": "새로운 순환시스템이 도입된다고 해서 새로운 소비문화가 자연스럽게 형성되는 것은 아니다.\n\n지속가능한 캠퍼스를 만들기 위해서는 행정기관이나 대학의 정책뿐만 아니라 캠퍼스를 일상적으로 이용하는 학생들의 자발적인 참여가 중요하다.\n\n보틀캠퍼스에 참여했던 DISCO LAB과 SUNSHINE은 학생들이 캠페인의 주체가 되어 자신들의 캠퍼스를 변화시켜 나갈 수 있는 방법을 탐구하였다.\n\n보틀캠퍼스에서 시도했던 즐거운 친환경 캠페인의 흐름을 이어가며, 네 개의 디자인 방향을 설정하였다.\n\n학생들이 주인공 / 과정도 친환경 / 재미있어서 또 참여하는 / 성과가 바로 기록되는",
+       "text_en": "Introducing a new circulation system does not mean a new consumer culture will naturally form.\n\nMaking a sustainable campus requires not only the policies of administrations and universities, but also the voluntary participation of the students who use the campus every day.\n\nDISCO LAB and SUNSHINE, who had taken part in Bottle Campus, explored ways for students to become the leaders of the campaign and change their own campuses.\n\nContinuing the enjoyable eco-friendly campaigns tried in Bottle Campus, we set four design directions.\n\nStudents as the main characters / Eco-friendly in the process too / Fun enough to take part again / Results recorded straight away"
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "캠페인을 브랜드로 만들다",
+     "heading_en": "Turning a campaign into a brand",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "네 개의 대학이 함께 시작하는 캠페인인 만큼, 모든 대학이 공유할 수 있으면서도 각 대학의 특성에 따라 확장할 수 있는 브랜드가 필요하였다.\n\n쉽고 직관적이며, 시각화하기 좋고, 다양한 아이디어로 발전할 수 있는 이름으로 ‘캠퍼스컵(Campus Cup)’을 제안하였다. 캠퍼스에서 사용되는 다회용컵을 직접적으로 연상시키는 동시에 월드컵이나 아시안컵과 같은 경기대회의 의미를 담았다. 친환경적인 활동을 대학 간의 즐거운 교류와 건강한 경쟁으로 확장할 수 있는 이름이었다.\n\n브랜드의 시각적 아이덴티티 역시 이러한 방향을 바탕으로 구축하였다.",
+       "text_en": "As a campaign starting at four universities together, it needed a brand that all of them could share, yet that each could extend according to its own character.\n\nWe proposed 'Campus Cup' as a name that is easy, intuitive, good to visualise and able to grow into many ideas. It directly evokes the reusable cups used on campus, while also carrying the sense of a tournament, like the World Cup or the Asian Cup. It was a name that could extend eco-friendly activity into enjoyable exchange and healthy competition between universities.\n\nThe brand's visual identity was also built on this direction."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p003/03_identity_01.webp",
+        "alt": "브랜드 아이덴티티",
+        "alt_en": "Brand identity",
+        "w": 1412,
+        "h": 924,
+        "caption": "브랜드 아이덴티티",
+        "caption_en": "Brand identity",
+        "zoom": true
+       },
+       "note": "03 / 원본 비율 유지."
+      },
+      {
+       "type": "text",
+       "text": "로고와 함께 다양한 성격의 캐릭터를 개발하고, 캐릭터의 머리, 상체, 하체를 자유롭게 조합하여 새로운 캐릭터를 만들 수 있도록 디자인하였다. 완성된 그래픽을 사용하는 것에서 나아가 학생들 스스로 새로운 표현을 만들어갈 수 있는 확장 가능한 브랜드를 지향하였다.",
+       "text_en": "Alongside the logo, we developed characters with different personalities, designed so that their heads, upper bodies and lower bodies could be freely combined to make new characters. Going beyond using finished graphics, we aimed for an extendable brand through which students could create new expressions themselves."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p003/04_character_01.webp",
+        "alt": "캐릭터 시스템",
+        "alt_en": "Character system",
+        "w": 1676,
+        "h": 904,
+        "caption": "캐릭터 시스템",
+        "caption_en": "Character system",
+        "zoom": true
+       },
+       "note": "04 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "서포터즈가 아닌 크루",
+       "text_en": "A crew, not supporters"
+      },
+      {
+       "type": "text",
+       "text": "캠퍼스컵의 활동을 주도할 학생 서포터즈를 ‘캠퍼스컵 크루’라고 명명하였다.\n\n친환경 활동에 대한 책임과 의무를 강조하기보다, 새로운 친구들을 만나고 즐거운 경험을 하며 자신의 캠퍼스를 변화시켜 나갈 수 있다는 기대감을 전달하고자 하였다.\n\n‘강요보다는 즐거운 경험이 진짜 변화라고 생각하는 우리가 캠퍼스 크루로 지원해보는거야.’\n\n이러한 태도를 바탕으로 모집 포스터, 현수막, 온라인 소개 페이지, 카드뉴스 등 다양한 홍보물을 디자인하였다. 브랜드의 시각적 표현뿐만 아니라 학생들에게 말을 건네는 언어적 태도 역시 일관되게 유지하고자 하였다.",
+       "text_en": "We named the student supporters who would lead Campus Cup's activities the 'Campus Cup Crew'.\n\nRather than stressing responsibility and duty for eco-friendly activity, we wanted to convey the anticipation of meeting new friends, having enjoyable experiences and changing their own campuses.\n\n'We think enjoyable experiences, not pressure, are what really change things. So let's apply to be campus crew.'\n\nWith this attitude, we designed a range of promotional materials, including recruitment posters, banners, an online introduction page and card news. We tried to keep not only the brand's visual expression but also its verbal attitude in addressing students consistent."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p003/05_recruitment_01.webp",
+        "alt": "크루 모집 홍보",
+        "alt_en": "Crew recruitment",
+        "w": 1908,
+        "h": 1910,
+        "caption": "크루 모집 홍보",
+        "caption_en": "Crew recruitment",
+        "zoom": true
+       },
+       "note": "05 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "자신만의 유니폼을 만들어가는 경험",
+       "text_en": "Making a uniform your own"
+      },
+      {
+       "type": "text",
+       "text": "캠퍼스컵 크루의 소속감과 활동에 대한 자부심을 형성하기 위해 유니폼과 와펜 시스템을 디자인하였다.\n\n각 대학의 정체성을 표현하는 유니폼에 다양한 캐릭터와 리워드 와펜을 부착할 수 있도록 하였다. 활동에 참여하거나 다양한 성취를 이루는 과정에서 새로운 와펜을 획득하고, 이를 자신의 유니폼에 추가해 나가는 방식이다.\n\n유니폼이 단순히 소속을 나타내는 의류가 아니라 크루 각자의 경험과 활동을 기록하는 매개체가 되도록 하고자 하였다.",
+       "text_en": "To build Campus Cup Crew members' sense of belonging and pride in their activities, we designed a system of uniforms and patches.\n\nCharacters and reward patches can be attached to uniforms that express each university's identity. By taking part in activities or achieving things, crew members earn new patches and add them to their uniforms.\n\nWe wanted the uniform to be not just clothing that shows membership, but a medium that records each crew member's own experiences and activities."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "유니폼 및 와펜",
+       "caption_en": "Uniforms and patches",
+       "items": [
+        {
+         "src": "images/p003/06_uniform_00.webp",
+         "alt": "유니폼 및 와펜",
+         "alt_en": "Uniforms and patches",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/06_uniform_01.webp",
+         "alt": "유니폼 및 와펜",
+         "alt_en": "Uniforms and patches",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/06_uniform_02.webp",
+         "alt": "유니폼 및 와펜",
+         "alt_en": "Uniforms and patches",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/06_uniform_03.webp",
+         "alt": "유니폼 및 와펜",
+         "alt_en": "Uniforms and patches",
+         "w": 2400,
+         "h": 1350
+        },
+        {
+         "src": "images/p003/06_uniform_04.webp",
+         "alt": "유니폼 및 와펜",
+         "alt_en": "Uniforms and patches",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/06_uniform_05.webp",
+         "alt": "유니폼 및 와펜",
+         "alt_en": "Uniforms and patches",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/06_uniform_06.webp",
+         "alt": "유니폼 및 와펜",
+         "alt_en": "Uniforms and patches",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/07_patch_01.webp",
+         "alt": "유니폼 및 와펜",
+         "alt_en": "Uniforms and patches",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "06_Uniform_00~06 + 07_Patch_01 / 총 8장, 한 그룹. 원본 비율 유지. HEIC 웹 변환."
+      },
+      {
+       "type": "heading",
+       "text": "친환경적인 운동회, 올림컵",
+       "text_en": "An eco-friendly sports day: Olymcup"
+      },
+      {
+       "type": "text",
+       "text": "네 개 대학에서 모집된 크루들이 처음 만나 관계를 형성하고 캠페인의 아이디어를 함께 탐구하는 행사로 ‘올림컵(OLYMCUP)’을 기획하였다.\n\n올림컵은 친환경을 주제로 한 다양한 게임과 워크숍을 결합한 새로운 형식의 운동회이다. 보틀캠퍼스의 밤샘파티에서 시도했던 즐거움을 통한 참여 디자인을 대학 간의 스포츠와 교류의 형식으로 확장하였다.\n\n가톨릭대학교 체육관을 행사 공간으로 활용하고, 입구와 무대, 와펜 부스, 플레이그라운드, 워크숍 공간, 휴게공간 등을 캠퍼스컵의 시각적 정체성을 바탕으로 디자인하였다.",
+       "text_en": "We planned 'OLYMCUP' as an event where crew members recruited from the four universities would meet for the first time, form relationships and explore ideas for the campaign together.\n\nOlymcup is a new kind of sports day combining a range of games and workshops on eco-friendly themes. It extended the participatory design through enjoyment that we had tried at Bottle Campus's No Exit into the form of sport and exchange between universities.\n\nUsing the gymnasium of The Catholic University of Korea as the venue, we designed the entrance, stage, patch booth, playground, workshop space and rest areas on the basis of Campus Cup's visual identity."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p003/08_olymcup_01.webp",
+        "alt": "올림컵 아이덴티티",
+        "alt_en": "Olymcup identity",
+        "w": 3200,
+        "h": 1801,
+        "caption": "올림컵 아이덴티티",
+        "caption_en": "Olymcup identity",
+        "zoom": true
+       },
+       "note": "08 / 원본 비율 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "공간 디자인",
+       "caption_en": "Space design",
+       "items": [
+        {
+         "src": "images/p003/09_space_01.webp",
+         "alt": "공간 디자인",
+         "alt_en": "Space design",
+         "w": 2400,
+         "h": 1349
+        },
+        {
+         "src": "images/p003/09_space_02.webp",
+         "alt": "공간 디자인",
+         "alt_en": "Space design",
+         "w": 2400,
+         "h": 1350
+        }
+       ],
+       "note": "09 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "과정도 친환경적으로",
+       "text_en": "Eco-friendly in the process too"
+      },
+      {
+       "type": "text",
+       "text": "올림컵은 친환경을 주제로 하는 행사인 동시에 행사 과정 자체에서 친환경적인 생활 방식을 경험할 수 있도록 기획하였다.\n\n임시 행사 공간은 대여 가능한 구조물과 가구를 중심으로 구성하고, 골판지와 자투리 원단 등을 공간 연출 및 프로그램의 재료로 활용하는 방안을 마련하였다. 참여자들은 하루 동안 자신의 다회용컵을 반복해서 사용하고, 저탄소 식사와 간식을 경험하도록 하였다.\n\n친환경적이라는 메시지를 전달하는 것에 그치지 않고, 친환경적인 방식으로 행사를 만드는 과정 자체를 디자인의 대상으로 삼았다.",
+       "text_en": "Olymcup was planned as an event on eco-friendly themes that would also let people experience an eco-friendly way of life in the process of the event itself.\n\nThe temporary event space was built mainly from structures and furniture that could be rented, and we prepared ways to use materials such as cardboard and fabric scraps for staging and programmes. Participants used their own reusable cups again and again throughout the day and had low-carbon meals and snacks.\n\nGoing beyond delivering an eco-friendly message, we made the process of creating the event in an eco-friendly way the subject of design itself."
+      },
+      {
+       "type": "heading",
+       "text": "놀이를 통해 관계를 만들다",
+       "text_en": "Building relationships through play"
+      },
+      {
+       "type": "text",
+       "text": "올림컵의 프로그램은 크루들이 서로 알아가고, 함께 활동하며, 새로운 아이디어를 만들어가는 과정으로 구성하였다.",
+       "text_en": "Olymcup's programme was structured as a process in which crew members got to know each other, did things together and came up with new ideas."
+      },
+      {
+       "type": "heading",
+       "text": "친환경 MBTI",
+       "text_en": "Eco MBTI"
+      },
+      {
+       "type": "text",
+       "text": "친환경 활동에 대한 각자의 성향을 알아보는 간단한 테스트를 통해 자신을 소개하고, 학교별로 다양한 성향의 팀을 구성하도록 하였다.",
+       "text_en": "Through a simple test of each person's tendencies towards eco-friendly activity, participants introduced themselves, and teams with a mix of tendencies were formed for each university."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p003/12_mbti_01.webp",
+        "alt": "친환경 MBTI",
+        "alt_en": "Eco MBTI",
+        "w": 3200,
+        "h": 1816,
+        "caption": "친환경 MBTI",
+        "caption_en": "Eco MBTI",
+        "zoom": true
+       },
+       "note": "12 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "캠퍼스퐁",
+       "text_en": "Campus Pong"
+      },
+      {
+       "type": "text",
+       "text": "다회용컵에 탁구공을 던져 넣는 게임에 환경 퀴즈를 결합하였다. 친환경에 관한 정보를 놀이를 통해 자연스럽게 접하고 팀원들과 협력하는 프로그램이었다.",
+       "text_en": "We combined a game of throwing ping-pong balls into reusable cups with an environmental quiz. It was a programme for picking up information about sustainability naturally through play and working together as a team."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "캠퍼스퐁",
+       "caption_en": "Campus Pong",
+       "items": [
+        {
+         "src": "images/p003/13_campuspong_01.webp",
+         "alt": "캠퍼스퐁",
+         "alt_en": "Campus Pong",
+         "w": 2400,
+         "h": 1351
+        },
+        {
+         "src": "images/p003/13_campuspong_02.webp",
+         "alt": "캠퍼스퐁",
+         "alt_en": "Campus Pong",
+         "w": 2400,
+         "h": 1351
+        }
+       ],
+       "note": "13 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "업사이클링 핑퐁",
+       "text_en": "Upcycling ping-pong"
+      },
+      {
+       "type": "text",
+       "text": "버려진 다양한 소재를 활용하여 새로운 탁구 라켓을 제작하고, 이를 서로 교환하여 경기를 진행하도록 하였다.\n\n경기의 승패뿐 아니라 가장 좋은 성능의 라켓, 가장 웃긴 라켓, 가장 엉뚱한 라켓을 선정하는 과정도 마련하여 다양한 창의적 시도를 즐길 수 있도록 하였다.",
+       "text_en": "Participants made new ping-pong bats from a range of discarded materials, then swapped them with each other to play matches.\n\nBesides winning and losing, there were also awards for the best-performing bat, the funniest bat and the most bizarre bat, so that people could enjoy all kinds of creative attempts."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "업사이클링 핑퐁",
+       "caption_en": "Upcycling ping-pong",
+       "items": [
+        {
+         "src": "images/p003/14_upcyclepingpong_00.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 2400,
+         "h": 1348
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_01.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_02.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 2400,
+         "h": 1348
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_03.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 2400,
+         "h": 1348
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_04.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 2400,
+         "h": 1348
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_06.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_07.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_08.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_09.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_10.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_11.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_12.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_13.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/14_upcyclepingpong_14.webp",
+         "alt": "업사이클링 핑퐁",
+         "alt_en": "Upcycling ping-pong",
+         "w": 1349,
+         "h": 2400
+        }
+       ],
+       "note": "14_00~14 / 총 14장, 한 그룹. 05 없음. 원본 비율 유지. HEIC 웹 변환."
+      },
+      {
+       "type": "heading",
+       "text": "우리 학교의 캠페인을 상상하다",
+       "text_en": "Imagining a campaign for our own university"
+      },
+      {
+       "type": "text",
+       "text": "게임과 친환경적인 생활 경험을 통해 관계를 형성한 크루들은 본격적으로 자신들의 캠퍼스에 필요한 캠페인을 탐구하였다.\n\n각 대학의 지리적 특성, 학생들의 생활 동선, 다회용컵 사용과 반납 과정에서 예상되는 문제 등을 바탕으로 구체적인 캠페인 아이디어를 제안하도록 하였다.",
+       "text_en": "Having formed relationships through games and the experience of living sustainably, crew members then explored in earnest the campaigns their own campuses needed.\n\nBased on each university's geography, students' daily routes on campus and problems expected in using and returning reusable cups, they proposed concrete campaign ideas."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "아이디어 워크숍",
+       "caption_en": "Ideas workshop",
+       "items": [
+        {
+         "src": "images/p003/15_workshop_01.webp",
+         "alt": "아이디어 워크숍",
+         "alt_en": "Ideas workshop",
+         "w": 2400,
+         "h": 1346
+        },
+        {
+         "src": "images/p003/15_workshop_02.webp",
+         "alt": "아이디어 워크숍",
+         "alt_en": "Ideas workshop",
+         "w": 2400,
+         "h": 1350
+        },
+        {
+         "src": "images/p003/15_workshop_03.webp",
+         "alt": "아이디어 워크숍",
+         "alt_en": "Ideas workshop",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/15_workshop_04.webp",
+         "alt": "아이디어 워크숍",
+         "alt_en": "Ideas workshop",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/15_workshop_05.webp",
+         "alt": "아이디어 워크숍",
+         "alt_en": "Ideas workshop",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/15_workshop_06.webp",
+         "alt": "아이디어 워크숍",
+         "alt_en": "Ideas workshop",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/15_workshop_07.webp",
+         "alt": "아이디어 워크숍",
+         "alt_en": "Ideas workshop",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "15 / 원본 비율 유지. HEIC 웹 변환."
+      },
+      {
+       "type": "text",
+       "text": "마지막 프로그램에서는 캠페인 슬로건을 창작하고, 자투리 원단을 활용하여 각 팀의 포부를 담은 깃발을 제작하도록 하였다. 학생들이 이미 만들어진 캠페인에 참여하는 것이 아니라 자신들의 캠페인을 직접 상상하고 시각화하는 과정이었다.",
+       "text_en": "In the final programme, participants wrote campaign slogans and used fabric scraps to make flags expressing each team's ambitions. Rather than joining a campaign that had already been made, students imagined and visualised their own campaigns themselves."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "슬로건 및 깃발 제작",
+       "caption_en": "Making slogans and flags",
+       "items": [
+        {
+         "src": "images/p003/16_flag_01.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 2400,
+         "h": 1348
+        },
+        {
+         "src": "images/p003/16_flag_02.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p003/16_flag_03.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/16_flag_04.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/16_flag_05.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/16_flag_06.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/16_flag_07.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/16_flag_07b.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/16_flag_08.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p003/16_flag_09.webp",
+         "alt": "슬로건 및 깃발 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "16 / 원본 비율 유지. 07 동명 파일 2개 모두 별도 ID로 연결. 동일 이미지 여부 확인 후 중복이면 하나 제외. HEIC 웹 변환."
+      },
+      {
+       "type": "heading",
+       "text": "캠페인의 시작을 알리다",
+       "text_en": "Announcing the start of the campaign"
+      },
+      {
+       "type": "text",
+       "text": "2024년 10월 4일, 네 개 대학의 캠퍼스컵 크루가 공식적으로 활동을 시작하는 발대식을 마련하였다.\n\n올림컵 이후 각 대학의 크루들은 자신들의 캠퍼스에서 다회용컵 캠페인을 시작하기 위한 사전조사를 수행하였다. 발대식은 각 대학의 조사 결과와 캠페인 계획을 공유하고, 지자체와 대학, 시민들에게 학생들이 주도하는 새로운 캠페인의 시작을 알리는 자리로 기획되었다.",
+       "text_en": "On 4 October 2024, we held a launch ceremony at which the Campus Cup Crews of the four universities officially began their activities.\n\nAfter Olymcup, each university's crew carried out preliminary research to start a reusable-cup campaign on their own campus. The launch ceremony was planned as an occasion to share each university's findings and campaign plans, and to announce to the local government, the universities and citizens the start of a new, student-led campaign."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p003/17_launch_01.webp",
+        "alt": "발대식",
+        "alt_en": "Launch ceremony",
+        "w": 2400,
+        "h": 1800,
+        "caption": "발대식",
+        "caption_en": "Launch ceremony"
+       },
+       "note": "17 / 원본 비율 유지. HEIC 웹 변환."
+      },
+      {
+       "type": "heading",
+       "text": "스스로 진화할 수 있는 캠페인의 출발점",
+       "text_en": "A starting point for a campaign that can evolve by itself"
+      },
+      {
+       "type": "text",
+       "text": "캠퍼스컵의 디자인은 브랜드를 구축하고 크루를 모집하여 캠페인의 시작을 알리는 것에 그치지 않았다.\n\n학생들이 각자의 캠퍼스에서 주도적으로 캠페인을 기획하고 실행할 수 있도록 온라인 활동 매뉴얼을 개발하였다.\n\n보틀캠퍼스 연구에서 축적한 조사 방법과 경험을 바탕으로 캠퍼스 현황 조사, 관계자 인터뷰, 데이터 시각화, 목표 설정, 캠페인 기획과 실행, 성과측정 및 피드백에 이르는 활동 과정을 안내하였다.\n\n그러나 이는 정해진 방식대로 활동하도록 요구하는 엄격한 매뉴얼이 아니었다. 캠페인 경험이 없는 학생들이 막연함 없이 활동을 시작할 수 있도록 구체적인 방법과 사례를 제공하되, 각 대학의 상황과 학생들의 아이디어에 따라 자유롭게 변형하고 발전시킬 수 있도록 하였다.\n\n조합 가능한 캐릭터와 로고 등의 디자인 원본도 함께 제공하여 학생들이 각자의 캠페인에 필요한 시각적 결과물을 직접 만들어갈 수 있도록 하였다.\n\n디자인팀은 캠페인의 완성된 모습을 제시하기보다, 학생들이 스스로 캠페인을 만들어가고 실행의 경험을 통해 지속적으로 발전시킬 수 있는 초기 조건을 설계하고자 하였다.",
+       "text_en": "Campus Cup's design did not stop at building a brand, recruiting crew members and announcing the start of the campaign.\n\nSo that students could plan and run campaigns on their own campuses, we developed an online activity manual.\n\nDrawing on the research methods and experience accumulated in the Bottle Campus research, it guided them through a process of activities: surveying the state of the campus, interviewing stakeholders, visualising data, setting goals, planning and running a campaign, and measuring results and giving feedback.\n\nBut it was not a strict manual demanding that they follow a set method. It offered concrete methods and examples so that students with no campaign experience could start without feeling lost, while leaving them free to adapt and develop it according to each university's situation and their own ideas.\n\nWe also provided the original design files, such as the combinable characters and the logo, so that students could make the visual materials their own campaigns needed.\n\nRather than presenting a finished campaign, the design team set out to design the initial conditions for students to make their own campaigns and keep developing them through the experience of running them."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "하나의 출발점, 네 개의 캠페인",
+     "heading_en": "One starting point, four campaigns",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "캠퍼스컵은 네 개 대학에서 공통으로 사용할 수 있는 브랜드 아이덴티티를 구축하고, 캠퍼스컵 크루의 모집과 체험 프로그램, 발대식 및 활동 가이드라인으로 이어지는 캠페인의 초기 기반을 마련하였다.\n\n이후 각 대학은 자신들의 캠퍼스 환경과 구성원의 특성에 따라 자체적인 캠페인을 진행하였다.\n\n하나의 캠페인 모델을 여러 대학에 동일하게 적용하는 것이 아니라, 공통의 정체성과 활동의 출발점을 공유하면서 각 대학이 자신들의 방식으로 캠페인을 만들어가도록 하였다.",
+       "text_en": "Campus Cup built a brand identity that all four universities could use in common, and laid the initial groundwork for the campaign, from recruiting the Campus Cup Crew and the activity programmes to the launch ceremony and activity guidelines.\n\nEach university then ran its own campaign according to its campus environment and the character of its members.\n\nRather than applying one campaign model identically to several universities, we let each university make the campaign its own way, while sharing a common identity and starting point for its activities."
+      },
+      {
+       "type": "heading",
+       "text": "캠페인을 만드는 사람들을 위한 디자인",
+       "text_en": "Design for the people who make the campaign"
+      },
+      {
+       "type": "text",
+       "text": "보틀캠퍼스 연구가 대학 내 다회용컵 순환시스템의 가능성을 탐구하였다면, 캠퍼스컵은 이러한 변화가 학생들이 주도하는 캠퍼스 문화로 발전할 수 있는 가능성을 탐구하였다.\n\n디자이너가 직접 캠페인을 수행하는 것을 넘어, 다른 사람들이 새로운 변화를 만들어갈 수 있도록 브랜드와 경험, 방법과 도구를 제공하는 것이 이번 프로젝트의 중요한 역할이었다.\n\n캠퍼스컵은 캠페인을 디자인하는 것에서 나아가 캠페인이 스스로 진화할 수 있는 조건을 디자인하고자 한 소셜디자인 프로젝트였다.",
+       "text_en": "If the Bottle Campus research explored the possibilities of a reusable-cup circulation system within universities, Campus Cup explored the possibility of such change growing into a campus culture led by students.\n\nAn important role of this project was to go beyond designers running a campaign themselves, and to provide the brand, experiences, methods and tools that let other people make new change.\n\nCampus Cup was a social design project that went beyond designing a campaign, setting out to design the conditions in which a campaign could evolve by itself."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p003/22_team_01.webp",
+        "alt": "팀 단체사진 01",
+        "alt_en": "Team",
+        "w": 1800,
+        "h": 2400,
+        "caption": "팀 단체사진 01",
+        "caption_en": "Team"
+       },
+       "note": "22_01 / 원본 비율 유지. Credits 앞."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p003/22_team_02.webp",
+        "alt": "팀 단체사진 02",
+        "alt_en": "Team",
+        "w": 2400,
+        "h": 1648,
+        "caption": "팀 단체사진 02",
+        "caption_en": "Team"
+       },
+       "note": "22_02 / 원본 비율 유지. Credits 앞."
+      }
+     ]
+    }
+   ],
+   "knowledge": [
+    "KA006"
+   ],
+   "links": [],
+   "credits": [
+    {
+     "role": "기획·디자인·운영",
+     "role_en": "Planning, design and running",
+     "names": "DISCO LAB, SUNSHINE",
+     "names_en": "DISCO LAB, SUNSHINE"
+    }
+   ],
+   "cover": {
+    "embed": "https://drive.google.com/file/d/1ggvVT-LNFbDRI8QkGOClG8eraOpjajQ2/preview",
+    "url": "https://drive.google.com/file/d/1ggvVT-LNFbDRI8QkGOClG8eraOpjajQ2/view",
+    "caption": "대표 영상",
+    "caption_en": "Key film",
+    "src": "images/p003/cover.webp",
+    "w": 2400,
+    "h": 1519,
+    "alt": "Campus Cup 대표 영상",
+    "alt_en": "Campus Cup, key film",
+    "note": "드라이브 영상(누르면 재생, 800MB라 사이트에 올리지 않음). 카드 이미지는 P003_Cover.png."
+   },
    "format": "산학연구",
    "format_en": "Industry–academic research",
-   "partners": "부천시",
-   "partners_en": "Bucheon City",
-   "summary": "서울대 보틀캠퍼스 캠페인은 좋은 모델이지만, 추가 확장은 어렵다. 대학의 과감한 결정과 보틀캠퍼스만큼 유쾌한 캠페인이 함께한다면 가능하다.",
-   "summary_en": "SNU’s Bottle Campus is a good model, but expanding it further is hard. It is possible with bold decisions from universities and campaigns as joyful as Bottle Campus.",
-   "images": [],
-   "links": [],
-   "pid": "P003",
-   "start_year": 2024,
-   "end_year": 2024,
-   "period": "2024"
+   "related": [
+    "bottle-campus-2023",
+    "sunshine-4-2023"
+   ]
   },
   {
    "id": "bottle-campus-2023",
