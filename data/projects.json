@@ -1967,26 +1967,677 @@
   },
   {
    "id": "sunshine-4-2023",
-   "visible": false,
+   "pid": "P002",
+   "visible": true,
    "year": 2023,
-   "title": "밤샘파티",
-   "title_en": "All-Night Party",
+   "start_year": 2023,
+   "end_year": 2023,
+   "period": "2023.08.19–08.20",
+   "period_en": "19–20 Aug 2023",
+   "title": "No Exit: 밤샘파티",
+   "title_en": "No Exit: All-Night Party",
+   "subtitle": "",
+   "subtitle_en": "",
    "areas": [
     "social",
     "circular"
    ],
+   "partners": "서울대학교 문화예술원, 보틀팩토리",
+   "partners_en": "SNU Arts and Culture Center, Bottle Factory",
+   "summary": "친환경적인 생활 방식을 즐거운 문화적 경험으로 전환하기 위한 소셜디자인 프로젝트. 보틀캠퍼스 프로젝트의 일환으로 기획된 밤샘파티는 아이디어 워크숍과 디제잉 파티를 결합한 7시간의 밤샘 행사이다. 최소한의 에너지와 자원으로 파티를 즐기는 경험을 통해 친환경에 대한 새로운 인식을 만들어가고, 지속가능한 캠퍼스를 함께 만들어갈 학생들의 자발적인 참여를 이끌어내고자 하였다.",
+   "summary_en": "A social design project that set out to turn an eco-friendly way of life into an enjoyable cultural experience. Planned as part of the Bottle Campus project, No Exit was a seven-hour all-night event combining an ideas workshop with a DJ party. Through the experience of partying with as little energy and as few resources as possible, we aimed to build a new perception of living sustainably and to draw voluntary participation from students who would go on to help make a sustainable campus.",
+   "status": "원고·이미지 연결 / 커버 영상 및 14번 후속 자료 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "밤을 새워 놀 만큼 즐거운 친환경",
+     "heading_en": "Eco-friendly enough to stay up all night for",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "밤을 새워 논다는 것은 그만큼 즐거운 시간을 보낸다는 의미이기도 하다. 그렇다면 친환경 캠페인도 밤을 새워 놀 만큼 재미있을 수 있을까?\n\n무더운 여름밤, 에어컨 없이 전력 사용마저 최소화한 공간에서 사람들과 함께 밤을 지새우며 노는 것. 일반적으로 불편함과 절제를 연상시키는 친환경을 전혀 다른 방식으로 경험하도록 하는 것이 밤샘파티의 출발점이었다.\n\n보틀캠퍼스 프로젝트의 본격적인 교내 캠페인을 앞두고, 지속가능한 캠퍼스를 함께 만들어갈 잠재적인 서포터즈들을 한자리에 모으고자 하였다. 환경문제에 대한 메시지를 전달하는 것에 앞서, 이들에게 강력한 한 번의 경험과 특별한 하루의 기억을 만들어주고자 하였다.\n\n밤샘파티라는 형식은 이러한 기대와 경험을 만들어내기 위한 디자인적 장치였다.",
+       "text_en": "Staying up all night means having that much fun. So could an eco-friendly campaign be fun enough to stay up all night for?\n\nSpending a hot summer night with other people in a space without air conditioning, keeping even electricity to a minimum: experiencing sustainability, usually associated with discomfort and restraint, in an entirely different way was the starting point of No Exit.\n\nAhead of the Bottle Campus project's main campaign on campus, we wanted to bring together potential supporters who would help make a sustainable campus. Before delivering a message about environmental problems, we wanted to give them one powerful experience and the memory of a special day.\n\nThe format of an all-night party was a design device for creating that anticipation and experience."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "행사 소개 및 분위기",
+       "caption_en": "The event and its atmosphere",
+       "items": [
+        {
+         "src": "images/p002/01_intro_01.webp",
+         "alt": "행사 소개 및 분위기",
+         "alt_en": "The event and its atmosphere",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p002/01_intro_02.webp",
+         "alt": "행사 소개 및 분위기",
+         "alt_en": "The event and its atmosphere",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p002/01_intro_03.webp",
+         "alt": "행사 소개 및 분위기",
+         "alt_en": "The event and its atmosphere",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p002/01_intro_04.webp",
+         "alt": "행사 소개 및 분위기",
+         "alt_en": "The event and its atmosphere",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p002/01_intro_05.webp",
+         "alt": "행사 소개 및 분위기",
+         "alt_en": "The event and its atmosphere",
+         "w": 2400,
+         "h": 1642
+        },
+        {
+         "src": "images/p002/01_intro_06.webp",
+         "alt": "행사 소개 및 분위기",
+         "alt_en": "The event and its atmosphere",
+         "w": 2400,
+         "h": 1590
+        }
+       ],
+       "note": "01 / 원본 비율 유지."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "쓸모를 다한 공간에서 새로운 쓸모를",
+     "heading_en": "A new use for a space that had outlived its use",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "행사 장소인 서울대학교 제1파워플랜트는 기존의 기능을 다하고 새로운 쓰임을 찾아가고 있던 건물이었다. 에어컨조차 없는 비어 있는 공간이었지만, 오히려 이러한 공간의 조건을 밤샘파티의 중요한 요소로 활용하였다.\n\n새로운 시설을 갖추고 쾌적한 환경을 만드는 대신, 주어진 공간과 최소한의 에너지를 활용하여 얼마나 즐거운 경험을 만들어낼 수 있는지 실험하고자 하였다.",
+       "text_en": "The venue, SNU's No. 1 Power Plant, was a building that had outlived its original function and was finding a new use. It was an empty space without even air conditioning, but we used these conditions as an important part of the party.\n\nRather than installing new facilities and making a comfortable environment, we set out to test how enjoyable an experience we could create with the space we had and a minimum of energy.",
+       "note": "02 미디어 미업로드: 본문만 표시."
+      },
+      {
+       "type": "heading",
+       "text": "더위를 식히는 새로운 방법",
+       "text_en": "A new way to cool down"
+      },
+      {
+       "type": "text",
+       "text": "에어컨이 없는 공간에서 무더운 여름밤을 보내기 위해 새로운 방식의 냉방 경험을 디자인하였다.\n\n얼음을 띄운 미니 풀장을 마련하여 참여자들이 함께 발을 담그고 더위를 식힐 수 있도록 하였다. 또한 선풍기와 시원한 해변 영상이 프로젝션되는 휴게공간을 조성하였다. 공간 전체의 온도를 낮추는 기존의 냉방 방식 대신, 신체의 감각과 시각적 경험을 활용하여 시원함을 느낄 수 있는 환경을 만들고자 하였다.\n\n더위를 식히는 행위 자체가 사람들이 함께 즐기고 관계를 형성하는 파티의 한 장면이 되도록 하였다.",
+       "text_en": "To get through a hot summer night in a space without air conditioning, we designed a new kind of cooling experience.\n\nWe set up a mini pool with floating ice where participants could cool their feet together, and created a rest area with fans and projected footage of a cool beach. Instead of conventional cooling that lowers the temperature of the whole space, we aimed to create an environment where people feel cool through their bodily senses and visual experience.\n\nWe made cooling down itself one of the party's scenes, something people enjoy together and through which they form relationships."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "얼음 풀장과 휴게공간",
+       "caption_en": "Ice pool and rest area",
+       "items": [
+        {
+         "src": "images/p002/03_cooling_01.webp",
+         "alt": "얼음 풀장과 휴게공간",
+         "alt_en": "Ice pool and rest area",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/03_cooling_02.webp",
+         "alt": "얼음 풀장과 휴게공간",
+         "alt_en": "Ice pool and rest area",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "03 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "하나의 컵으로 밤을 지새우다",
+       "text_en": "One cup, all night"
+      },
+      {
+       "type": "text",
+       "text": "파티에 입장하는 모든 참여자에게 하나의 다회용컵을 제공하였다.\n\n행사에서는 가벼운 알코올 음료, 에너지드링크, 주스 등 다양한 종류의 음료를 준비하였다. 참여자들은 새로운 음료를 마실 때마다 자신이 가지고 있는 컵을 간단히 세척하고 다시 사용하였다.\n\n다양한 음료를 제공한 것은 하나의 컵을 여러 번 사용하는 경험을 의도적으로 만들어내기 위한 것이었다. 밤새 하나의 컵만으로도 충분히 파티를 즐길 수 있으며, 이러한 반복 사용이 그다지 불편하지 않다는 것을 참여자 스스로 경험하도록 하였다.",
+       "text_en": "Everyone entering the party was given a single reusable cup.\n\nWe prepared a variety of drinks, including light alcoholic drinks, energy drinks and juice. Each time participants had a new drink, they gave their cup a quick rinse and used it again.\n\nOffering many drinks was meant to deliberately create the experience of using one cup many times. We let participants find out for themselves that one cup is enough to enjoy a whole night's party, and that using it again and again is not much trouble."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p002/04_cup_01.webp",
+        "alt": "다회용컵 사용",
+        "alt_en": "Using reusable cups",
+        "w": 1800,
+        "h": 2400,
+        "caption": "다회용컵 사용",
+        "caption_en": "Using reusable cups"
+       },
+       "note": "04 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "접시까지 먹어버리는 파티",
+       "text_en": "A party where you eat the plate too"
+      },
+      {
+       "type": "text",
+       "text": "파티에서 제공하는 음식에도 제로웨이스트의 원칙을 적용하였다.\n\n일회용 접시를 사용하는 대신 쌀뻥튀기를 접시로 활용하였다. 음식을 먹고 난 후에는 음식을 담았던 접시마저 먹어버리는 방식이었다. 쓰레기를 줄이기 위해 불편함을 감수하는 것이 아니라, 쓰레기가 발생하지 않는 새로운 식사 방식을 재미있는 경험으로 제안하였다.",
+       "text_en": "We applied zero-waste principles to the food served at the party too.\n\nInstead of disposable plates, we used puffed rice cakes as plates. After eating, you ate the plate that had held your food as well. Rather than putting up with inconvenience to reduce waste, we proposed a new, playful way of eating that creates no rubbish."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "쌀뻥튀기 접시와 음식",
+       "caption_en": "Puffed-rice plates and food",
+       "items": [
+        {
+         "src": "images/p002/05_food_01.webp",
+         "alt": "쌀뻥튀기 접시와 음식",
+         "alt_en": "Puffed-rice plates and food",
+         "w": 1080,
+         "h": 1440
+        },
+        {
+         "src": "images/p002/05_food_02.webp",
+         "alt": "쌀뻥튀기 접시와 음식",
+         "alt_en": "Puffed-rice plates and food",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p002/05_food_03.webp",
+         "alt": "쌀뻥튀기 접시와 음식",
+         "alt_en": "Puffed-rice plates and food",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "05 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "놀이와 탐구의 경계에서",
+       "text_en": "Between play and inquiry"
+      },
+      {
+       "type": "text",
+       "text": "밤샘파티는 친환경 체험 부스, 네 가지 미션, 디제잉 파티로 구성되었다. 입장 후 참여자들은 업사이클 티셔츠 만들기, 나만의 다회용컵 꾸미기, 친환경 냉방 체험 등 다양한 프로그램을 자유롭게 경험하였다.\n\n이후 밤새 진행되는 네 가지 미션을 통해 처음 만난 사람들과 관계를 형성하고, 환경문제에 대해 이야기하며, 지속가능한 캠퍼스의 모습을 함께 상상하였다.",
+       "text_en": "No Exit was made up of eco-friendly activity booths, four missions and a DJ party. After entering, participants freely tried a range of programmes, such as making upcycled T-shirts, decorating their own reusable cups and trying out eco-friendly cooling.\n\nThrough four missions that ran through the night, they then formed relationships with people they had just met, talked about environmental problems and imagined together what a sustainable campus could look like."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "오픈 및 부스체험",
+       "caption_en": "Opening and activity booths",
+       "items": [
+        {
+         "src": "images/p002/06_booth_01.webp",
+         "alt": "오픈 및 부스체험",
+         "alt_en": "Opening and activity booths",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/06_booth_02.webp",
+         "alt": "오픈 및 부스체험",
+         "alt_en": "Opening and activity booths",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/06_booth_03.webp",
+         "alt": "오픈 및 부스체험",
+         "alt_en": "Opening and activity booths",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/06_booth_04.webp",
+         "alt": "오픈 및 부스체험",
+         "alt_en": "Opening and activity booths",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/06_booth_05.webp",
+         "alt": "오픈 및 부스체험",
+         "alt_en": "Opening and activity booths",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/06_booth_06.webp",
+         "alt": "오픈 및 부스체험",
+         "alt_en": "Opening and activity booths",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "06 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "Mission 01. 리얼 아이스 브레이킹",
+       "text_en": "Mission 01. Real ice-breaking"
+      },
+      {
+       "type": "text",
+       "text": "서로의 어색함을 없애는 아이스 브레이킹을 실제 얼음을 부수고 옮기는 신체적 놀이로 전환하였다. 얼음을 매개로 처음 만난 참여자들이 자연스럽게 서로를 알아가는 시간을 만들었다.",
+       "text_en": "We turned ice-breaking, the activity that removes awkwardness between people, into a physical game of actually breaking and carrying ice. With ice as the medium, participants who had just met got to know each other naturally."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "리얼 아이스 브레이킹",
+       "caption_en": "Real ice-breaking",
+       "items": [
+        {
+         "src": "images/p002/07_mission1_01.webp",
+         "alt": "리얼 아이스 브레이킹",
+         "alt_en": "Real ice-breaking",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/07_mission1_02.webp",
+         "alt": "리얼 아이스 브레이킹",
+         "alt_en": "Real ice-breaking",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/07_mission1_03.webp",
+         "alt": "리얼 아이스 브레이킹",
+         "alt_en": "Real ice-breaking",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/07_mission1_04.webp",
+         "alt": "리얼 아이스 브레이킹",
+         "alt_en": "Real ice-breaking",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "07 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "Mission 02. 토론 빙고",
+       "text_en": "Mission 02. Debate bingo"
+      },
+      {
+       "type": "text",
+       "text": "토론과 게임의 형식을 결합하여 환경문제에 대한 다양한 생각을 나누도록 하였다. 진지한 주제에 대해 이야기하면서도 게임의 즐거움을 경험할 수 있는 프로그램이었다.",
+       "text_en": "Combining the formats of debate and game, we had participants share a range of views on environmental problems. It was a programme in which they could talk about serious topics while also enjoying a game."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "토론 빙고",
+       "caption_en": "Debate bingo",
+       "items": [
+        {
+         "src": "images/p002/08_mission2_01.webp",
+         "alt": "토론 빙고",
+         "alt_en": "Debate bingo",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/08_mission2_02.webp",
+         "alt": "토론 빙고",
+         "alt_en": "Debate bingo",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "08 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "Mission 03. SNU 커피로드",
+       "text_en": "Mission 03. SNU Coffee Road"
+      },
+      {
+       "type": "text",
+       "text": "다회용컵에 담은 커피 한 잔과 함께 즐길 수 있는 서울대학교 캠퍼스의 특별한 산책 코스를 기획하고 제안하는 시간이었다. 친환경적인 행동을 캠퍼스에서 경험할 수 있는 일상의 즐거움과 연결하고자 하였다.",
+       "text_en": "Participants planned and proposed special walking routes around the SNU campus to enjoy with a coffee in a reusable cup. The aim was to connect eco-friendly behaviour with everyday pleasures that can be had on campus."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "SNU 커피로드",
+       "caption_en": "SNU Coffee Road",
+       "items": [
+        {
+         "src": "images/p002/09_mission3_01.webp",
+         "alt": "SNU 커피로드",
+         "alt_en": "SNU Coffee Road",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/09_mission3_02.webp",
+         "alt": "SNU 커피로드",
+         "alt_en": "SNU Coffee Road",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/09_mission3_03.webp",
+         "alt": "SNU 커피로드",
+         "alt_en": "SNU Coffee Road",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/09_mission3_04.webp",
+         "alt": "SNU 커피로드",
+         "alt_en": "SNU Coffee Road",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/09_mission3_05.webp",
+         "alt": "SNU 커피로드",
+         "alt_en": "SNU Coffee Road",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/09_mission3_06.webp",
+         "alt": "SNU 커피로드",
+         "alt_en": "SNU Coffee Road",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/09_mission3_07.webp",
+         "alt": "SNU 커피로드",
+         "alt_en": "SNU Coffee Road",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "09 / 7장, 3열 기준 마지막 행 1장. 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "Mission 04. 캠페인 상상",
+       "text_en": "Mission 04. Imagining the campaign"
+      },
+      {
+       "type": "text",
+       "text": "10월 교내 캠페인에서 사용될 슬로건을 직접 창작하고, 캠페인 가랜드와 플래그를 제작하였다. 학생들이 환경 캠페인의 참여자를 넘어 캠페인을 함께 만들어가는 기획자가 되는 과정이었다.",
+       "text_en": "Participants wrote their own slogans for the on-campus campaign in October and made campaign garlands and flags. It was a process in which students went beyond taking part in an environmental campaign to become its planners, making it together."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "슬로건 및 플래그 제작",
+       "caption_en": "Making slogans and flags",
+       "items": [
+        {
+         "src": "images/p002/10_mission4_01.webp",
+         "alt": "슬로건 및 플래그 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/10_mission4_02.webp",
+         "alt": "슬로건 및 플래그 제작",
+         "alt_en": "Making slogans and flags",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "10 / 원본 비율 유지."
+      },
+      {
+       "type": "text",
+       "text": "이러한 미션 사이에 디제잉 파티를 배치하여 생각하고 이야기하는 시간과 음악을 즐기는 시간이 하나의 경험으로 이어지도록 구성하였다.",
+       "text_en": "We placed DJ sets between the missions, so that time spent thinking and talking and time spent enjoying music flowed into a single experience."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "디제잉 파티",
+       "caption_en": "DJ party",
+       "items": [
+        {
+         "src": "images/p002/11_party_01.webp",
+         "alt": "디제잉 파티",
+         "alt_en": "DJ party",
+         "w": 2400,
+         "h": 1590
+        },
+        {
+         "src": "images/p002/11_party_02.webp",
+         "alt": "디제잉 파티",
+         "alt_en": "DJ party",
+         "w": 2400,
+         "h": 1590
+        },
+        {
+         "src": "images/p002/11_party_03.webp",
+         "alt": "디제잉 파티",
+         "alt_en": "DJ party",
+         "w": 2400,
+         "h": 1590
+        }
+       ],
+       "note": "11 / 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "참여하는 사람에서 참여를 디자인하는 사람으로",
+       "text_en": "From taking part to designing participation"
+      },
+      {
+       "type": "text",
+       "text": "선샤인팀은 밤샘파티의 전체 프로그램을 기획하고, 참여 방식과 운영 환경을 설계하였다. 행사 당일 선샤인팀은 운영팀으로 참여하였고, 실제 워크숍과 미션의 주체는 그날 처음 만난 학생들이었다.\n\n서로 알지 못했던 사람들이 하나의 공간에서 밤을 함께 보내며 관계를 형성하고, 이야기를 나누고, 새로운 아이디어를 만들어내도록 하는 것이 프로그램 설계의 중요한 목적이었다.\n\n또한 워크숍에서는 서울대학교 캠퍼스 내 다회용컵 사용을 활성화하기 위한 구체적인 아이디어를 참여 학생들과 함께 탐구하였다. 학생들이 자신의 경험을 바탕으로 지속가능한 캠퍼스를 위한 실천 방법을 함께 상상하도록 하였다.",
+       "text_en": "The Sunshine team planned No Exit's whole programme and designed how people would take part and the conditions for running it. On the day, Sunshine took part as the operating team; the people actually doing the workshops and missions were students meeting for the first time.\n\nAn important aim of the programme design was for people who did not know each other to spend a night together in one space, form relationships, talk and come up with new ideas.\n\nIn the workshop, we also explored with the students concrete ideas for encouraging the use of reusable cups on the SNU campus, so that they imagined together, from their own experience, ways of acting for a sustainable campus."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "워크숍 참여 및 협업",
+       "caption_en": "Workshop and collaboration",
+       "items": [
+        {
+         "src": "images/p002/12_workshop_01.webp",
+         "alt": "워크숍 참여 및 협업",
+         "alt_en": "Workshop and collaboration",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p002/12_workshop_02.webp",
+         "alt": "워크숍 참여 및 협업",
+         "alt_en": "Workshop and collaboration",
+         "w": 2400,
+         "h": 1590
+        },
+        {
+         "src": "images/p002/12_workshop_03.webp",
+         "alt": "워크숍 참여 및 협업",
+         "alt_en": "Workshop and collaboration",
+         "w": 2400,
+         "h": 1590
+        }
+       ],
+       "note": "12 / 원본 비율 유지."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "한 번의 밤샘, 하나의 기억",
+     "heading_en": "One all-nighter, one memory",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "2023년 8월 19일 밤 10시부터 다음 날 새벽 5시까지 서울대학교 제1파워플랜트에서 밤샘파티를 개최하였다.\n\n참여자들은 에어컨이 없는 공간에서 새로운 방식으로 더위를 식히고, 하나의 다회용컵을 반복해서 사용하며, 접시까지 먹어버리는 제로웨이스트 식사를 경험하였다. 음식 제공 과정에서는 실제로 쓰레기가 발생하지 않는 제로웨이스트를 실현하였다.\n\n또한 처음 만난 학생들이 네 가지 미션을 통해 서로의 생각을 나누고, 지속가능한 캠퍼스를 만들어가기 위한 다양한 아이디어를 제안하는 시간을 가졌다.",
+       "text_en": "We held No Exit at SNU's No. 1 Power Plant from 10 pm on 19 August 2023 until 5 am the next day.\n\nParticipants cooled down in new ways in a space without air conditioning, used a single reusable cup over and over, and experienced a zero-waste meal in which they ate the plate too. In serving the food, we achieved genuine zero waste, with no rubbish produced.\n\nStudents meeting for the first time also shared their thoughts through the four missions and proposed a range of ideas for making a sustainable campus."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p002/13_event_01.webp",
+        "alt": "행사 기록 — 대표 이미지",
+        "alt_en": "Event record",
+        "w": 2400,
+        "h": 1600,
+        "caption": "행사 기록 — 대표 이미지",
+        "caption_en": "Event record"
+       },
+       "note": "13 / Event_01 단독 Full Width (100%), 원본 비율 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 4",
+       "caption": "행사 기록",
+       "caption_en": "Event record",
+       "items": [
+        {
+         "src": "images/p002/13_event_02.webp",
+         "alt": "행사 기록",
+         "alt_en": "Event record",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/13_event_03.webp",
+         "alt": "행사 기록",
+         "alt_en": "Event record",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/13_event_04.webp",
+         "alt": "행사 기록",
+         "alt_en": "Event record",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/13_event_05.webp",
+         "alt": "행사 기록",
+         "alt_en": "Event record",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/13_event_06.webp",
+         "alt": "행사 기록",
+         "alt_en": "Event record",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p002/13_event_07.webp",
+         "alt": "행사 기록",
+         "alt_en": "Event record",
+         "w": 1080,
+         "h": 1440
+        },
+        {
+         "src": "images/p002/13_event_08.webp",
+         "alt": "행사 기록",
+         "alt_en": "Event record",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "13 / Event_02~08, 4열 기준 4장 + 3장. 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "하룻밤의 경험에서 캠퍼스의 변화로",
+       "text_en": "From one night’s experience to change on campus"
+      },
+      {
+       "type": "text",
+       "text": "밤샘파티에서의 활동은 행사 당일의 경험으로 끝나지 않았다. 마지막 프로그램에서 참여 학생들이 직접 창작한 슬로건과 캠페인 플래그는 10월부터 11월까지 진행된 보틀캠퍼스의 실제 교내 캠페인에 활용되었다.\n\n밤샘파티는 새로운 생활 방식을 경험하는 공간인 동시에, 학생들이 이후의 캠페인을 함께 만들어가는 참여형 기획의 장이었다. 친환경을 실천해야 하는 이유를 설명하기보다 친환경이 즐거울 수 있다는 기억을 만들고, 그 경험을 실제 변화를 만들어가는 참여로 연결하고자 한 소셜디자인 실험이었다.",
+       "text_en": "What happened at No Exit did not end with the event itself. The slogans and campaign flags that participants made in the final programme were used in Bottle Campus's actual on-campus campaign, which ran from October to November.\n\nNo Exit was both a space for experiencing a new way of life and a participatory planning session in which students went on to make the later campaign together. Rather than explaining why we should act sustainably, it was a social design experiment that set out to create the memory that sustainability can be enjoyable, and to connect that experience to taking part in making real change.",
+       "note": "14 After: 추후 실캠페인 플래그 사진 추가 예정. 현재 본문만 표시, 빈 미디어 영역 숨김."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p002/15_team_01.webp",
+        "alt": "선샤인 팀 단체사진",
+        "alt_en": "Sunshine team",
+        "w": 2400,
+        "h": 1799,
+        "caption": "선샤인 팀 단체사진",
+        "caption_en": "Sunshine team"
+       },
+       "note": "15 / Outcomes 말미, Credits 앞."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
+   "links": [
+    {
+     "label": "No Exit: 밤샘파티",
+     "label_en": "No Exit: event page (in Korean)",
+     "source": "서울대학교 문화예술원",
+     "source_en": "SNU Arts and Culture Center",
+     "type": "Institution",
+     "url": "https://culture.snu.ac.kr/event/no-exit/"
+    }
+   ],
+   "credits": [
+    {
+     "role": "기획·운영",
+     "role_en": "Planning and running",
+     "names": "SUNSHINE, DISCO LAB, 보틀팩토리",
+     "names_en": "SUNSHINE, DISCO LAB, Bottle Factory"
+    },
+    {
+     "role": "지도교수",
+     "role_en": "Professor",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "공동연구",
+     "role_en": "Co-researcher",
+     "names": "정다운",
+     "names_en": "Daun Jung"
+    }
+   ],
+   "cover": {
+    "embed": "https://drive.google.com/file/d/1h_LAjhBoIa3YgL_sE2unexj8Ytbd49cw/preview",
+    "url": "https://drive.google.com/file/d/1h_LAjhBoIa3YgL_sE2unexj8Ytbd49cw/view",
+    "caption": "대표 영상",
+    "caption_en": "Key film",
+    "src": "images/p002/13_event_01.webp",
+    "w": 2400,
+    "h": 1600,
+    "note": "드라이브 영상(누르면 재생). 목록·카드 이미지는 사용자가 줄 정지 프레임으로 교체 예정(임시: Event_01).",
+    "alt": "No Exit: 밤샘파티 대표 영상",
+    "alt_en": "No Exit: All-Night Party, key film"
+   },
    "format": "소셜디자인클럽 선샤인",
    "format_en": "Social design club Sunshine",
-   "partners": "",
-   "partners_en": "",
-   "summary": "친환경 캠페인은 소수만 참여하고 재미가 없다. 클럽파티 이상의 재미를 주는 친환경 캠페인이라면 능동적인 참여가 가능하다.",
-   "summary_en": "Eco campaigns attract only a few and aren’t fun. An eco campaign more fun than a club party can bring active participation.",
-   "images": [],
-   "links": [],
-   "pid": "P002",
-   "start_year": 2023,
-   "end_year": 2023,
-   "period": "2023"
+   "related": [
+    "bottle-campus-2023",
+    "campus-cup-2024"
+   ]
   },
   {
    "id": "physical-graphics-2023",
