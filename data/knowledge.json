@@ -73,6 +73,18 @@
    "project": "campus-cup-2024",
    "sheet_visibility": "검토 전",
    "note": "학생 발표자료 PDF 및 AI 디자인 원본 포함. 공개용 복제본·권한 검토 전 웹 숨김."
+  },
+  {
+   "id": "KA007",
+   "visible": false,
+   "type": "Report",
+   "year": "2025",
+   "title": "도넛마을 만들기 최종보고서",
+   "title_en": "",
+   "url": "https://docs.google.com/presentation/d/1Gtq3R3uuI2ZsBqob8FBcZ7E0BoG2VW5p/preview",
+   "project": "donut-greenpeace-2025",
+   "sheet_visibility": "공개 예정",
+   "note": "사용자 공개 결정. 외부 열람 권한 및 공동연구 자료 공개 범위 확인 후 게재."
   }
  ]
 }

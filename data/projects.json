@@ -5293,6 +5293,734 @@
    "start_year": 2018,
    "end_year": 2018,
    "period": "2018"
+  },
+  {
+   "id": "donut-greenpeace-2025",
+   "pid": "P013",
+   "visible": true,
+   "year": 2025,
+   "start_year": 2025,
+   "end_year": 2025,
+   "period": "2025.03.01–2025.07.31",
+   "period_en": "1 Mar – 31 Jul 2025",
+   "title": "도넛마을 만들기",
+   "title_en": "Build Your Donut Town",
+   "subtitle": "with Greenpeace",
+   "subtitle_en": "with Greenpeace",
+   "areas": [
+    "social",
+    "circular"
+   ],
+   "partners": "그린피스",
+   "partners_en": "Greenpeace",
+   "summary": "디자인은 어떻게 사람들의 참여를 이끌어낼 수 있는가? 시민들이 어렵고 낯설게 느끼는 환경정책 참여를 쉽고 재미있는 경험으로 전환하기 위한 디자인 연구 프로젝트이다. 그린피스의 웰빙 이코노미 캠페인과 연계하여 도넛 경제학의 개념을 적용한 시민참여형 보드게임을 개발하였다. 세 차례의 시민참여 워크숍을 통해 캠페인 시나리오를 실험하고 발전시키며, 참여를 이끌어내는 디자인의 조건과 사회변화의 테스트베드로서 디자인의 가능성을 탐구하였다.",
+   "summary_en": "How can design draw people into taking part? This design research project set out to turn participation in environmental policy, which citizens often find difficult and unfamiliar, into an easy and enjoyable experience. Linked to Greenpeace's Well-being Economy campaign, we developed a participatory board game applying the concept of Doughnut Economics. Through three citizen workshops we tested and developed campaign scenarios, exploring the conditions of design that draws people in and the potential of design as a testbed for social change.",
+   "status": "원고·미디어 연결 / Layout 검토 / 그린피스 자문위원 실명 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "참여를 이끌어내는 디자인",
+     "heading_en": "Design that draws people in",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "사회와 환경의 긍정적인 변화를 위해서는 시민들의 자발적인 참여가 중요하다. 그러나 사회적 문제에 공감하는 것과 실제로 사회적 변화에 참여하는 것 사이에는 상당한 거리가 존재한다.\n\n특히 정책이나 예산과 관련된 영역은 시민들이 자신의 일상과 직접적으로 연결하기 어렵고, 전문적인 지식과 경험이 필요한 일로 인식되기 쉽다.\n\n만약 이러한 활동을 쉽고 재미있는 경험으로 전환할 수 있다면 참여의 장벽을 낮출 수 있지 않을까? 시민들이 자신의 경험과 생각을 자유롭게 이야기하고, 다른 사람들과 함께 사회의 변화를 상상하는 과정이 즐거운 경험이 된다면, 정책 참여에 대한 인식도 달라질 수 있지 않을까?\n\n이러한 질문에서 연구를 시작하였다.",
+       "text_en": "Citizens' voluntary participation is important for positive change in society and the environment. Yet there is a considerable distance between sympathising with a social problem and actually taking part in social change.\n\nAreas related to policy and budgets in particular are hard for citizens to connect directly with their daily lives, and are easily seen as requiring specialist knowledge and experience.\n\nIf such activities could be turned into easy and enjoyable experiences, could the barriers to participation be lowered? What if the process of citizens talking freely about their experiences and ideas, and imagining change in society together with others, could be an enjoyable experience?"
+      },
+      {
+       "type": "heading",
+       "text": "그린피스와 함께하는 시민참여 캠페인",
+       "text_en": "A citizen participation campaign with Greenpeace"
+      },
+      {
+       "type": "text",
+       "text": "2025년 그린피스는 경제적 성장 중심의 사회에서 벗어나 사람들의 삶의 질과 사회적 공정성, 환경적 지속가능성을 추구하는 웰빙 이코노미(Well-being Economy) 캠페인을 준비하고 있었다.\n\n서울대학교 순환디자인연구실 DISCO LAB은 그린피스와 협력하여 시민들이 이러한 사회적 가치를 바탕으로 환경정책에 참여할 수 있는 새로운 캠페인 방식을 탐구하였다.\n\n시민들이 지역사회의 문제를 발견하고 직접 정책을 제안할 수 있는 주민참여예산 제도를 구체적인 참여의 대상으로 설정하고, 그린피스 캠페인의 핵심 개념인 도넛 경제학을 시민참여 프로그램의 설계에 적용하였다.",
+       "text_en": "In 2025, Greenpeace was preparing a Well-being Economy campaign, pursuing people's quality of life, social fairness and environmental sustainability, away from a society centred on economic growth.\n\nWorking with Greenpeace, DISCO LAB, the circular design lab at Seoul National University, explored a new campaign approach through which citizens could take part in environmental policy on the basis of these social values.\n\nWe set participatory budgeting, a system through which residents can identify problems in their community and propose policies directly, as the concrete object of participation, and set out to turn Doughnut Economics, a key concept of Greenpeace's campaign, into a participatory experience for citizens."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p013/01_background_01.webp",
+        "alt": "캠페인 배경",
+        "alt_en": "Campaign background",
+        "w": 833,
+        "h": 833,
+        "caption": "캠페인 배경",
+        "caption_en": "Campaign background"
+       },
+       "note": "01 / 1장. 원본 비율 유지."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "시민참여의 장벽을 발견하다",
+     "heading_en": "Finding the barriers to participation",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "웰빙 이코노미, 시민참여정책, 스페큘러티브 디자인에 대한 이론적 배경과 국내외 사례를 조사하고, 시민참여 활동에 대한 경험과 관심을 가진 시민들을 대상으로 인터뷰를 진행하였다.\n\n정책과 예산이라는 언어가 주는 심리적 거리감, 복잡한 제안서 작성 과정, 참여 경험의 부족 등 시민참여를 어렵게 만드는 다양한 요인을 살펴보았다.\n\n이를 바탕으로 시민들이 쉽게 접근하고, 자신의 생각을 자유롭게 표현하며, 다른 사람들과 협력할 수 있는 참여 방식을 탐구하였다.",
+       "text_en": "We researched the theoretical background of the well-being economy, participatory policy and speculative design, along with cases in Korea and abroad, and interviewed citizens with experience of and interest in civic participation.\n\nWe looked at the many factors that make participation difficult: the psychological distance created by the language of policy and budgets, the complicated process of writing proposals, and a lack of experience in taking part.\n\nOn this basis, we explored forms of participation that citizens could easily approach, in which they could express their ideas freely and work with others."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "사전 시민 인터뷰",
+       "caption_en": "Preliminary interviews with citizens",
+       "items": [
+        {
+         "src": "images/p013/04_interview_01.webp",
+         "alt": "사전 시민 인터뷰",
+         "alt_en": "Preliminary interviews with citizens",
+         "w": 2133,
+         "h": 1597
+        },
+        {
+         "src": "images/p013/04_interview_02.webp",
+         "alt": "사전 시민 인터뷰",
+         "alt_en": "Preliminary interviews with citizens",
+         "w": 2135,
+         "h": 1131
+        }
+       ],
+       "note": "04 / 2장. 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "보드게임이라는 매개체",
+       "text_en": "The board game as a medium"
+      },
+      {
+       "type": "text",
+       "text": "복잡하고 어렵게 느껴지는 정책 참여를 친숙하고 즐거운 경험으로 전환하기 위한 매개체로 보드게임에 주목하였다.\n\n보드게임이라는 형식 안에서는 자신의 의견을 표현하는 것이 하나의 놀이가 되고, 다른 사람들과의 토론은 게임을 진행하는 과정이 되며, 공동의 아이디어를 만들어내는 것은 게임의 목표가 된다.\n\n시민들이 정책에 참여하고 있다는 부담감 없이 자연스럽게 사회적 문제를 이야기하고, 해결책을 상상하며, 서로 협력할 수 있는 환경을 디자인하고자 하였다.",
+       "text_en": "We turned to the board game as a medium for turning policy participation, which can feel complicated and difficult, into a familiar and enjoyable experience.\n\nWithin the form of a board game, expressing your opinion becomes a kind of play, discussion with others becomes the way the game proceeds, and creating shared ideas becomes the goal of the game.\n\nWe set out to design an environment where citizens could talk about social problems naturally, imagine solutions and work together, without the pressure of feeling they were taking part in policy."
+      },
+      {
+       "type": "heading",
+       "text": "시민들과 함께 발전시키는 디자인",
+       "text_en": "Design developed with citizens"
+      },
+      {
+       "type": "text",
+       "text": "보드게임과 시민참여 워크숍의 시나리오를 개발하고 세 차례에 걸쳐 시민들과 실험하였다.",
+       "text_en": "We developed scenarios for the board game and for citizen workshops, and tested them with citizens three times."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p013/02_researchprocess_01.webp",
+        "alt": "연구 프로세스",
+        "alt_en": "Research process",
+        "w": 2220,
+        "h": 508,
+        "caption": "연구 프로세스",
+        "caption_en": "Research process",
+        "zoom": true
+       },
+       "note": "02 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "text",
+       "text": "첫 번째 워크숍에서는 환경문제와 시민참여에 대한 서로 다른 관심도를 가진 시민들을 대상으로 카드게임의 초기 가능성을 탐구하였다.",
+       "text_en": "In the first workshop, we explored the early potential of a card game with citizens who had different levels of interest in environmental issues and civic participation."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p013/06_prototype1_01.webp",
+        "alt": "1차 프로토타입",
+        "alt_en": "First prototype",
+        "w": 1726,
+        "h": 980,
+        "caption": "1차 프로토타입",
+        "caption_en": "First prototype"
+       },
+       "note": "06 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "1차 워크숍",
+       "caption_en": "First workshop",
+       "items": [
+        {
+         "src": "images/p013/07_workshop1_01.webp",
+         "alt": "1차 워크숍",
+         "alt_en": "First workshop",
+         "w": 2133,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/07_workshop1_02.webp",
+         "alt": "1차 워크숍",
+         "alt_en": "First workshop",
+         "w": 2133,
+         "h": 1422
+        },
+        {
+         "src": "images/p013/07_workshop1_03.webp",
+         "alt": "1차 워크숍",
+         "alt_en": "First workshop",
+         "w": 2133,
+         "h": 1422
+        },
+        {
+         "src": "images/p013/07_workshop1_04.webp",
+         "alt": "1차 워크숍",
+         "alt_en": "First workshop",
+         "w": 2133,
+         "h": 1422
+        },
+        {
+         "src": "images/p013/07_workshop1_05.webp",
+         "alt": "1차 워크숍",
+         "alt_en": "First workshop",
+         "w": 2133,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/07_workshop1_06.webp",
+         "alt": "1차 워크숍",
+         "alt_en": "First workshop",
+         "w": 2135,
+         "h": 1418
+        },
+        {
+         "src": "images/p013/07_workshop1_07.webp",
+         "alt": "1차 워크숍",
+         "alt_en": "First workshop",
+         "w": 2133,
+         "h": 1420
+        }
+       ],
+       "note": "07 / 7장. 원본 비율 유지."
+      },
+      {
+       "type": "text",
+       "text": "두 번째 워크숍에서는 첫 번째 실험에서 발견한 참여의 어려움을 바탕으로 게임의 난이도와 구조, 재미의 요소를 발전시켰다.",
+       "text_en": "In the second workshop, building on the difficulties of participation found in the first experiment, we developed the game's difficulty, structure and elements of fun."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p013/09_prototype2_01.webp",
+        "alt": "2차 프로토타입",
+        "alt_en": "Second prototype",
+        "w": 1610,
+        "h": 1032,
+        "caption": "2차 프로토타입",
+        "caption_en": "Second prototype"
+       },
+       "note": "09 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "2차 워크숍",
+       "caption_en": "Second workshop",
+       "items": [
+        {
+         "src": "images/p013/10_workshop2_01.webp",
+         "alt": "2차 워크숍",
+         "alt_en": "Second workshop",
+         "w": 2133,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/10_workshop2_02.webp",
+         "alt": "2차 워크숍",
+         "alt_en": "Second workshop",
+         "w": 2133,
+         "h": 1422
+        },
+        {
+         "src": "images/p013/10_workshop2_03.webp",
+         "alt": "2차 워크숍",
+         "alt_en": "Second workshop",
+         "w": 2133,
+         "h": 1422
+        },
+        {
+         "src": "images/p013/10_workshop2_04.webp",
+         "alt": "2차 워크숍",
+         "alt_en": "Second workshop",
+         "w": 2133,
+         "h": 1422
+        },
+        {
+         "src": "images/p013/10_workshop2_05.webp",
+         "alt": "2차 워크숍",
+         "alt_en": "Second workshop",
+         "w": 2133,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/10_workshop2_06.webp",
+         "alt": "2차 워크숍",
+         "alt_en": "Second workshop",
+         "w": 2133,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/10_workshop2_07.webp",
+         "alt": "2차 워크숍",
+         "alt_en": "Second workshop",
+         "w": 2133,
+         "h": 1420
+        }
+       ],
+       "note": "10 / 7장. 원본 비율 유지."
+      },
+      {
+       "type": "text",
+       "text": "시민들의 반응을 관찰하고 의견을 수렴하는 과정을 반복하며, 세 번째 워크숍을 위한 보드게임 ‘도넛마을 만들기’의 프로토타입을 완성하였다.\n\n시민들은 디자인이 완성된 이후에 초대되는 사용자가 아니라 디자인이 만들어지는 과정에 함께 참여하는 공동 창작자였다.",
+       "text_en": "Repeating the process of observing citizens' responses and gathering their views, we completed the prototype of the board game 'Build Your Donut Town' for the third workshop.\n\nCitizens were not users invited in after the design was finished, but co-creators who took part in the process of making it."
+      },
+      {
+       "type": "heading",
+       "text": "도넛마을 만들기",
+       "text_en": "Build Your Donut Town"
+      },
+      {
+       "type": "text",
+       "text": "도넛 경제학은 모든 사람이 기본적인 삶을 영위할 수 있는 사회적 하한선과 지구 환경을 보존하기 위한 생태적 상한선 사이에서 균형을 이루는 사회를 지향한다. 이러한 도넛 형태의 경제학 모델을 하나의 가상 마을로 전환하였다.\n\n참여자들은 도넛마을의 주민이 되어 마을에 존재하는 사회문제와 환경문제를 발견하고, 다른 주민들과 협력하여 두 영역의 문제를 함께 해결할 수 있는 아이디어를 만들어간다.\n\n복잡한 사회경제적 개념을 이해하는 데 그치지 않고, 이를 자신의 지역사회를 바라보고 새로운 가능성을 상상하는 사고의 도구로 활용하도록 하였다.",
+       "text_en": "Doughnut Economics aims for a society that is balanced between a social foundation, below which no one should fall short of the essentials of life, and an ecological ceiling that protects the planet. We turned this doughnut-shaped model of economics into a fictional town.\n\nParticipants become residents of Donut Town, discover the social and environmental problems that exist there, and work with other residents to come up with ideas that solve problems in both areas together.\n\nRather than stopping at understanding a complex socio-economic concept, we let participants use it as a thinking tool for looking at their own communities and imagining new possibilities."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p013/15_board_01.webp",
+        "alt": "도넛마을 게임 보드",
+        "alt_en": "Donut Town game board",
+        "w": 1136,
+        "h": 1142,
+        "caption": "도넛마을 게임 보드",
+        "caption_en": "Donut Town game board",
+        "zoom": true
+       },
+       "note": "15 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "누구나 도넛마을의 주민이 될 수 있도록",
+       "text_en": "So that anyone can live in Donut Town"
+      },
+      {
+       "type": "text",
+       "text": "도넛을 모티브로 한 캐릭터와 따뜻하고 친근한 시각적 아이덴티티를 개발하였다.\n\n참여자들에게는 집짓는 도넛, 글쓰는 도넛, 말하는 도넛, 돈세는 도넛, 밥주는 도넛이라는 다섯 가지 역할이 주어진다. 전문적인 지식이나 특별한 능력이 없어도 각자의 역할을 통해 게임에 참여하고 공동의 결과물에 기여할 수 있도록 하였다.\n\n게임의 그래픽과 캐릭터, 언어적 표현, 참여자의 역할에 이르기까지 시민들이 부담 없이 참여할 수 있는 분위기를 일관되게 디자인하였다.",
+       "text_en": "We developed doughnut-inspired characters and a warm, friendly visual identity.\n\nParticipants are given five roles: the building doughnut, the writing doughnut, the talking doughnut, the counting doughnut and the feeding doughnut. Even without specialist knowledge or particular abilities, each person can take part in the game through their role and contribute to the shared result.\n\nFrom the game's graphics and characters to its language and the participants' roles, we consistently designed an atmosphere in which citizens could take part without feeling burdened."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p013/13_identity_01.webp",
+        "alt": "시각적 아이덴티티",
+        "alt_en": "Visual identity",
+        "w": 2276,
+        "h": 1048,
+        "caption": "시각적 아이덴티티",
+        "caption_en": "Visual identity",
+        "zoom": true
+       },
+       "note": "13 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p013/14_character_01.webp",
+        "alt": "캐릭터와 주민 역할",
+        "alt_en": "Characters and resident roles",
+        "w": 2262,
+        "h": 606,
+        "caption": "캐릭터와 주민 역할",
+        "caption_en": "Characters and resident roles",
+        "zoom": true
+       },
+       "note": "14 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "도넛마을 준비하기",
+       "text_en": "Getting Donut Town ready"
+      },
+      {
+       "type": "text",
+       "text": "게임의 첫 번째 단계에서는 참여자들이 자신이 살아가는 지역의 다양한 사회문제와 환경문제를 살펴본다. 자신에게 익숙하거나 관심 있는 문제 카드를 선택하고, 카드 뒷면에 문제를 해결할 수 있는 아이디어를 자유롭게 작성한다.\n\n아이디어를 제안할 때마다 도넛마을의 화폐인 클로버를 획득한다. 일상적인 경험에서 출발하여 자신의 생각을 표현하는 작은 참여를 반복함으로써, 이후의 복합적인 문제 해결 과정에 자연스럽게 진입할 수 있도록 하였다.",
+       "text_en": "In the first stage of the game, participants look at a range of social and environmental problems in the area where they live. They choose problem cards that are familiar to them or that interest them, and freely write ideas for solving the problem on the back of the card.\n\nEach time they propose an idea, they earn clovers, Donut Town's currency. By repeating small acts of participation that start from everyday experience and express their own thoughts, they could enter the later process of solving more complex problems naturally."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p013/16_problemcards_01.webp",
+        "alt": "사회·환경문제 카드",
+        "alt_en": "Social and environmental problem cards",
+        "w": 2250,
+        "h": 884,
+        "caption": "사회·환경문제 카드",
+        "caption_en": "Social and environmental problem cards",
+        "zoom": true
+       },
+       "note": "16 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p013/19_game1_00.webp",
+        "alt": "1부 게임 안내",
+        "alt_en": "Part 1 game guide",
+        "w": 2133,
+        "h": 1420,
+        "caption": "1부 게임 안내",
+        "caption_en": "Part 1 game guide",
+        "zoom": true
+       },
+       "note": "19_00 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "1부 게임",
+       "caption_en": "Part 1 of the game",
+       "items": [
+        {
+         "src": "images/p013/19_game1_01.webp",
+         "alt": "1부 게임",
+         "alt_en": "Part 1 of the game",
+         "w": 2131,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/19_game1_02.webp",
+         "alt": "1부 게임",
+         "alt_en": "Part 1 of the game",
+         "w": 2133,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/19_game1_03.webp",
+         "alt": "1부 게임",
+         "alt_en": "Part 1 of the game",
+         "w": 2133,
+         "h": 1418
+        }
+       ],
+       "note": "19_01~03 / 3장. 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "함께 만들어가는 도넛마을",
+       "text_en": "Building Donut Town together"
+      },
+      {
+       "type": "text",
+       "text": "두 번째 단계에서는 사회문제 카드와 환경문제 카드를 조합하여 여러 문제를 동시에 해결할 수 있는 아이디어를 만들어낸다. 참여자들은 서로의 생각을 나누고, 필요한 경우 클로버를 사용하여 새로운 해결 방법이나 전문가의 도움을 얻을 수 있다.",
+       "text_en": "In the second stage, participants combine social problem cards and environmental problem cards to come up with ideas that solve several problems at once. They share their thinking with each other and, when needed, use clovers to get new methods or help from an expert."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p013/17_hintcards_01.webp",
+        "alt": "방법 카드와 찬스 카드",
+        "alt_en": "Method cards and chance cards",
+        "w": 2234,
+        "h": 940,
+        "caption": "방법 카드와 찬스 카드",
+        "caption_en": "Method cards and chance cards",
+        "zoom": true
+       },
+       "note": "17 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p013/18_gameelements_01.webp",
+        "alt": "아이디어 카드와 클로버",
+        "alt_en": "Idea cards and clovers",
+        "w": 2200,
+        "h": 908,
+        "caption": "아이디어 카드와 클로버",
+        "caption_en": "Idea cards and clovers",
+        "zoom": true
+       },
+       "note": "18 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "text",
+       "text": "완성된 아이디어는 문제 카드와 아이디어 카드를 결합한 입체적인 건물로 구현된다. 건물을 하나씩 도넛 보드 위에 세워가며 참여자들은 함께 하나의 마을을 완성한다.\n\n자신의 생각이 구체적인 형태로 나타나고 다른 사람들의 아이디어와 연결되면서 하나의 공동체를 만들어가는 과정 자체가 참여의 즐거움과 성취감이 되도록 하였다.",
+       "text_en": "A finished idea is built as a three-dimensional building combining the problem cards and the idea card. Putting up buildings one by one on the doughnut board, participants complete a town together.\n\nAs their ideas take concrete form and connect with other people's ideas, the process of making a community itself becomes a source of enjoyment and achievement in taking part."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "2부 게임",
+       "caption_en": "Part 2 of the game",
+       "items": [
+        {
+         "src": "images/p013/20_game2_01.webp",
+         "alt": "2부 게임",
+         "alt_en": "Part 2 of the game",
+         "w": 2131,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/20_game2_02.webp",
+         "alt": "2부 게임",
+         "alt_en": "Part 2 of the game",
+         "w": 1418,
+         "h": 2131
+        }
+       ],
+       "note": "20 / 2장. 원본 비율 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p013/21_village_01.webp",
+        "alt": "완성된 마을",
+        "alt_en": "The finished town",
+        "w": 2129,
+        "h": 1420,
+        "caption": "완성된 마을",
+        "caption_en": "The finished town"
+       },
+       "note": "21 / 1장. 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "놀이에서 정책 참여로",
+       "text_en": "From play to policy participation"
+      },
+      {
+       "type": "text",
+       "text": "게임을 통해 만들어낸 다양한 아이디어 중 실제 지역사회에 적용해 보고 싶은 아이디어를 팀별로 선정한다. 선정된 아이디어는 주민참여예산 제안서의 항목을 간소화한 양식에 작성하고 다른 참여자들과 공유한다.\n\n자유로운 상상과 놀이에서 시작한 활동이 현실의 정책을 제안하는 경험으로 이어지도록 구성하였다. 시민들이 어렵게만 생각했던 정책 참여도 자신의 일상적인 경험과 작은 아이디어에서 시작될 수 있다는 것을 발견하도록 하였다.",
+       "text_en": "From the many ideas produced through the game, each team selects one it would like to try in its real community. The selected idea is written up on a simplified version of a participatory budgeting proposal form and shared with the other participants.\n\nWe structured it so that an activity that started from free imagination and play led on to the experience of proposing real policy. We wanted citizens to discover that policy participation, which they had thought of as difficult, can start from their everyday experience and small ideas."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "제안서 작성 및 발표",
+       "caption_en": "Writing and presenting proposals",
+       "items": [
+        {
+         "src": "images/p013/22_proposal_01.webp",
+         "alt": "제안서 작성 및 발표",
+         "alt_en": "Writing and presenting proposals",
+         "w": 2133,
+         "h": 1418
+        },
+        {
+         "src": "images/p013/22_proposal_02.webp",
+         "alt": "제안서 작성 및 발표",
+         "alt_en": "Writing and presenting proposals",
+         "w": 2133,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/22_proposal_03.webp",
+         "alt": "제안서 작성 및 발표",
+         "alt_en": "Writing and presenting proposals",
+         "w": 2133,
+         "h": 1422
+        },
+        {
+         "src": "images/p013/22_proposal_04.webp",
+         "alt": "제안서 작성 및 발표",
+         "alt_en": "Writing and presenting proposals",
+         "w": 2133,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/22_proposal_06.webp",
+         "alt": "제안서 작성 및 발표",
+         "alt_en": "Writing and presenting proposals",
+         "w": 2133,
+         "h": 1420
+        }
+       ],
+       "note": "22 / 6장. 원본 비율 유지."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "참여의 장벽을 낮추는 디자인",
+     "heading_en": "Design that lowers the barriers to participation",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "세 차례의 시민참여 워크숍을 통해 시민들이 보드게임이라는 매개체를 통해 사회적·환경적 문제에 대해 이야기하고, 다른 사람들과 협력하며, 정책 제안을 구체화할 수 있는 가능성을 탐구하였다.\n\n이러한 과정을 통해 참여를 이끌어내는 디자인의 중요한 요소로 재미, 주체성, 협력, 효능감에 주목하였다.\n\n참여의 장벽을 낮추는 것은 단순히 복잡한 정보를 쉽게 전달하는 것만을 의미하지 않는다. 참여하는 과정에서 즐거움을 느끼고, 자신이 활동의 주체가 되며, 다른 사람들과 협력하고, 자신의 참여가 의미 있는 결과를 만들어낼 수 있다는 감각을 경험하도록 하는 것 또한 중요하다.",
+       "text_en": "Through three citizen workshops, we explored the possibility that, through the medium of a board game, citizens could talk about social and environmental problems, work with others and develop concrete policy proposals.\n\nThrough this process, we focused on fun, agency, collaboration and efficacy as important elements of design that draws people in.\n\nLowering the barriers to participation does not simply mean delivering complex information more easily. It means letting people feel enjoyment in the process of taking part, become the agents of the activity, work with others, and experience the sense that their participation can create meaningful results."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "최종 3차 워크숍",
+       "caption_en": "Third and final workshop",
+       "items": [
+        {
+         "src": "images/p013/23_workshop3_01.webp",
+         "alt": "최종 3차 워크숍",
+         "alt_en": "Third and final workshop",
+         "w": 2131,
+         "h": 1420
+        },
+        {
+         "src": "images/p013/23_workshop3_02.webp",
+         "alt": "최종 3차 워크숍",
+         "alt_en": "Third and final workshop",
+         "w": 2133,
+         "h": 1418
+        },
+        {
+         "src": "images/p013/23_workshop3_03.webp",
+         "alt": "최종 3차 워크숍",
+         "alt_en": "Third and final workshop",
+         "w": 2133,
+         "h": 1420
+        }
+       ],
+       "note": "23 / 3장. 원본 비율 유지."
+      },
+      {
+       "type": "heading",
+       "text": "프로토타입에서 실제 시민참여 캠페인으로",
+       "text_en": "From prototype to a real citizen participation campaign"
+      },
+      {
+       "type": "text",
+       "text": "본 연구의 최종 결과물인 ‘도넛마을 만들기’ 보드게임 프로토타입은 전문 제작사를 통해 실제 보드게임으로 발전되어 국문과 영문 두 가지 버전으로 출시되었다.",
+       "text_en": "The final outcome of this research, the prototype of the 'Build Your Donut Town' board game, was developed into a real board game by a professional manufacturer and released in two versions, Korean and English."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p013/27_production_01.webp",
+        "alt": "정식 제작된 보드게임",
+        "alt_en": "The professionally produced board game",
+        "w": 2048,
+        "h": 1536,
+        "caption": "정식 제작된 보드게임",
+        "caption_en": "The professionally produced board game"
+       },
+       "note": "27 / 1장. 원본 비율 유지. 후속 전문 제작물. 연구실 프로토타입과 구분."
+      },
+      {
+       "type": "text",
+       "text": "그린피스는 보드게임을 활용한 시민참여 캠페인을 운영하며, 시민들이 자신이 살아가는 지역사회의 사회적·환경적 문제를 발견하고 이를 해결하기 위한 아이디어를 실제 정책 제안으로 발전시키는 활동을 진행하였다.\n\n이후 시민 퍼실리테이터를 양성하는 ‘그린 아젠다 빌더스(Green Agenda Builders)’ 프로그램으로 활동을 확장하여, 시민들이 각자의 지역사회와 커뮤니티에서 직접 워크숍을 운영하고 정책 아이디어를 발굴할 수 있도록 하였다.\n\n디자인 연구의 실험적 결과물이 실제 시민들의 정책 참여를 이끌어내는 실천적 도구로 발전한 것이다.",
+       "text_en": "Greenpeace ran a citizen participation campaign using the board game, in which citizens discovered social and environmental problems in their own communities and developed ideas for solving them into real policy proposals.\n\nIt then extended this work into the 'Green Agenda Builders' programme, which trains citizen facilitators, so that citizens can run workshops themselves in their own communities and develop policy ideas.\n\nThe experimental output of design research had developed into a practical tool that draws citizens into real policy participation."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p013/28_campaign_01.webp",
+        "alt": "그린피스 후속 시민참여 캠페인",
+        "alt_en": "Greenpeace's follow-up citizen campaign",
+        "w": 2400,
+        "h": 1500,
+        "caption": "그린피스 후속 시민참여 캠페인",
+        "caption_en": "Greenpeace's follow-up citizen campaign"
+       },
+       "note": "28 / 1장. 원본 비율 유지. 후속 활동: Greenpeace. 출처 https://www.greenpeace.or.kr/we-donut-game"
+      },
+      {
+       "type": "heading",
+       "text": "글로벌 실천 네트워크로의 확장",
+       "text_en": "Extending to a global practice network"
+      },
+      {
+       "type": "text",
+       "text": "‘도넛마을 만들기’ 보드게임은 ‘Build your donut town’이라는 이름으로 도넛 경제학의 글로벌 실천 네트워크인 Doughnut Economics Action Lab(DEAL)에 소개되었다.\n\n게임의 구성과 운영 방법이 국제적인 커뮤니티에 공유되면서, 다양한 지역과 공동체에서 시민참여를 위한 도구로 활용될 수 있는 가능성을 열었다. 하나의 지역사회에서 시민들과 실험하며 개발한 참여 방식이 다른 사회적·문화적 맥락에서도 활용될 수 있는 디자인 도구로 확장되었다.",
+       "text_en": "The 'Build Your Donut Town' board game was introduced, under the name 'Build your donut town', on the Doughnut Economics Action Lab (DEAL), the global practice network of Doughnut Economics.\n\nAs the game's components and how to run it were shared with an international community, it opened the possibility of being used as a tool for civic participation in many places and communities. A form of participation developed through experiments with citizens in one community grew into a design tool that can be used in other social and cultural contexts."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p013/29_global_01.webp",
+        "alt": "DEAL 글로벌 실천 네트워크 소개",
+        "alt_en": "Featured on the DEAL global practice network",
+        "w": 2594,
+        "h": 2260,
+        "caption": "DEAL 글로벌 실천 네트워크 소개",
+        "caption_en": "Featured on the DEAL global practice network",
+        "zoom": true
+       },
+       "note": "29 / 1장. 원본 비율 유지. 출처 https://doughnuteconomics.org/tools/build-your-donut-town-solution-board-game"
+      },
+      {
+       "type": "heading",
+       "text": "사회변화의 테스트베드로서 디자인",
+       "text_en": "Design as a testbed for social change"
+      },
+      {
+       "type": "text",
+       "text": "본 연구에서는 실제 시민참여 캠페인의 시나리오를 미리 구현하고 시민들이 이를 경험하도록 하는 방식으로 스페큘러티브 디자인을 적용하였다.\n\n시민들의 반응과 의견을 통해 시나리오를 반복적으로 발전시키고, 그 결과물이 시민단체의 실제 캠페인과 정책 제안 활동으로 이어지는 과정을 경험하였다.\n\n대학의 교육과 연구, 시민단체의 활동, 시민들의 참여가 서로 연결되면서 디자인 연구와 사회적 실천이 하나의 순환적인 구조를 형성하였다.\n\n도넛마을 만들기는 시민참여를 위한 새로운 도구를 개발한 사례인 동시에, 디자인이 사회변화의 가능성을 사전에 탐구하고 이를 현실의 실천으로 연결하는 테스트베드로서 역할을 수행한 사례이다.",
+       "text_en": "In this research, we applied speculative design by building scenarios for a real citizen participation campaign in advance and having citizens experience them.\n\nWe developed the scenarios repeatedly through citizens' responses and opinions, and saw the result lead on to a civic organisation's real campaign and policy proposals.\n\nAs the university's teaching and research, a civic organisation's activities and citizens' participation connected with one another, design research and social practice formed a single circular structure.\n\nBuild Your Donut Town is a case of developing a new tool for civic participation, and also an attempt to explore in advance, through design, the possibilities of social change."
+      }
+     ]
+    }
+   ],
+   "knowledge": [
+    "KA007"
+   ],
+   "links": [
+    {
+     "label": "그린 아젠다 빌더스 — 시민참여 캠페인",
+     "label_en": "Green Agenda Builders: citizen participation campaign (in Korean)",
+     "source": "Greenpeace",
+     "source_en": "Greenpeace",
+     "type": "Campaign",
+     "url": "https://www.greenpeace.or.kr/we-donut-game"
+    },
+    {
+     "label": "Build your donut town — Solution board game",
+     "label_en": "Build your donut town: solution board game",
+     "source": "Doughnut Economics Action Lab (DEAL)",
+     "source_en": "Doughnut Economics Action Lab (DEAL)",
+     "type": "Toolkit",
+     "url": "https://doughnuteconomics.org/tools/build-your-donut-town-solution-board-game"
+    }
+   ],
+   "credits": [
+    {
+     "role": "책임연구원",
+     "role_en": "Principal investigator",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "참여연구원",
+     "role_en": "Researchers",
+     "names": "강규희, 손요, 이주현, 김혜영, 박주찬, 이호양, 임정빈, 홍혜림",
+     "names_en": "Gyuhee Kang, Yao Sun, Juhyun Lee, Hyeyoung Kim, Juchan Park, Hoyang Lee, Jeongbin Lim, Hyerim Hong"
+    }
+   ],
+   "cover": {
+    "src": "images/p013/cover.webp",
+    "alt": "도넛마을 만들기 보드게임",
+    "alt_en": "Build Your Donut Town board game",
+    "w": 2131,
+    "h": 1420
+   },
+   "related": [
+    "bottle-campus-2023",
+    "campus-cup-2024"
+   ]
   }
  ]
 }
