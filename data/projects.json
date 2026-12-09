@@ -3330,26 +3330,526 @@
   },
   {
    "id": "garbage-archaeology-2023",
-   "visible": false,
+   "pid": "P012",
+   "visible": true,
    "year": 2023,
+   "start_year": 2023,
+   "end_year": 2023,
+   "period": "2023",
+   "period_en": "2023",
    "title": "Garbage Archaeology",
-   "title_en": "",
+   "title_en": "Garbage Archaeology",
+   "subtitle": "",
+   "subtitle_en": "",
    "areas": [
     "circular",
     "education"
    ],
-   "format": "대학원 수업",
-   "format_en": "Graduate course",
    "partners": "",
    "partners_en": "",
-   "summary": "리서치 방법론은 창의적으로 개발할 영역이 아니라, 공인된 방법을 활용하는 것이다. 실험적인 리서치 방법을 개발하는 것은 도전해 볼 만한 작업이며, 새로운 가능성이 열려 있다.",
-   "summary_en": "Research methods aren’t something to invent creatively; you use established ones. Developing experimental research methods is worth the challenge, and it opens new possibilities.",
-   "images": [],
+   "summary": "쓰레기를 수집하고 분석하고 재구성하는 행위가 디자인 리서치로서 어떤 가능성을 가질 수 있는지를 탐구한 대학원 디자인스튜디오 프로젝트. 실미도 해변, 서울대학교 디자인과 건물 주변, 부천시 대장동에서 세 차례의 워크숍을 진행하였다. 최종 전시 ‘Message from boundary’에서는 자연과 인공의 경계가 모호해지는 인류세의 흔적을 통해 인간이 사라진 미래의 지구를 상상하였다.",
+   "summary_en": "A graduate design studio project that explored what collecting, analysing and reassembling garbage could offer as design research. We ran three workshops: on Silmido beach, around the SNU design department building, and in Daejang-dong, Bucheon. The final exhibition, 'Message from boundary', imagined a future Earth without humans through the traces of the Anthropocene, where the line between nature and the artificial is blurring.",
+   "status": "원고·미디어 연결 / Layout·Credits·영상 재생 방식 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "쓰레기는 무엇을 이야기하는가?",
+     "heading_en": "What does garbage tell us?",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "버려진 쓰레기는 ‘의외로’ 당대 문명과 문화를 이해하는 유용한 흔적이 되기도 한다.\n\n인간이 사용하고 버린 사물에는 생활 방식과 소비문화, 기술과 산업, 인간과 환경의 관계를 이해할 수 있는 정보가 남아 있다. 일반적으로 제거하거나 처리해야 할 대상으로 인식되는 쓰레기를 관찰하고 탐구해야 할 대상으로 바라본다면, 무엇을 발견할 수 있을까?",
+       "text_en": "Discarded garbage can, perhaps surprisingly, be a useful trace for understanding the civilisation and culture of its time.\n\nThe things people use and throw away hold information about ways of living and consumer culture, technology and industry, and the relationship between people and the environment. Garbage is usually seen as something to remove or dispose of. What might we find if we looked at it as something to observe and study?"
+      },
+      {
+       "type": "heading",
+       "text": "리서치 방법론을 실험하는 디자인스튜디오",
+       "text_en": "A design studio that experiments with research methods"
+      },
+      {
+       "type": "text",
+       "text": "대학원 디자인스튜디오에서는 새로운 디자인 결과물을 만드는 것뿐만 아니라 디자인의 가능성을 확장할 수 있는 리서치 방법론 자체를 탐구하기도 한다.\n\n2023년 디자인스튜디오에서는 ‘쓰레기 고고학(Garbage Archaeology)’을 주제로 쓰레기를 수집하고, 관찰하고, 분류하고, 재구성하는 행위가 디자인 리서치로서 어떤 가능성을 가질 수 있는지 실험하였다. 서로 다른 조건의 지역을 탐구하고, 그곳에서 발견한 쓰레기의 배열과 재구성을 통해 새로운 관점과 메시지를 전달하는 것을 목표로 하였다.",
+       "text_en": "A graduate design studio does not only make new design outcomes; it also explores research methods themselves, as a way to widen what design can do.\n\nThe 2023 design studio took 'Garbage Archaeology' as its theme and tested what collecting, observing, classifying and reassembling garbage could offer as design research. The aim was to explore places with different conditions and, by arranging and reassembling the garbage found there, to convey new perspectives and messages."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "Workshop 01. 해변에 도착한 사물들",
+     "heading_en": "Workshop 01. Things that washed up on the beach",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "첫 번째 워크숍은 실미도 해변에서 시작하였다. 연구원들은 해변에 흩어진 바다쓰레기를 수집하고 이를 서울대학교 디자인과가 위치한 49동으로 가져왔다.",
+       "text_en": "The first workshop began on Silmido beach. The researchers collected marine debris scattered along the shore and brought it back to Building 49, home of the SNU design department."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p012/02_silmido_01.webp",
+        "alt": "실미도 해변",
+        "alt_en": "Silmido beach",
+        "w": 2400,
+        "h": 1121,
+        "caption": "실미도 해변",
+        "caption_en": "Silmido beach"
+       },
+       "note": "02 / 1장."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "바다쓰레기 수집",
+       "caption_en": "",
+       "items": [
+        {
+         "src": "images/p012/03_collection1_01.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p012/03_collection1_02.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p012/03_collection1_03.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "03 / 3장. HEIC 웹용 변환."
+      },
+      {
+       "type": "text",
+       "text": "수집한 쓰레기를 직접 세척하고 분류하면서 각각의 사물이 가진 형태와 재질, 색상과 변형된 흔적을 관찰하였다.",
+       "text_en": "Washing and sorting the garbage by hand, they observed the form, material and colour of each object and the marks of how it had changed."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "수집된 쓰레기의 분류와 배열",
+       "caption_en": "",
+       "items": [
+        {
+         "src": "images/p012/05_classification1_01.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p012/05_classification1_02.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1121
+        },
+        {
+         "src": "images/p012/05_classification1_03.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "05 / 3장. HEIC 웹용 변환."
+      },
+      {
+       "type": "text",
+       "text": "이후 쓰레기를 새로운 조형적 재료로 바라보고 재가공과 재구성을 통해 아트웍을 제작하였다. 완성된 결과물은 작은 전시로 구성하여 서로의 관찰과 해석, 조형적 가능성을 공유하였다.\n\n쓰레기를 수집하는 행위에서 출발하여 관찰과 분류, 조형적 탐구로 이어지는 일련의 과정을 경험하는 첫 번째 실험이었다.",
+       "text_en": "They then treated the garbage as a new sculptural material, reworking and reassembling it into artworks. The results were set up as a small exhibition to share each person's observations, interpretations and sculptural possibilities.\n\nIt was a first experiment in going through a whole process that started with collecting garbage and led on to observation, classification and sculptural exploration."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "재가공 및 아트웍",
+       "caption_en": "",
+       "items": [
+        {
+         "src": "images/p012/06_artwork_01.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p012/06_artwork_02.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p012/06_artwork_03.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p012/06_artwork_04.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p012/06_artwork_05.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p012/06_artwork_06.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p012/06_artwork_07.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "06 / 7장. HEIC 웹용 변환."
+      },
+      {
+       "type": "heading",
+       "text": "Workshop 02. 우리가 살아가는 공간의 지층",
+       "text_en": "Workshop 02. The strata of the places we live"
+      },
+      {
+       "type": "text",
+       "text": "두 번째 워크숍은 연구원들이 일상적으로 생활하는 서울대학교 49동 주변에서 진행하였다. 해변에 드러나 있는 쓰레기를 수집했던 첫 번째 워크숍과 달리, 이번에는 땅속에 매립되어 있던 쓰레기를 직접 발굴하였다.",
+       "text_en": "The second workshop took place around Building 49 at SNU, where the researchers spend their everyday lives. Unlike the first workshop, which collected garbage lying exposed on a beach, this time they dug up garbage buried in the ground."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p012/08_site49_01.webp",
+        "alt": "49동 주변 발굴 장소",
+        "alt_en": "Excavation site around Building 49",
+        "w": 2400,
+        "h": 1800,
+        "caption": "49동 주변 발굴 장소",
+        "caption_en": "Excavation site around Building 49"
+       },
+       "note": "08 / 1장."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "쓰레기 발굴",
+       "caption_en": "",
+       "items": [
+        {
+         "src": "images/p012/09_excavation_01.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p012/09_excavation_02.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "09 / 2장."
+      },
+      {
+       "type": "text",
+       "text": "발굴된 사물들을 수집하고 분류하며 우리가 익숙하게 사용하고 있는 공간에 남겨진 과거의 흔적들을 살펴보았다. 일상적인 공간을 하나의 고고학적 탐구 대상으로 바라보고 쉽게 발견할 수 없었던 인간 활동의 흔적을 드러내는 경험이었다.",
+       "text_en": "Collecting and sorting the excavated objects, they looked at traces of the past left in a place they use every day. It was an experience of treating an everyday space as a subject of archaeological study and bringing to light traces of human activity that are hard to see."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p012/10_classification2_01.webp",
+        "alt": "발굴된 사물의 분류와 배열",
+        "alt_en": "Classifying and arranging the excavated objects",
+        "w": 2400,
+        "h": 1800,
+        "caption": "발굴된 사물의 분류와 배열",
+        "caption_en": "Classifying and arranging the excavated objects"
+       },
+       "note": "10 / 1장."
+      },
+      {
+       "type": "heading",
+       "text": "Workshop 03. 자연과 인공의 경계에서",
+       "text_en": "Workshop 03. At the boundary of nature and the artificial"
+      },
+      {
+       "type": "text",
+       "text": "세 번째 워크숍은 재개발 지역으로 지정되어 방치된 부천시 대장동에서 진행하였다. 인간의 활동이 줄어든 공간에서 자연은 다시 자라나고 인간이 남겨놓은 사물들은 시간의 흐름 속에서 변화하고 있었다.",
+       "text_en": "The third workshop took place in Daejang-dong, Bucheon, an area designated for redevelopment and left neglected. Where human activity had dwindled, nature was growing back, and the things people had left behind were changing with time."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "대장동의 풍경",
+       "caption_en": "",
+       "items": [
+        {
+         "src": "images/p012/11_daejangdong_01.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1121
+        },
+        {
+         "src": "images/p012/11_daejangdong_02.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1121
+        },
+        {
+         "src": "images/p012/11_daejangdong_03.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1121
+        },
+        {
+         "src": "images/p012/11_daejangdong_04.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1121
+        }
+       ],
+       "note": "11 / 4장."
+      },
+      {
+       "type": "text",
+       "text": "여섯 명의 연구원은 쓰레기 고고학자가 되어 자연과 인공의 경계에 다가갔다. 인간이 남긴 인류세의 흔적 가운데 특히 자연과 인공의 경계가 모호해지고 있는 사물들에 주목하고 이를 수집하였다.\n\n오랜 시간이 지난 후, 인간이 사라진 지구는 어떤 모습일까? 연구원들은 대장동에서 발견한 풍경과 사물들을 통해 이러한 미래의 모습을 미리 들여다보고자 하였다. 앞선 두 차례의 워크숍에서 경험한 수집과 관찰, 분류와 재구성의 방법을 바탕으로 공동의 메시지를 전달하는 전시를 기획하였다.",
+       "text_en": "The six researchers became garbage archaeologists and approached the boundary between nature and the artificial. Among the traces of the Anthropocene that people had left, they focused on and collected objects in which that boundary was becoming blurred.\n\nWhat will the Earth look like long after humans are gone? Through the landscapes and objects they found in Daejang-dong, the researchers tried to glimpse that future in advance. Building on the methods of collecting, observing, classifying and reassembling from the two earlier workshops, they planned an exhibition to convey a shared message."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "대장동의 사물 탐색과 수집",
+       "caption_en": "",
+       "items": [
+        {
+         "src": "images/p012/12_collection3_01.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p012/12_collection3_01b.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p012/12_collection3_01d.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p012/12_collection3_01c.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "12 / 4장. 동일 파일명 HEIC 3개는 별도 파일 ID로 연결. 실제 중복 여부 확인 필요. HEIC 웹용 변환."
+      },
+      {
+       "type": "heading",
+       "text": "Message from boundary — 경계로부터의 메시지",
+       "text_en": "Message from boundary"
+      },
+      {
+       "type": "text",
+       "text": "대장동에서 수집한 사물들을 서울대학교 49동으로 옮겨 하나의 전시로 재구성하였다.\n\n시간이 지나며 변화한 인공물, 자연과 뒤섞인 쓰레기, 그 사이에서 발견되는 인간 활동의 흔적들은 전시를 구성하는 주요 요소가 되었다. 연구원들은 새로운 사물을 만들어내기보다 이미 존재하는 사물을 발견하고 선택하고 배열하는 행위를 통해 미래의 한 장면을 구현하였다.\n\n인간이 사라진 이후의 지구를 상상하는 동시에, 우리가 살아가는 인류세의 풍경을 낯선 관점에서 다시 바라보도록 하는 전시였다.",
+       "text_en": "The objects collected in Daejang-dong were moved to Building 49 at SNU and reassembled into an exhibition.\n\nArtificial things changed by time, garbage mixed with nature, and the traces of human activity found in between became the main elements of the exhibition. Rather than making new things, the researchers created a scene from the future by finding, choosing and arranging things that already existed.\n\nThe exhibition imagined the Earth after humans, and at the same time asked us to look again, from an unfamiliar angle, at the Anthropocene landscape we live in."
+      },
+      {
+       "type": "video",
+       "layout": "Small",
+       "url": "https://drive.google.com/file/d/10csHsBADOmQ-Su-SJbq_zSl8WYgIEesB/view",
+       "caption": "Message from boundary 전시 소개 영상",
+       "caption_en": "'Message from boundary' exhibition film",
+       "note": "21 / 1개 영상. 클릭 재생, 자동재생하지 않음. 원본 영상 확인 후 재생 방식 조정 가능."
+      },
+      {
+       "type": "group",
+       "layout": "Full Width Stack",
+       "caption": "최종 전시 전경",
+       "caption_en": "",
+       "items": [
+        {
+         "src": "images/p012/16_exhibition_01.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p012/16_exhibition_02.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "16 / 2장."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "전시 세부 구성",
+       "caption_en": "",
+       "items": [
+        {
+         "src": "images/p012/17_exhibitiondetails_01.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p012/17_exhibitiondetails_02.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p012/17_exhibitiondetails_03.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p012/17_exhibitiondetails_04.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p012/17_exhibitiondetails_05.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p012/17_exhibitiondetails_06.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p012/17_exhibitiondetails_07.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p012/17_exhibitiondetails_08.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1678
+        },
+        {
+         "src": "images/p012/17_exhibitiondetails_09.webp",
+         "alt": "",
+         "alt_en": "",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "17 / 9장."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "쓰레기 고고학이라는 디자인 리서치",
+     "heading_en": "Garbage archaeology as design research",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "세 차례의 워크숍을 통해 쓰레기를 수집하고 분석하는 행위가 인간의 생활과 문화를 관찰하는 방법이자 새로운 조형적 가능성을 발견하는 방법, 그리고 미래의 모습을 상상하는 방법이 될 수 있음을 탐구하였다.\n\n쓰레기는 새로운 제품이나 작품을 제작하기 위한 재료에 그치지 않았다. 이미 존재하는 사물의 흔적을 발견하고 해석하며 그것을 새로운 맥락으로 재구성함으로써 메시지를 전달하는 매개체가 되었다.",
+       "text_en": "Through the three workshops, we explored how collecting and analysing garbage can be a way to observe human life and culture, a way to discover new sculptural possibilities, and a way to imagine the future.\n\nGarbage was not just material for making new products or works. By finding and interpreting the traces of things that already exist and reassembling them in a new context, it became a medium for conveying a message."
+      },
+      {
+       "type": "heading",
+       "text": "수집에서 다시 폐기하기까지",
+       "text_en": "From collecting to discarding again"
+      },
+      {
+       "type": "text",
+       "text": "최종 워크숍에서는 연구원들이 전시의 방향을 설정하고 전시를 기획하고 구현하는 모든 과정에 주도적으로 참여하였다. 전시가 종료된 이후 수집된 쓰레기를 다시 폐기하는 과정까지 함께 수행하였다.\n\n쓰레기의 발견과 수집에서 시작한 디자인 활동은 관찰과 해석, 재구성과 전시를 거쳐 다시 폐기로 이어졌다. 하나의 리서치 방법론을 실험하는 것에서 출발하여 그 방법을 통해 연구원들이 스스로 관점을 발견하고 공동의 메시지를 전달하는 전시를 완성한 프로젝트였다.",
+       "text_en": "In the final workshop, the researchers took the lead in every stage: setting the direction of the exhibition, planning it and making it. After the exhibition closed, they also carried out the disposal of the collected garbage together.\n\nDesign work that began with finding and collecting garbage went on through observation and interpretation, reassembly and exhibition, and ended in disposal again. Starting as an experiment with a research method, it became a project in which the researchers used that method to find their own perspective and complete an exhibition with a shared message."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p012/20_team_01.webp",
+        "alt": "참여 연구원",
+        "alt_en": "Researchers",
+        "w": 2400,
+        "h": 1800,
+        "caption": "참여 연구원",
+        "caption_en": "Researchers"
+       },
+       "note": "20 / Small. Outcomes 말미, Credits 앞."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
    "links": [],
-   "pid": "P012",
-   "start_year": 2023,
-   "end_year": 2023,
-   "period": "2023"
+   "credits": [
+    {
+     "role": "지도교수",
+     "role_en": "Professor",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    }
+   ],
+   "cover": {
+    "src": "images/p012/cover.webp",
+    "alt": "Garbage Archaeology",
+    "alt_en": "Garbage Archaeology"
+   },
+   "format": "대학원 수업",
+   "format_en": "Graduate course"
   },
   {
    "id": "vortex-2023",
