@@ -5978,11 +5978,11 @@
    "intro": [
     {
      "type": "video",
-     "layout": "Large",
+     "layout": "Full Width",
      "url": "https://youtu.be/zk51dTLxlxY",
      "caption": "더현대 그린백 제작 과정 · 영상 제작: 현대백화점",
      "caption_en": "Making the Hyundai Green Bag · Film by Hyundai Department Store",
-     "note": "20 Documentary / Summary 직후, Starting Point 이전. YouTube, 80% 가운데, 누르면 재생. 연구실 제작 영상 아님."
+     "note": "20 Documentary / Summary 직후, Starting Point 이전. YouTube, 가로 전체(12-10 Large→Full Width), 누르면 재생. 연구실 제작 영상 아님."
     }
    ]
   },
