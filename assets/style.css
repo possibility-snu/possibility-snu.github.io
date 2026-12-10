@@ -145,6 +145,8 @@ figcaption, .b-cap { font-size: 12px; color: var(--ink-2); line-height: 1.5; mar
 .b-image[data-layout="Standard"] { width: 60%; }
 .b-image[data-layout="Small"] { width: 35%; }
 .b-group[data-size="Small"] { width: 70%; }
+/* 사이트에 올린 단독 모션 영상 Small(P007 아이덴티티): 단독 이미지 Small과 같은 35%, 가운데 */
+.b-videogroup[data-size="Small"] { width: 35%; margin-inline: auto; }
 
 /* 글 + 그림 */
 .b-textimage { display: grid; grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); gap: var(--gap) clamp(24px, 3vw, 48px); align-items: center; margin: 8px 0 48px; }
@@ -263,6 +265,7 @@ figcaption, .b-cap { font-size: 12px; color: var(--ink-2); line-height: 1.5; mar
   .b-image[data-layout="Small"] { width: 70%; }
   .b-group[data-size="Small"] { width: 100%; }
   .b-video[data-layout="Small"] { width: 70%; }
+  .b-videogroup[data-size="Small"] { width: 70%; }
   .b-textimage, .b-textimage[data-layout="Small"] { grid-template-columns: 1fr; }
   .b-textimage[data-layout="Small"] figure { width: 70%; }
   .grid[data-layout="Equal 3"], .grid[data-layout="Equal 4"] { grid-template-columns: repeat(2, minmax(0, 1fr)); }

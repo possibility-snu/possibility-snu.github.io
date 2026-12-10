@@ -2376,12 +2376,20 @@
        "text_en": "The results were presented in the exhibition Design Future Food Feast 2030, held on 20–21 December 2024 at Power Plant 1, Seoul National University.\n\nWe wanted visitors to encounter the seven brands of 2030 almost as if they really existed.\n\nWe called the exhibition a Feast because it was an event that imagined many futures around food and laid them out in one place."
       },
       {
-       "type": "video",
-       "layout": "Small",
-       "url": "https://drive.google.com/file/d/1E3tLRjkstzNW4dbqHhQKURtqoIdy61wn/view",
+       "type": "videogroup",
+       "size": "Small",
+       "layout": "Equal 1",
        "caption": "전시 아이덴티티",
        "caption_en": "Exhibition identity",
-       "note": "22_Identity.mp4 / 모션 아이덴티티로 추정: 무음 자동재생·반복 우선, 실제 음향 확인 후 조정. 23 미등록."
+       "note": "22_Identity.mp4 / 모션 아이덴티티로 추정: 무음 자동재생·반복 우선, 실제 음향 확인 후 조정. 23 미등록. / 12-10 사이트 직접(864px, 무음 자동반복), Small.",
+       "items": [
+        {
+         "src": "images/p007/22_identity.mp4",
+         "poster": "images/p007/22_identity_poster.webp",
+         "alt": "전시 아이덴티티 모션",
+         "alt_en": "Exhibition identity motion"
+        }
+       ]
       },
       {
        "type": "video",

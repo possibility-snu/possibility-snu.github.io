@@ -320,7 +320,7 @@
         }
         // 사이트에 올린 짧은 영상(모션 포스터): 소리 없이 자동·반복 재생, 재생/정지 버튼.
         // 움직임 줄이기 설정이면 자동재생하지 않는다(initMotion 참고).
-        return `<div class="b-group b-videogroup">
+        return `<div class="b-group b-videogroup"${b.size ? ` data-size="${esc(b.size)}"` : ''}>
           <div class="grid" data-layout="${L || 'Equal 2'}" data-count="${items.length}">${items.map((v) => `
             <figure class="motion">
               <video src="${ROOT}${esc(v.src)}" ${v.poster ? `poster="${ROOT}${esc(v.poster)}"` : ''} muted loop playsinline preload="metadata" aria-label="${esc(pick(v, 'alt'))}"></video>
