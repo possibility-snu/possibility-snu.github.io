@@ -217,8 +217,10 @@
   function clip(v, label) {
     const src = videoSource(v.url || v.embed);
     const poster = v.poster ? `${ROOT}${v.poster}` : src.thumb;
-    const ratio = v.ratio ? ` style="aspect-ratio:${esc(String(v.ratio).replace(':', ' / '))}"` : '';
-    return `<div class="clip" data-embed="${esc(src.embed)}" data-kind="${src.kind}"${ratio}${v.ratio ? ' data-fixed="1"' : ''}>
+    // 유튜브 미리보기(hqdefault)는 4:3에 위아래 검은 띠가 들어 있어 칸 비율로 쓰면 안 된다 → 16:9 고정(ratio로 바꿀 수 있음)
+    const r0 = v.ratio || (src.kind === 'youtube' ? '16:9' : '');
+    const ratio = r0 ? ` style="aspect-ratio:${esc(String(r0).replace(':', ' / '))}"` : '';
+    return `<div class="clip" data-embed="${esc(src.embed)}" data-kind="${src.kind}"${ratio}${r0 ? ' data-fixed="1"' : ''}>
       ${poster ? `<img src="${esc(poster)}" alt="" loading="lazy" decoding="async" referrerpolicy="no-referrer">` : ''}
       <button type="button" class="clip-play" aria-label="${esc(label || '')} ${t('play')}"><span aria-hidden="true">▶</span></button>
       <a class="clip-open" href="${esc(src.open)}" target="_blank" rel="noopener">${src.kind === 'youtube' ? 'YouTube' : src.kind === 'drive' ? 'Drive' : ''} ↗</a>
