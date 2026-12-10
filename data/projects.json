@@ -2111,26 +2111,464 @@
   },
   {
    "id": "dff-2-2024",
-   "visible": false,
+   "pid": "P007",
+   "visible": true,
    "year": 2024,
+   "start_year": 2024,
+   "end_year": 2024,
+   "period": "2024",
+   "period_en": "2024",
    "title": "Design Future Food #2",
-   "title_en": "",
+   "title_en": "Design Future Food #2",
+   "subtitle": "Design Future Food Feast 2030",
+   "subtitle_en": "Design Future Food Feast 2030",
    "areas": [
     "social",
     "circular"
    ],
+   "partners": "리하베스트(공동 주관), 서울대학교 문화예술원(협력)",
+   "partners_en": "Reharvest (co-organiser), SNU Cultural Arts Center (support)",
+   "summary": "식품 부산물이 미래 사회에서 어떠한 새로운 가치를 가질 수 있을지 탐구한 디자인 연구이다. 식품 부산물의 소재화 실험과 2030년의 사회적·기술적 변화에 대한 연구를 바탕으로 미래 시나리오를 개발하였다. 미래 사회의 문제와 연결된 일곱 개의 목적지향적 브랜드를 구체화하고, 전시와 토크를 통해 타 분야 전문가들과 미래의 가능성에 대한 의견을 나누었다.",
+   "summary_en": "A design research project exploring what new value food by-products could have in a future society. Building on experiments turning food by-products into materials and research into the social and technological changes of 2030, we developed future scenarios. We gave concrete form to seven purpose-driven brands tied to the problems of that future society, and shared views on future possibilities with experts from other fields through an exhibition and talks.",
+   "status": "원고·미디어 연결 / 24·27·28 추후 사진 추가 / 15–21 개별 미디어 미등록 / 영상·공개권한 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "식품 부산물의 미래 가능성",
+     "heading_en": "The future possibilities of food by-products",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "연구실은 그동안 서큘러디자인을 주제로 다양한 자원의 순환 가능성을 탐구하고, 수업과 연구 프로젝트를 통해 새로운 소재에 대한 연구를 이어왔다.\n\n두 번째 Design Future Food는 이러한 소재 연구와 미래 식문화에 대한 관심을 결합하여 식품 부산물의 자원화를 연구 주제로 설정하였다.\n\n식품 부산물이라는 구체적인 자원을 출발점으로 삼되, 현재의 기술과 활용 방식에 국한하지 않고 미래 사회에서 이러한 자원이 어떠한 새로운 가치를 가질 수 있을지 탐구하고자 하였다.",
+       "text_en": "The lab has explored the circularity of many kinds of resources under the theme of circular design, and has continued research into new materials through courses and research projects.\n\nThe second Design Future Food brought this materials research together with an interest in future food culture, taking the use of food by-products as a resource as its research theme.\n\nStarting from a specific resource, food by-products, we wanted to look beyond current technologies and uses and explore what new value such resources could have in a future society.",
+       "note": "01 미등록: 이미지 블록 생략."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "식품 부산물의 소재화 실험",
+     "heading_en": "Turning food by-products into materials",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "연구의 초기 단계에서는 식품 부산물의 물질적 특성과 가공 가능성을 이해하기 위한 세 가지 소재 워크숍을 진행하였다.\n\n밀기울, 맥주박, 식혜박 등의 식품 부산물을 활용하여 바이오 필름과 패브릭, 3D 프린팅, 벽돌 형태의 소재를 제작하였다. 배합비와 가공 방식, 건조 조건 등을 달리하며 소재의 다양한 활용 가능성을 실험하였다.",
+       "text_en": "In the early stage of the research we ran three materials workshops to understand the physical properties of food by-products and how they could be processed.\n\nUsing by-products such as wheat bran, brewers' spent grain and sikhye (rice drink) residue, we made bio-films and fabrics, 3D-printed forms and bricks, experimenting with a range of uses by varying mixing ratios, processing methods and drying conditions."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "바이오 필름 및 패브릭 소재 워크숍",
+       "caption_en": "Bio-film and fabric workshop",
+       "items": [
+        {
+         "src": "images/p007/02_biomaterial_01.webp",
+         "alt": "바이오 필름 및 패브릭 소재 워크숍",
+         "alt_en": "Bio-film and fabric workshop",
+         "w": 1920,
+         "h": 1435
+        },
+        {
+         "src": "images/p007/02_biomaterial_02.webp",
+         "alt": "바이오 필름 및 패브릭 소재 워크숍",
+         "alt_en": "Bio-film and fabric workshop",
+         "w": 2280,
+         "h": 1334,
+         "zoom": true
+        }
+       ],
+       "note": "02_BioMaterial_01–02 / 2장."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "3D 프린팅 소재 워크숍",
+       "caption_en": "3D printing workshop",
+       "items": [
+        {
+         "src": "images/p007/03_printing_01.webp",
+         "alt": "3D 프린팅 소재 워크숍",
+         "alt_en": "3D printing workshop",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p007/03_printing_02.webp",
+         "alt": "3D 프린팅 소재 워크숍",
+         "alt_en": "3D printing workshop",
+         "w": 1682,
+         "h": 758,
+         "zoom": true
+        }
+       ],
+       "note": "03_Printing_01–02 / 2장."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "벽돌 소재 워크숍",
+       "caption_en": "Brick workshop",
+       "items": [
+        {
+         "src": "images/p007/04_brick_01.webp",
+         "alt": "벽돌 소재 워크숍",
+         "alt_en": "Brick workshop",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p007/04_brick_02.webp",
+         "alt": "벽돌 소재 워크숍",
+         "alt_en": "Brick workshop",
+         "w": 1618,
+         "h": 1052,
+         "zoom": true
+        }
+       ],
+       "note": "04_Brick_01–02 / 2장."
+      },
+      {
+       "type": "heading",
+       "text": "2030년의 시대상을 탐구하다",
+       "text_en": "Exploring the world of 2030"
+      },
+      {
+       "type": "text",
+       "text": "식품 부산물이 활용될 미래 사회를 구체적으로 상상하기 위해 2030년의 사회적·문화적·기술적 변화에 대한 연구를 진행하였다.\n\n다양한 미래예측 리포트를 바탕으로 기후 변화, 자원 부족, 인구 구조의 변화, 도시화, 노동과 생활방식의 변화 등 근미래의 시대상을 구성하는 주요 키워드를 도출하였다.\n\n이와 함께 미래 식문화의 변화와 식품 부산물의 활용에 영향을 미칠 수 있는 기술적 진화의 가능성을 탐구하였다.",
+       "text_en": "To imagine concretely the future society in which food by-products would be used, we researched the social, cultural and technological changes of 2030.\n\nDrawing on a range of futures reports, we identified key words that make up the near future: climate change, resource scarcity, demographic change, urbanisation, and changes in work and ways of living.\n\nAlongside this we explored possible technological developments that could shape future food culture and the use of food by-products.",
+       "note": "05, 07 미등록."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p007/06_foodtrends.webp",
+        "alt": "미래 식문화의 변화 요인",
+        "alt_en": "Drivers of change in future food culture",
+        "w": 2400,
+        "h": 1354,
+        "caption": "미래 식문화의 변화 요인",
+        "caption_en": "",
+        "zoom": true
+       },
+       "note": "06_FoodTrends / 1장. 클릭 확대."
+      },
+      {
+       "type": "heading",
+       "text": "미래의 조건들을 연결하다",
+       "text_en": "Connecting the conditions of the future"
+      },
+      {
+       "type": "text",
+       "text": "미래의 다양한 변화 요인들을 시간적 변화와 식품 부산물과의 연관성을 기준으로 매핑하였다.\n\n서로 다른 사회적 변화와 기술적 진화의 키워드를 연결하고, 그 관계를 바탕으로 새로운 미래 시나리오를 개발하였다.",
+       "text_en": "We mapped the many drivers of future change by their timing and their connection to food by-products.\n\nLinking key words of social change and technological development, we developed new future scenarios from the relationships between them."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p007/08_keywordmapping.webp",
+        "alt": "미래 키워드 매핑",
+        "alt_en": "Mapping future key words",
+        "w": 2732,
+        "h": 1696,
+        "caption": "미래 키워드 매핑",
+        "caption_en": "",
+        "zoom": true
+       },
+       "note": "08_KeywordMapping / 1장. 클릭 확대."
+      },
+      {
+       "type": "text",
+       "text": "연구원 14명은 두 명씩 일곱 개의 팀을 구성하고, 각자의 연구 관심 분야와 미래의 변화 요인들을 연결하여 팀별로 두세 가지의 시나리오를 구상하였다. 이후 구현 가능성 등을 고려하여 각 팀의 시나리오를 선정하고 발전시켰다.",
+       "text_en": "The fourteen researchers formed seven teams of two. Each team linked its own research interests with drivers of future change and sketched two or three scenarios, then selected and developed one, taking feasibility into account."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p007/09_scenarios.webp",
+        "alt": "초기 시나리오 및 발전 과정",
+        "alt_en": "Early scenarios and their development",
+        "w": 2798,
+        "h": 1570,
+        "caption": "초기 시나리오 및 발전 과정",
+        "caption_en": "",
+        "zoom": true
+       },
+       "note": "09_Scenarios / 1장. 클릭 확대."
+      },
+      {
+       "type": "heading",
+       "text": "미래를 구체화하는 방법으로서의 브랜딩",
+       "text_en": "Branding as a way to make the future concrete"
+      },
+      {
+       "type": "text",
+       "text": "만약 식품 부산물이 새로운 기술의 진화를 통해 미래 사회의 문제를 해결할 수 있다면, 이때 요구되는 제품과 브랜드는 무엇일까?",
+       "text_en": "If food by-products could help solve the problems of a future society through new technology, what products and brands would that future need?",
+       "note": "10 미등록."
+      },
+      {
+       "type": "text",
+       "text": "상상한 미래를 구체화하기 위한 디자인 방법으로 브랜딩을 채택하였다.\n\n하나의 브랜드를 디자인하기 위해서는 브랜드의 존재 목적과 대상이 되는 사용자, 제공하는 제품과 경험, 이를 표현하고 전달하는 방식이 모두 구체화되어야 한다.\n\n특히 미래 사회에서 해결하고자 하는 문제를 브랜드의 존재 목적과 연결하고, 이를 목적지향적 브랜드(Purpose-driven Brand)로 발전시키도록 하였다.\n\n브랜딩이라는 제한조건을 통해 미래 시나리오의 목적과 내용, 표현을 함께 구체화하는 디자인 방법을 실험하였다.",
+       "text_en": "We adopted branding as the design method for making an imagined future concrete.\n\nDesigning a brand requires defining why it exists, who it serves, the products and experiences it offers, and how it expresses and communicates them.\n\nIn particular, we linked the problem each team wanted to solve in the future society to the brand's reason for being, developing it into a purpose-driven brand.\n\nUsing branding as a constraint, we tested a design method that shapes the purpose, content and expression of a future scenario together.",
+       "note": "11 미등록."
+      },
+      {
+       "type": "heading",
+       "text": "미래를 현재에 구현하다",
+       "text_en": "Building the future in the present"
+      },
+      {
+       "type": "text",
+       "text": "연구팀은 상상한 미래의 제품과 브랜드를 실제로 존재하는 것에 가까운 수준으로 구현하고자 하였다.\n\n현재의 기술로 구현하기 어려운 부분은 유사한 제작 기술과 표현 방법을 활용하였다. 미래의 리퀴드 푸드 3D 프린팅을 상상한 제품을 현재의 클레이 3D 프린팅 기술로 구현하는 것과 같은 방식이다.\n\n2030년이라는 근미래를 대상으로 하였기에 많은 상상이 현재의 소재와 제작 기술을 통해 구체화될 수 있었다.\n\n시나리오의 개발은 최초의 구상에서 끝나는 것이 아니라 소재 실험과 프로토타입 제작, 브랜드 디자인을 진행하는 과정에서도 지속되었다. 만들어가는 과정에서 발견한 새로운 가능성과 제약을 시나리오에 다시 반영하며 연구를 발전시켰다.",
+       "text_en": "The research team tried to build the imagined products and brands to a level close to things that actually exist.\n\nWhere current technology fell short, we used similar fabrication techniques and means of expression — for example, realising a product imagined for future liquid-food 3D printing with today's clay 3D printing.\n\nBecause the target was 2030, a near future, much of what we imagined could take shape with today's materials and fabrication techniques.\n\nScenario development did not end with the first idea; it continued through materials experiments, prototyping and brand design. New possibilities and constraints found in the making were fed back into the scenarios as the research developed."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p007/12_prototyping.webp",
+        "alt": "소재 실험 및 프로토타입 제작 과정",
+        "alt_en": "Materials experiments and prototyping",
+        "w": 2390,
+        "h": 1272,
+        "caption": "소재 실험 및 프로토타입 제작 과정",
+        "caption_en": "",
+        "zoom": true
+       },
+       "note": "12_Prototyping / 1장. 13 미등록."
+      },
+      {
+       "type": "heading",
+       "text": "낯선 감각의 자극",
+       "text_en": "Provoking unfamiliar senses"
+      },
+      {
+       "type": "text",
+       "text": "미래를 표현하는 과정에서는 기존의 미적 기준과 익숙한 제품의 형태에서 벗어나 새로운 감각적 경험을 제안하고자 하였다.\n\n낯선 시각적 요소와 질감, 상징적 표현 등을 통해 관람객의 생각을 환기하고, 각각의 미래 시나리오가 던지는 질문에 주목하도록 하였다.",
+       "text_en": "In expressing the future, we set out to move away from established aesthetic standards and familiar product forms and to propose new sensory experiences.\n\nThrough unfamiliar visual elements, textures and symbolic expression, we aimed to stir visitors' thinking and draw their attention to the question each future scenario poses.",
+       "note": "14 미등록."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "일곱 가지 미래 브랜드",
+     "heading_en": "Seven future brands",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "식품 부산물의 활용 가능성에 대한 다양한 상상은 일곱 개의 미래 브랜드로 구체화되었다.\n\n각 프로젝트는 서로 다른 미래의 사회적·기술적 조건에서 출발하여 식품뿐만 아니라 패션, 식물, 생활문화 등 다양한 영역으로 식품 부산물의 활용 가능성을 확장하였다.\n\n- Marketing Espionage\n- 셀로백(Celo Bag) — 신소재 에코백\n- 풀림(PULEEM) — 치유의 신식물학\n- 톡톡(TOK TOK) — 스마트 반려 식물\n- ㅂ(BOB) — 5초 아침식사 프린팅\n- Sauce Dictionary\n- 소담(SODAM) — 하이퍼 디저트",
+       "text_en": "Many ideas about how food by-products might be used took shape as seven future brands.\n\nEach project started from different future social and technological conditions and extended the use of food by-products beyond food into fashion, plants, everyday culture and more.\n\n- Marketing Espionage\n- Celo Bag — an eco-bag from a new material\n- PULEEM — a new botany of healing\n- TOK TOK — a smart companion plant\n- BOB — five-second breakfast printing\n- Sauce Dictionary\n- SODAM — hyper dessert",
+       "note": "15–21 개별 결과물 미등록. 빈 미디어·빈 소제목 블록 없이 목록으로 통합. 개별 소개는 최종 자료 확인 후 보완 가능."
+      },
+      {
+       "type": "heading",
+       "text": "Design Future Food Feast 2030",
+       "text_en": "Design Future Food Feast 2030"
+      },
+      {
+       "type": "text",
+       "text": "연구 결과는 2024년 12월 20일부터 21일까지 서울대학교 제1파워플랜트에서 진행된 전시 Design Future Food Feast 2030을 통해 발표되었다.\n\n2030년의 미래에 등장할 일곱 가지 브랜드를 실제로 마주하는 것에 가까운 경험을 제공하고자 하였다.\n\n음식을 주제로 다양한 미래를 상상하고 이를 한자리에 펼쳐 보이는 행사라는 의미에서 전시를 Feast로 명명하였다.",
+       "text_en": "The results were presented in the exhibition Design Future Food Feast 2030, held on 20–21 December 2024 at Power Plant 1, Seoul National University.\n\nWe wanted visitors to encounter the seven brands of 2030 almost as if they really existed.\n\nWe called the exhibition a Feast because it was an event that imagined many futures around food and laid them out in one place."
+      },
+      {
+       "type": "video",
+       "layout": "Standard",
+       "url": "https://drive.google.com/file/d/1E3tLRjkstzNW4dbqHhQKURtqoIdy61wn/view",
+       "caption": "전시 아이덴티티",
+       "caption_en": "Exhibition identity",
+       "note": "22_Identity.mp4 / 모션 아이덴티티로 추정: 무음 자동재생·반복 우선, 실제 음향 확인 후 조정. 23 미등록."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1KHCbjBWBgSh-ZcZpywoOeifienS7jhOb/view",
+       "caption": "Design Future Food Feast 2030",
+       "caption_en": "Design Future Food Feast 2030",
+       "note": "24_Exhibition.mp4 / 약 331MB. Drive 원본 링크, 클릭 재생, 자동재생 없음, 사운드·컨트롤. Lazy loading, 접근 권한·호환성 확인."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "전시 전경 및 세부 사진",
+       "caption_en": "The exhibition and details",
+       "items": [
+        {
+         "src": "images/p007/24_exhibition_01.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p007/24_exhibition_02.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p007/24_exhibition_03.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p007/24_exhibition_04.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p007/24_exhibition_05.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p007/24_exhibition_06.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p007/24_exhibition_07.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p007/24_exhibition_08.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p007/24_exhibition_09.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 640,
+         "h": 800
+        },
+        {
+         "src": "images/p007/24_exhibition_10.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 1440,
+         "h": 1800
+        },
+        {
+         "src": "images/p007/24_exhibition_11.webp",
+         "alt": "전시 전경 및 세부 사진",
+         "alt_en": "The exhibition and details",
+         "w": 1440,
+         "h": 1800
+        }
+       ],
+       "note": "24_Exhibition_01–11 / 11장, 3+3+3+2. 2026.12.10: 다른 드라이브에 추가 사진 보관, 현재 접근 불가. 추후 24 사진 추가 예정. 일부 10MB 초과: 웹 최적화, 원본 유지."
+      },
+      {
+       "type": "heading",
+       "text": "서로 다른 전문성과의 교류",
+       "text_en": "Exchanges across different expertise"
+      },
+      {
+       "type": "text",
+       "text": "연구 과정에서는 소재와 식품 부산물 자원화에 관한 전문성을 가진 외부 전문가들과 협력하였다.\n\n조현정 건축가와 함께 식품 부산물을 활용한 소재 워크숍을 진행하였으며, 최종 전시의 토크에도 참여하여 연구의 과정과 결과에 대한 의견을 나누었다.\n\n실제 푸드 업사이클링 사업을 운영하는 리하베스트는 미래 브랜드를 설계하는 과정에 참여하여 산업적 관점에서 피드백을 제공하였다.",
+       "text_en": "During the research we worked with outside experts in materials and in turning food by-products into resources.\n\nWith architect Hyunjung Cho we ran a materials workshop using food by-products; she also took part in a talk at the final exhibition, sharing her views on the process and outcomes of the research.\n\nReharvest, which runs a food upcycling business, took part in designing the future brands and gave feedback from an industry perspective.",
+       "note": "25 미등록."
+      },
+      {
+       "type": "text",
+       "text": "전시 기간에는 Food Upcycling과 Speculative Design을 주제로 이틀간의 디자이너 토크를 진행하였다. 연구원들과 업계 및 학계 전문가, 디자이너 등이 구현된 미래 시나리오를 바탕으로 의견을 나누고 협업의 가능성을 모색하였다.",
+       "text_en": "During the exhibition we held two days of designer talks on Food Upcycling and Speculative Design. Researchers, experts from industry and academia, and designers discussed the future scenarios on show and explored possibilities for collaboration.",
+       "note": "26 미등록. 27 Feast 사진 추후 추가 예정: 다른 드라이브 접근 가능 시 등록. 현재 미디어 블록 숨김."
+      },
+      {
+       "type": "text",
+       "text": "이번 프로젝트는 미래에 대한 연구와 소재 실험, 브랜딩을 하나의 디자인 과정으로 연결하는 실험이었다. 미래의 제품과 브랜드를 구체화하고 이를 다른 분야의 전문가들과 공유하며, 식품 부산물이 가질 수 있는 새로운 가능성을 함께 탐구하였다.",
+       "text_en": "This project was an experiment in linking futures research, materials experiments and branding into a single design process. By giving concrete form to future products and brands and sharing them with experts from other fields, we explored together the new possibilities that food by-products could hold.",
+       "note": "28 Team 사진 추후 추가 예정. 미디어 ID 유지, 현재 블록 숨김. 모든 Note는 내부용. Knowledge Assets 미표시."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
+   "links": [
+    {
+     "label": "Design Future Food Feast 2030",
+     "label_en": "Design Future Food Feast 2030",
+     "source": "서울대학교 문화예술원",
+     "source_en": "SNU Cultural Arts Center",
+     "type": "Institution",
+     "url": "https://culture.snu.ac.kr/event/design_future_food_feast_2030/"
+    },
+    {
+     "label": "전시 기록",
+     "label_en": "Exhibition record",
+     "source": "파워플랜트 Instagram",
+     "source_en": "Power Plant Instagram",
+     "type": "Social Media",
+     "url": "https://www.instagram.com/reel/DDqXbf6SQ8p/"
+    },
+    {
+     "label": "전시 기록",
+     "label_en": "Exhibition record",
+     "source": "이장섭 Instagram",
+     "source_en": "Jangsub Lee's Instagram",
+     "type": "Social Media",
+     "url": "https://www.instagram.com/p/DD4FNGCJ846/"
+    }
+   ],
+   "credits": [
+    {
+     "role": "기획 및 디렉팅",
+     "role_en": "Planning and direction",
+     "names": "서울대학교 DISCO Lab, 이장섭",
+     "names_en": "DISCO Lab, Seoul National University; Jangsub Lee"
+    },
+    {
+     "role": "연구원",
+     "role_en": "Researchers",
+     "names": "권진명, 김동건, 김민철, 김소희, 김혜린, 박솔몬, 박주찬, 설유진, 손영규, 손수린, 이주현, 임성하, 임정빈, 조영윤",
+     "names_en": "Jinmyeong Kwon, Donggeon Kim, Mincheol Kim, Sohee Kim, Hyerin Kim, Solmon Park, Juchan Park, Yujin Seol, Younggyu Son, Surin Son, Juhyun Lee, Sungha Lim, Jeongbin Lim, Youngyun Cho"
+    },
+    {
+     "role": "멘토링",
+     "role_en": "Mentoring",
+     "names": "조현정, 고성찬",
+     "names_en": "Hyunjung Cho, Sungchan Ko"
+    },
+    {
+     "role": "수업조교",
+     "role_en": "Teaching assistant",
+     "names": "이주현",
+     "names_en": "Juhyun Lee"
+    },
+    {
+     "role": "수업",
+     "role_en": "Course",
+     "names": "2024년 2학기 대학원 디자인스튜디오42",
+     "names_en": "Graduate Design Studio 42, autumn 2024"
+    }
+   ],
+   "cover": {
+    "src": "images/p007/cover.webp",
+    "alt": "Design Future Food #2",
+    "alt_en": "Design Future Food Feast 2030"
+   },
    "format": "대학원 수업",
-   "format_en": "Graduate course",
-   "partners": "",
-   "partners_en": "",
-   "summary": "식품폐기물은 유용한 자원이지만, ‘음식물쓰레기’라는 이미지 때문에 업사이클되기 어렵다. 지금 어렵다면 인식과 기술이 바뀐 미래 시점을 가정해 문제를 풀고, 그 결과가 현실의 가능성을 높일 수 있는지 점검한다. 스페큘러티브 디자인을 현실 문제해결의 방법으로 쓴다.",
-   "summary_en": "Food by-products are useful resources, but their image as food waste makes upcycling hard. When something is hard now, we assume a future in which perceptions and technologies have changed, solve the problem there, and check whether the result raises possibilities in the present. Speculative design becomes a way to solve real problems.",
-   "images": [],
-   "links": [],
-   "pid": "P007",
-   "start_year": 2024,
-   "end_year": 2024,
-   "period": "2024"
+   "format_en": "Graduate course"
   },
   {
    "id": "veritas-objects-2024",
