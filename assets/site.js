@@ -491,6 +491,7 @@
       </header>
       ${coverHtml(p.cover)}
       ${summaryHtml}
+      ${(p.intro || []).length ? `<div class="p-intro">${p.intro.map(block).join('')}</div>` : ''}
       ${nav}
       ${sections}
       ${kaHtml}${linkHtml}${creditHtml}${relHtml}

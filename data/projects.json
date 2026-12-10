@@ -5509,25 +5509,482 @@
   },
   {
    "id": "green-bag-2020",
-   "visible": false,
-   "year": 2020,
+   "pid": "P018",
+   "visible": true,
+   "year": 2021,
+   "start_year": 2020,
+   "end_year": 2021,
+   "period": "2020.12–2021.09",
+   "period_en": "2020.12–2021.09",
    "title": "더현대 그린백",
    "title_en": "The Hyundai Green Bag",
+   "subtitle": "",
+   "subtitle_en": "",
    "areas": [
     "circular"
    ],
-   "format": "산학연구",
-   "format_en": "Industry–academic research",
    "partners": "현대백화점",
    "partners_en": "Hyundai Department Store",
-   "summary": "100% 재생지를 백화점의 얼굴인 쇼핑백에 쓰는 것은 친환경성을 생각하더라도 위험하다. 재생지에 인쇄되는 방식을 연구하면 새로운 미감을 만들 수 있고, 그것이 트렌드가 될 수 있다.",
-   "summary_en": "Using 100% recycled paper for a department store’s signature shopping bag is risky, even for sustainability. Studying how print sits on recycled paper creates a new aesthetic, and it can become a trend.",
-   "images": [],
+   "summary": "현대백화점에서 발생하는 폐지를 다시 백화점의 쇼핑백으로 활용하기 위한 자원순환 디자인 연구이다. 폐지의 수집부터 재생지 생산, 쇼핑백 제작까지 이어지는 독립순환고리(In-cycle)를 설계하고, 이를 구현하기 위한 산업적 조건과 협력 구조를 연구하였다. 또한 재생 소재의 특성에 적합한 디자인을 통해 친환경 소재가 새로운 미감과 기업 이미지를 형성할 수 있는 가능성을 탐구하였다.",
+   "summary_en": "A circular design research project to turn the waste paper produced by Hyundai Department Store back into the store's own shopping bags. We designed an independent circular loop (In-cycle) running from waste-paper collection through recycled-paper production to bag making, and studied the industrial conditions and partnerships needed to make it work. Through a design suited to the character of recycled material, we also explored how an eco-friendly material could create a new aesthetic and a new corporate image.",
+   "status": "원고·미디어 연결 / YouTube 임베드·외부 이미지 공개권한·수상 주체 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "하나의 아이디어가 현실이 되기까지",
+     "heading_en": "From an idea to reality",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "현대백화점은 기업에서 발생하는 폐지를 활용하여 친환경 쇼핑백을 만들겠다는 아이디어를 가지고 있었다.\n\n그러나 이 아이디어를 현실화하기 위해서는 쇼핑백의 디자인에 앞서 폐지의 수집과 보관, 재생지 생산, 쇼핑백 제작에 이르는 일련의 과정이 설계되어야 했다.\n\n연구팀은 기업에서 발생한 폐기물을 다시 해당 기업의 자원으로 활용하는 순환 구조를 ‘독립순환고리(In-cycle)’라고 명명하고, 이를 구현하기 위한 연구를 시작하였다.",
+       "text_en": "Hyundai Department Store had an idea: to make eco-friendly shopping bags from the waste paper the company itself produced.\n\nTo make that idea real, though, a whole process had to be designed before the bag itself: collecting and storing the waste paper, producing recycled paper, and making the bags.\n\nThe research team named this circular structure, in which a company's waste becomes that same company's resource again, an 'independent circular loop (In-cycle)', and began research to put it into practice."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "연구 배경",
+       "caption_en": "Background",
+       "items": [
+        {
+         "src": "images/p018/01_background_01.webp",
+         "alt": "연구 배경",
+         "alt_en": "Background",
+         "w": 2400,
+         "h": 1167
+        },
+        {
+         "src": "images/p018/01_background_02.webp",
+         "alt": "연구 배경",
+         "alt_en": "Background",
+         "w": 2400,
+         "h": 1167
+        },
+        {
+         "src": "images/p018/01_background_03.webp",
+         "alt": "연구 배경",
+         "alt_en": "Background",
+         "w": 2400,
+         "h": 1167
+        }
+       ],
+       "note": "01 / 3장."
+      },
+      {
+       "type": "heading",
+       "text": "기업의 영향력을 변화의 동력으로",
+       "text_en": "A company's influence as a driver of change"
+      },
+      {
+       "type": "text",
+       "text": "사회적 영향력을 가진 기업이 자신이 배출하는 폐기물의 순환 과정에 직접 관여하는 것은 기업 스스로 자원순환에 대한 이해와 인식을 높이는 계기가 될 수 있다.\n\n또한 이러한 변화가 일상적으로 소비자와 만나는 쇼핑백을 통해 전달된다면, 자원순환에 대한 사회적 인식을 변화시키는 기회가 될 수 있다고 보았다.\n\n이번 연구의 디자인 대상은 쇼핑백이라는 하나의 사물을 넘어, 그 사물이 만들어지고 소비자에게 전달되는 과정 전체로 확장되었다.",
+       "text_en": "When a company with social influence takes part directly in the circulation of the waste it produces, it can deepen its own understanding and awareness of circularity.\n\nAnd if that change reaches consumers through the shopping bag, something they meet every day, we saw a chance to shift public awareness of circularity.\n\nSo the object of design in this research went beyond a single object, the shopping bag, to the whole process by which it is made and reaches the consumer."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "독립순환고리를 설계하다",
+     "heading_en": "Designing an independent circular loop",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "기업이 친환경 소재를 사용하는 방법에는 기존의 자원순환 시스템을 통해 생산된 재생 소재를 구매하는 방식과, 기업에서 발생하는 폐기물을 직접 회수하여 자원으로 활용하는 방식이 있다.\n\n연구팀은 두 방식의 환경적·경제적 특성과 장단점을 비교하며 독립순환고리의 가능성을 탐구하였다.",
+       "text_en": "A company can use eco-friendly materials in two ways: by buying recycled material produced through existing recycling systems, or by recovering its own waste directly and using it as a resource.\n\nThe research team compared the environmental and economic characteristics, strengths and weaknesses of the two approaches and explored the possibilities of an independent circular loop."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p018/02_incycleconcept_01.webp",
+        "alt": "독립순환고리 개념",
+        "alt_en": "The independent circular loop concept",
+        "w": 2400,
+        "h": 1136,
+        "caption": "독립순환고리 개념",
+        "caption_en": "The independent circular loop concept",
+        "zoom": true
+       },
+       "note": "02 / 1장."
+      },
+      {
+       "type": "text",
+       "text": "독립순환고리를 구축하는 데에는 별도의 수집과 관리, 생산 과정이 필요하다. 반면 기업이 자원순환의 전 과정에 관여하고, 자신이 배출한 폐기물이 다시 자원으로 전환되는 과정을 이해하고 전달할 수 있다는 특성이 있다.\n\n현대백화점의 폐지 발생과 처리 과정, 국내 제지산업의 구조 및 쇼핑백 생산방식을 조사하며 새로운 순환고리를 구현하기 위한 구체적인 조건들을 탐색하였다.",
+       "text_en": "Building an independent loop requires its own collection, management and production. In return, the company takes part in the whole circular process and can understand, and communicate, how its own waste turns back into a resource.\n\nBy studying how waste paper is produced and handled at Hyundai Department Store, the structure of the Korean paper industry and how shopping bags are made, we worked out the concrete conditions for a new loop."
+      },
+      {
+       "type": "heading",
+       "text": "새로운 순환고리에 참여할 기업들",
+       "text_en": "The companies in the new loop"
+      },
+      {
+       "type": "text",
+       "text": "독립순환고리를 구축하기 위해서는 폐지 수집기업과 제지기업, 쇼핑백 제조기업의 참여가 필요하였다.\n\n연구팀은 국내 제지기업을 대상으로 인터뷰와 현장조사, 샘플 생산 및 비교 연구를 진행하고, 새로운 순환 구조에 적합한 협력기업을 발굴하여 제안하였다.",
+       "text_en": "Building the loop needed the participation of a waste-paper collector, a paper mill and a shopping-bag manufacturer.\n\nThe research team interviewed Korean paper companies, carried out site visits, produced and compared samples, and identified and proposed partners suited to the new circular structure."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "재생지 샘플 비교",
+       "caption_en": "Comparing recycled-paper samples",
+       "items": [
+        {
+         "src": "images/p018/06_papersamples_01.webp",
+         "alt": "재생지 샘플 비교",
+         "alt_en": "Comparing recycled-paper samples",
+         "w": 2400,
+         "h": 1350
+        },
+        {
+         "src": "images/p018/06_papersamples_02.webp",
+         "alt": "재생지 샘플 비교",
+         "alt_en": "Comparing recycled-paper samples",
+         "w": 2400,
+         "h": 1350
+        },
+        {
+         "src": "images/p018/06_papersamples_03.webp",
+         "alt": "재생지 샘플 비교",
+         "alt_en": "Comparing recycled-paper samples",
+         "w": 2400,
+         "h": 1350
+        }
+       ],
+       "note": "06 / 3장."
+      },
+      {
+       "type": "text",
+       "text": "기존의 생산방식을 변경하는 것은 참여기업들에게도 새로운 도전이었다. 그러나 산업 전반이 ESG 전환을 시작하던 시점에서 이러한 실험은 새로운 비즈니스 가능성을 탐색하고 산업의 변화를 선도할 수 있는 기회이기도 하였다.\n\n연구팀이 제안한 협력 구조를 바탕으로 현대백화점은 참여기업들을 설득하고 기업 간 계약관계를 구축하였다.\n\n이러한 과정을 통해 폐지 수집과 보관, 재생지 생산, 쇼핑백 제조로 이어지는 독립순환고리가 구체화되었다.",
+       "text_en": "Changing established production methods was a new challenge for the partner companies too. But at a time when the whole industry was beginning its ESG transition, the experiment was also a chance to explore new business and to lead change in the industry.\n\nBased on the partnership structure the research team proposed, Hyundai Department Store persuaded the companies to take part and set up contracts between them.\n\nThrough this process, the independent loop took concrete shape, running from waste-paper collection and storage to recycled-paper production and bag making."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p018/07_incyclesystem_01.webp",
+        "alt": "독립순환고리 시스템 구조",
+        "alt_en": "Structure of the independent loop system",
+        "w": 2214,
+        "h": 1642,
+        "caption": "독립순환고리 시스템 구조",
+        "caption_en": "Structure of the independent loop system",
+        "zoom": true
+       },
+       "note": "07 / 1장."
+      },
+      {
+       "type": "heading",
+       "text": "친환경 생산의 조건을 탐구하다",
+       "text_en": "Exploring the conditions for eco-friendly production"
+      },
+      {
+       "type": "text",
+       "text": "친환경 쇼핑백을 구현하기 위해서는 종이를 재생지로 대체하는 것뿐만 아니라 쇼핑백을 구성하는 다양한 요소와 생산공정을 함께 검토해야 했다.\n\n연구팀은 재생지의 물리적 특성과 생산 조건, 인쇄 방식, 후가공 및 부자재에 이르기까지 쇼핑백 제작 과정 전반에 대한 연구를 진행하였다.",
+       "text_en": "Making an eco-friendly shopping bag meant more than replacing paper with recycled paper. Every component of the bag and every step of production had to be reviewed.\n\nThe research team studied the whole bag-making process, from the physical properties and production conditions of recycled paper to printing methods, finishing and accessories."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "재생지 연구",
+       "caption_en": "Recycled-paper research",
+       "items": [
+        {
+         "src": "images/p018/08_recycledpaper_01.webp",
+         "alt": "재생지 연구",
+         "alt_en": "Recycled-paper research",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p018/08_recycledpaper_02.webp",
+         "alt": "재생지 연구",
+         "alt_en": "Recycled-paper research",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "08 / 2장. HEIC 2개 웹용 변환."
+      },
+      {
+       "type": "text",
+       "text": "현대백화점의 연간 쇼핑백 사용량을 바탕으로 필요한 재생지의 생산 규모를 산정하고, 기존 종이를 재생지로 전환할 경우 기대할 수 있는 환경적 효과를 분석하였다.",
+       "text_en": "Based on the store's annual use of shopping bags, we estimated the scale of recycled-paper production required and analysed the environmental effects to be expected from switching from conventional paper to recycled paper."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p018/11_environmentalimpact_01.webp",
+        "alt": "재생지 전환에 따른 예상 환경성과",
+        "alt_en": "Expected environmental effects of switching to recycled paper (estimates, not measured savings)",
+        "w": 2400,
+        "h": 1274,
+        "caption": "재생지 전환에 따른 예상 환경성과",
+        "caption_en": "Expected environmental effects of switching to recycled paper (estimates, not measured savings)",
+        "zoom": true
+       },
+       "note": "11 / 1장. 예상 효과이며 실제 절감 실적이 아님."
+      },
+      {
+       "type": "text",
+       "text": "이를 통해 독립순환고리가 실제 산업 규모에서 작동하기 위한 생산 조건과 친환경 쇼핑백의 디자인 방향을 구체화하였다.",
+       "text_en": "This let us define the production conditions for the independent loop to work at real industrial scale, and the design direction for the eco-friendly bag."
+      },
+      {
+       "type": "heading",
+       "text": "친환경 소재의 새로운 미감",
+       "text_en": "A new aesthetic for an eco-friendly material"
+      },
+      {
+       "type": "text",
+       "text": "재생 공정을 거친 소재는 표면의 균질성이나 인쇄 품질 등에서 기존 소재와 다른 특성을 갖는다. 이러한 특성은 백화점이 추구하는 품격 있는 이미지를 구현하는 데 한계로 인식되기도 한다.\n\n그러나 연구팀은 이를 보완해야 할 결함이 아니라 새로운 디자인을 탐구하기 위한 조건으로 바라보았다.\n\n친환경 소재에는 그 소재에 적합한 디자인이 존재하며, 이를 발견하는 과정에서 기존 소재와는 다른 새로운 미감을 만들어낼 수 있다고 보았다.\n\n최소한의 인쇄를 활용하는 디자인, 자원순환의 의미를 직접 전달하는 디자인, 소재의 특성을 새로운 미적 표현으로 활용하는 디자인 등 다양한 가능성을 탐구하였다.",
+       "text_en": "Material that has gone through recycling differs from conventional material in surface evenness and print quality. These qualities can be seen as a limit on achieving the refined image a department store seeks.\n\nThe research team, however, saw them not as flaws to be corrected but as conditions for exploring new design.\n\nWe believed that an eco-friendly material has designs that suit it, and that finding them could create a new aesthetic different from that of conventional materials.\n\nWe explored a range of possibilities: designs using minimal printing, designs that convey the meaning of circularity directly, and designs that turn the character of the material into a new aesthetic expression."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p018/12_designconcept_01.webp",
+        "alt": "디자인 콘셉트 연구",
+        "alt_en": "Design concept studies",
+        "w": 2400,
+        "h": 1383,
+        "caption": "디자인 콘셉트 연구",
+        "caption_en": "Design concept studies",
+        "zoom": true
+       },
+       "note": "12 / 1장."
+      },
+      {
+       "type": "text",
+       "text": "디자인 시안을 발전시키는 과정에서 재생지의 특성과 그래픽 표현의 관계를 탐구하고, 실제 제작을 위한 다양한 디자인 실험을 진행하였다.",
+       "text_en": "While developing the design proposals, we explored the relationship between the properties of recycled paper and graphic expression, and ran many design experiments towards actual production."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "디자인 발전 과정",
+       "caption_en": "Developing the design",
+       "items": [
+        {
+         "src": "images/p018/13_designdevelopment_01.webp",
+         "alt": "디자인 발전 과정",
+         "alt_en": "Developing the design",
+         "w": 2400,
+         "h": 1350
+        },
+        {
+         "src": "images/p018/13_designdevelopment_02.webp",
+         "alt": "디자인 발전 과정",
+         "alt_en": "Developing the design",
+         "w": 2400,
+         "h": 1350
+        }
+       ],
+       "note": "13 / 2장."
+      },
+      {
+       "type": "text",
+       "text": "디자인 시안과 인쇄 실험을 거쳐 재생지의 특성에 적합한 녹색의 그라데이션을 구현하였다.\n\n친환경 소재의 사용이 기존 기업 이미지의 저하로 이어지는 것이 아니라, 오히려 새로운 미감과 세련된 기업 이미지를 형성하는 계기가 될 수 있는지를 실험하였다.",
+       "text_en": "Through design proposals and print tests, we arrived at a green gradation suited to the character of recycled paper.\n\nWe tested whether using an eco-friendly material, rather than diminishing the existing corporate image, could instead create a new aesthetic and a refined corporate image."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p018/15_finaldesign_01.webp",
+        "alt": "최종 디자인",
+        "alt_en": "Final design",
+        "w": 1500,
+        "h": 2000,
+        "caption": "최종 디자인",
+        "caption_en": "Final design"
+       },
+       "note": "15 / 1장."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "실제로 작동하는 독립순환고리",
+     "heading_en": "An independent circular loop that actually works",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "연구팀은 독립순환고리의 개념 정립과 시스템 설계, 협력기업 조사 및 제안, 친환경 생산공법 연구와 쇼핑백 디자인을 수행하였다.\n\n연구를 통해 마련된 시스템은 현대백화점과 참여기업들에 의해 실제 생산 및 운영 체계로 구현되었다.",
+       "text_en": "The research team defined the concept of the independent loop, designed the system, researched and proposed partner companies, studied eco-friendly production methods and designed the shopping bag.\n\nThe system developed through the research was put into actual production and operation by Hyundai Department Store and the partner companies."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "재생지 및 쇼핑백 생산 과정",
+       "caption_en": "Producing the recycled paper and bags",
+       "items": [
+        {
+         "src": "images/p018/16_production_00.webp",
+         "alt": "재생지 및 쇼핑백 생산 과정",
+         "alt_en": "Producing the recycled paper and bags",
+         "w": 1900,
+         "h": 1069
+        },
+        {
+         "src": "images/p018/16_production_01.webp",
+         "alt": "재생지 및 쇼핑백 생산 과정",
+         "alt_en": "Producing the recycled paper and bags",
+         "w": 2400,
+         "h": 1167
+        },
+        {
+         "src": "images/p018/16_production_01b.webp",
+         "alt": "재생지 및 쇼핑백 생산 과정",
+         "alt_en": "Producing the recycled paper and bags",
+         "w": 2400,
+         "h": 1167
+        },
+        {
+         "src": "images/p018/16_production_01c.webp",
+         "alt": "재생지 및 쇼핑백 생산 과정",
+         "alt_en": "Producing the recycled paper and bags",
+         "w": 2400,
+         "h": 1167
+        }
+       ],
+       "note": "16 / 4장. 동일 파일명 3개는 개별 Drive ID로 구분."
+      },
+      {
+       "type": "text",
+       "text": "현대백화점은 계획에 따라 연간 사용하는 쇼핑백 전량을 친환경 쇼핑백으로 전환하였으며, 연구 종료 이후에도 해당 시스템을 지속적으로 운영하고 있다.",
+       "text_en": "As planned, Hyundai Department Store switched all the shopping bags it uses each year to eco-friendly bags, and it has continued to run the system since the research ended."
+      },
+      {
+       "type": "heading",
+       "text": "일상에서 만나는 자원순환",
+       "text_en": "Circularity met in everyday life"
+      },
+      {
+       "type": "text",
+       "text": "독립순환고리를 통해 제작된 그린백은 현대백화점과 소비자가 일상적으로 만나는 접점이 되었다.",
+       "text_en": "The Green Bag, made through the independent loop, became an everyday point of contact between Hyundai Department Store and its customers."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "실제 도입된 그린백의 디자인과 세부 구성",
+       "caption_en": "The Green Bag as introduced: design and details",
+       "items": [
+        {
+         "src": "images/p018/17_implementation_01.webp",
+         "alt": "실제 도입된 그린백의 디자인과 세부 구성",
+         "alt_en": "The Green Bag as introduced: design and details",
+         "w": 1900,
+         "h": 1160
+        },
+        {
+         "src": "images/p018/17_implementation_02.webp",
+         "alt": "실제 도입된 그린백의 디자인과 세부 구성",
+         "alt_en": "The Green Bag as introduced: design and details",
+         "w": 1900,
+         "h": 1069
+        },
+        {
+         "src": "images/p018/17_implementation_03.webp",
+         "alt": "실제 도입된 그린백의 디자인과 세부 구성",
+         "alt_en": "The Green Bag as introduced: design and details",
+         "w": 1900,
+         "h": 1069
+        },
+        {
+         "src": "images/p018/17_implementation_04.webp",
+         "alt": "실제 도입된 그린백의 디자인과 세부 구성",
+         "alt_en": "The Green Bag as introduced: design and details",
+         "w": 1024,
+         "h": 765
+        }
+       ],
+       "note": "17 / 4장."
+      },
+      {
+       "type": "text",
+       "text": "재생 소재의 특성을 활용한 디자인은 친환경 소재에 대한 기존의 편견을 넘어 새로운 미감을 제안하였으며, 그린백은 이후 현대백화점의 상징적인 시각적 요소 중 하나로 자리 잡았다.\n\n프로젝트 이후 다른 유통기업에서도 유사한 친환경 전환이 시도되었다.\n\n이번 연구는 기업의 친환경 전환 과정에서 디자인이 사물의 형태를 결정하는 역할을 넘어, 새로운 생산 조건과 시스템을 구체화하는 역할을 수행할 수 있음을 보여주는 사례이다.",
+       "text_en": "A design that made use of the character of recycled material went beyond existing prejudices about eco-friendly materials and proposed a new aesthetic. The Green Bag went on to become one of Hyundai Department Store's signature visual elements.\n\nAfter the project, other retailers also attempted similar eco-friendly transitions.\n\nThis research is a case showing that, in a company's eco-friendly transition, design can go beyond deciding the form of an object to giving concrete shape to new production conditions and systems."
+      },
+      {
+       "type": "heading",
+       "text": "프로젝트 관련 기록",
+       "text_en": "Records of the project"
+      },
+      {
+       "type": "text",
+       "text": "그린백 도입 이후의 실제 사용 모습, KBS 언론 보도 및 Red Dot Winner 2022 (Packaging Design) 수상 관련 기록.",
+       "text_en": "The Green Bag in use after its introduction, KBS news coverage, and records of the Red Dot Winner 2022 (Packaging Design) award."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "실제 사용 모습 · KBS 보도 · Red Dot Winner 2022",
+       "caption_en": "In use · KBS news · Red Dot Winner 2022",
+       "items": [
+        {
+         "src": "images/p018/18_inuse_01.webp",
+         "alt": "실제 사용 모습 · KBS 보도 · Red Dot Winner 2022",
+         "alt_en": "In use · KBS news · Red Dot Winner 2022",
+         "w": 1436,
+         "h": 978
+        },
+        {
+         "src": "images/p018/18_inuse_02.webp",
+         "alt": "실제 사용 모습 · KBS 보도 · Red Dot Winner 2022",
+         "alt_en": "In use · KBS news · Red Dot Winner 2022",
+         "w": 1798,
+         "h": 1324,
+         "zoom": true
+        },
+        {
+         "src": "images/p018/18_inuse_03.webp",
+         "alt": "실제 사용 모습 · KBS 보도 · Red Dot Winner 2022",
+         "alt_en": "In use · KBS news · Red Dot Winner 2022",
+         "w": 2400,
+         "h": 1788
+        }
+       ],
+       "note": "18 / 3장. 외부 이미지 출처·공개 권한 확인. 수상 주체 별도 확인; 연구실 단독 수상으로 표기하지 않음."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
    "links": [],
-   "pid": "P018",
-   "start_year": 2020,
-   "end_year": 2020,
-   "period": "2020"
+   "credits": [
+    {
+     "role": "책임연구원",
+     "role_en": "Principal investigator",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "연구원",
+     "role_en": "Researchers",
+     "names": "김혜인, 김다솔, 김태현, 손현경, 송서인",
+     "names_en": "Hyein Kim, Dasol Kim, Taehyun Kim, Hyunkyung Son, Seoin Song"
+    }
+   ],
+   "cover": {
+    "src": "images/p018/cover.webp",
+    "alt": "더현대 그린백",
+    "alt_en": "The Hyundai Green Bag"
+   },
+   "format": "산학연구",
+   "format_en": "Industry–academic research",
+   "intro": [
+    {
+     "type": "video",
+     "layout": "Large",
+     "url": "https://youtu.be/zk51dTLxlxY",
+     "caption": "더현대 그린백 제작 과정 · 영상 제작: 현대백화점",
+     "caption_en": "Making the Hyundai Green Bag · Film by Hyundai Department Store",
+     "note": "20 Documentary / Summary 직후, Starting Point 이전. YouTube, 80% 가운데, 누르면 재생. 연구실 제작 영상 아님."
+    }
+   ]
   },
   {
    "id": "sunshine-1-2020",
