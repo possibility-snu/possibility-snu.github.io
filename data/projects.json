@@ -6943,25 +6943,441 @@
   },
   {
    "id": "dff-2018",
-   "visible": false,
+   "pid": "P006",
+   "visible": true,
    "year": 2018,
+   "start_year": 2018,
+   "end_year": 2018,
+   "period": "2018",
+   "period_en": "2018",
    "title": "Design Future Food #1",
-   "title_en": "",
+   "title_en": "Design Future Food #1",
+   "subtitle": "Design Future Food Feast 2028",
+   "subtitle_en": "Design Future Food Feast 2028",
    "areas": [
     "social"
    ],
-   "format": "대학원 수업, 전시",
-   "format_en": "Graduate course, Exhibition",
-   "partners": "",
-   "partners_en": "",
-   "summary": "",
-   "summary_en": "",
-   "images": [],
+   "partners": "식의학유전체실, 노상훈 셰프",
+   "partners_en": "Food and Medical Genomics Lab, Chef Sanghoon Noh",
+   "summary": "미래예측 연구에서 디자인이 수행할 수 있는 역할을 탐구한 프로젝트이다. 인간의 삶과 밀접하게 연결된 음식이라는 주제를 중심으로 시나리오 플래닝을 통해 네 가지 미래의 식생활을 설정하고, 이를 제품, 브랜드, 서비스, 영상 등의 형태로 구체화하였다. 디자인을 통한 미래의 구현 과정이 시나리오를 발전시키는 연구 방법이 될 수 있는 가능성을 탐구하고, 전시와 타 분야 전문가들과의 교류를 통해 연구 결과를 공유하였다.",
+   "summary_en": "A project exploring the role design can play in futures research. Taking food, which is closely tied to human life, as its theme, it used scenario planning to set out four future ways of eating and gave them concrete form as products, brands, services and films. It explored whether the process of realising a future through design could itself be a research method that develops the scenarios, and shared the results through an exhibition and exchanges with experts from other fields.",
+   "status": "원고·미디어 연결 / 전시 기간·연구원 성명·Drive 영상 재생 및 공유 권한 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "미래를 탐구하는 디자인",
+     "heading_en": "Design that explores the future",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "불확실한 미래를 탐구하는 다양한 연구 방법이 존재한다. 이번 연구는 미래의 변화에 대한 여러 가능성을 탐구하는 과정에서 디자인이 어떠한 역할을 수행할 수 있는가에 대한 질문에서 출발하였다.\n\n미래예측 연구에서 디자인의 역할을 연구 결과의 시각적 전달에 국한하지 않고, 미래를 구체적으로 상상하고 탐구하는 과정으로 확장하고자 하였다.",
+       "text_en": "There are many research methods for exploring an uncertain future. This research began with a question: what role can design play in exploring the many possibilities of future change?\n\nWe wanted to extend the role of design in futures research beyond the visual communication of findings, into the process of imagining and exploring the future in concrete terms."
+      },
+      {
+       "type": "heading",
+       "text": "왜 음식인가?",
+       "text_en": "Why food?"
+      },
+      {
+       "type": "text",
+       "text": "음식은 자연에 기반하여, 기술로 진화하고, 사회에서 교환되어, 문화로 상징된다.\n\n음식은 생태·기술·사회·문화가 만나는 교차점이자, 인간의 다섯 가지 감각이 작동하는 통합적 매체이다. 미래의 음식을 탐구하는 것은 단순히 미래에 무엇을 먹게 될 것인가를 상상하는 일이 아니라, 미래의 인간과 사회가 어떤 모습으로 변화할 것인지를 탐구하는 일이기도 하다.\n\n이러한 음식의 특성에 주목하여 미래의 식생활을 주제로 디자인 연구를 시작하였다.",
+       "text_en": "Food is grounded in nature, evolves through technology, is exchanged in society and is symbolised in culture.\n\nFood is where ecology, technology, society and culture meet, and an integrated medium in which all five human senses are at work. Exploring the food of the future is not simply imagining what we will eat; it is also exploring how people and society will change.\n\nDrawing on these qualities of food, we began a design research project on future ways of eating."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "미래를 탐구하는 방법",
+     "heading_en": "Ways of exploring the future",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "연구팀은 미래를 탐구하는 방법론으로 시나리오 플래닝(Scenario Planning)과 소셜 픽션(Social Fiction)에 주목하였다.\n\n현재의 변화 요인을 바탕으로 여러 미래의 가능성을 탐구하는 접근과, 상상한 미래로부터 그 미래를 형성하는 조건을 탐구하는 접근을 비교하며 디자인의 역할을 모색하였다.",
+       "text_en": "As methods for exploring the future, the research team looked at Scenario Planning and Social Fiction.\n\nWe sought the role of design by comparing an approach that explores possible futures from today's drivers of change with one that starts from an imagined future and explores the conditions that would shape it."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p006/03_methodology.webp",
+        "alt": "미래예측 방법론",
+        "alt_en": "Futures methods",
+        "w": 1464,
+        "h": 1396,
+        "caption": "미래예측 방법론",
+        "caption_en": "Futures methods",
+        "zoom": true
+       },
+       "note": "03 / 1장."
+      },
+      {
+       "type": "text",
+       "text": "실제 프로젝트에서는 시나리오 플래닝의 최소 접근법(Minimal Approach)을 적용하였다. 두 가지 불확실성의 축을 설정하고 이를 조합하여 네 가지 미래 시나리오를 구성하는 방법이다.\n\n다양한 미래예측 리포트와 사회적 변화에 대한 조사를 바탕으로, 소득수준(High–Low)과 식사속도(Fast–Slow)를 두 개의 축으로 설정하고 10년 후인 2028년의 식생활을 상상하였다.",
+       "text_en": "In the project itself we applied the minimal approach to scenario planning: setting two axes of uncertainty and combining them to build four future scenarios.\n\nBased on a range of futures reports and research into social change, we took income level (High–Low) and eating speed (Fast–Slow) as the two axes and imagined how people would eat in 2028, ten years ahead."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p006/04_scenariomatrix.webp",
+        "alt": "네 가지 미래 시나리오",
+        "alt_en": "Four future scenarios",
+        "w": 1958,
+        "h": 1884,
+        "caption": "네 가지 미래 시나리오",
+        "caption_en": "Four future scenarios",
+        "zoom": true
+       },
+       "note": "04 / 1장."
+      },
+      {
+       "type": "heading",
+       "text": "만드는 과정에서 구체화되는 미래",
+       "text_en": "A future that takes shape in the making"
+      },
+      {
+       "type": "text",
+       "text": "미래를 시각화하고 구현하는 것은 상상한 미래를 전달하는 수단인 동시에, 미래를 보다 구체적으로 상상하는 방법이기도 하다.\n\n언어로 서술된 시나리오를 제품이나 서비스, 브랜드, 영상 등의 형태로 구현하기 위해서는 수많은 작은 결정들이 필요하다. 기술적 가능성뿐만 아니라 윤리적 가치, 사회적 조건, 문화적 맥락에 대한 구체적인 판단이 이루어져야 한다.\n\n이러한 결정의 과정은 디자인 결과물뿐만 아니라 처음 설정한 미래 시나리오에도 영향을 미친다. 만들어가는 과정에서 생각은 구체화되고, 시나리오는 다시 발전한다.\n\n연구팀은 미래예측 자료에 대한 조사와 지속적인 논의를 바탕으로 시나리오의 개연성과 방향성을 점검하며 네 가지 미래의 식생활을 구체화하였다.",
+       "text_en": "Visualising and realising a future is a way to communicate an imagined future, and also a way to imagine it more concretely.\n\nTurning a scenario written in words into a product, service, brand or film requires countless small decisions. Concrete judgements have to be made not only about technical possibility but about ethical values, social conditions and cultural context.\n\nThese decisions affect not only the design outcomes but the scenarios first set out. Ideas become concrete in the making, and the scenarios develop in turn.\n\nThrough research into futures material and continuing discussion, the research team checked the plausibility and direction of each scenario and gave concrete form to four future ways of eating."
+      },
+      {
+       "type": "heading",
+       "text": "Scenario 01. High–Fast | GBLR",
+       "text_en": "Scenario 01. High–Fast | GBLR"
+      },
+      {
+       "type": "text",
+       "text": "식품 안전에 대한 불안과 불신이 극대화된 미래 사회를 상상하였다. 기존의 식문화를 거부하는 가상의 사회집단을 설정하고, 이들의 선언문과 식품 안전성을 확인하는 기기, 커뮤니케이션 디자인을 구현하였다.",
+       "text_en": "We imagined a future society in which anxiety and distrust about food safety have reached their peak. We set up a fictional social group that rejects existing food culture, and designed its manifesto, a device for checking food safety, and its communication design."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "GBLR",
+       "caption_en": "GBLR",
+       "items": [
+        {
+         "src": "images/p006/06_gblr_01.webp",
+         "alt": "GBLR",
+         "alt_en": "GBLR",
+         "w": 1916,
+         "h": 2299
+        },
+        {
+         "src": "images/p006/06_gblr_02.webp",
+         "alt": "GBLR",
+         "alt_en": "GBLR",
+         "w": 696,
+         "h": 463
+        },
+        {
+         "src": "images/p006/06_gblr_03.webp",
+         "alt": "GBLR",
+         "alt_en": "GBLR",
+         "w": 2400,
+         "h": 1545
+        }
+       ],
+       "note": "06 / 3장."
+      },
+      {
+       "type": "heading",
+       "text": "Scenario 02. High–Slow | Drinca",
+       "text_en": "Scenario 02. High–Slow | Drinca"
+      },
+      {
+       "type": "text",
+       "text": "자율주행 기술이 보편화된 미래에 부유층을 위한 새로운 식음 경험을 상상하였다. 자율주행차량에서 프라이빗하게 음주를 즐길 수 있는 가상의 브랜드와 서비스를 디자인하였다.",
+       "text_en": "We imagined a new food-and-drink experience for the wealthy in a future where self-driving technology is commonplace, designing a fictional brand and service for drinking in private inside a self-driving vehicle."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "Drinca",
+       "caption_en": "Drinca",
+       "items": [
+        {
+         "src": "images/p006/07_drinca_01.webp",
+         "alt": "Drinca",
+         "alt_en": "Drinca",
+         "w": 1969,
+         "h": 2247,
+         "zoom": true
+        },
+        {
+         "src": "images/p006/07_drinca_02.webp",
+         "alt": "Drinca",
+         "alt_en": "Drinca",
+         "w": 1923,
+         "h": 1167,
+         "zoom": true
+        },
+        {
+         "src": "images/p006/07_drinca_03.webp",
+         "alt": "Drinca",
+         "alt_en": "Drinca",
+         "w": 1923,
+         "h": 1164,
+         "zoom": true
+        },
+        {
+         "src": "images/p006/07_drinca_04.webp",
+         "alt": "Drinca",
+         "alt_en": "Drinca",
+         "w": 1921,
+         "h": 1164,
+         "zoom": true
+        }
+       ],
+       "note": "07 / 4장."
+      },
+      {
+       "type": "heading",
+       "text": "Scenario 03. Low–Slow | édio",
+       "text_en": "Scenario 03. Low–Slow | édio"
+      },
+      {
+       "type": "text",
+       "text": "많은 비용을 들이지 않고도 풍부한 미식 경험을 즐길 수 있는 미래의 식생활을 탐구하였다. 식사대용식과 소리 조미료(Sound Seasoning)를 결합한 가상의 브랜드를 구현하였다.",
+       "text_en": "We explored a future way of eating that offers a rich gastronomic experience without great expense, creating a fictional brand that combines a meal replacement with Sound Seasoning."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "édio",
+       "caption_en": "édio",
+       "items": [
+        {
+         "src": "images/p006/08_edio_01.webp",
+         "alt": "édio",
+         "alt_en": "édio",
+         "w": 1589,
+         "h": 2400
+        },
+        {
+         "src": "images/p006/08_edio_02.webp",
+         "alt": "édio",
+         "alt_en": "édio",
+         "w": 920,
+         "h": 1814,
+         "zoom": true
+        },
+        {
+         "src": "images/p006/08_edio_03.webp",
+         "alt": "édio",
+         "alt_en": "édio",
+         "w": 1378,
+         "h": 1552,
+         "zoom": true
+        }
+       ],
+       "note": "08 / 3장."
+      },
+      {
+       "type": "heading",
+       "text": "Scenario 04. Low–Fast | 新을지로 백반",
+       "text_en": "Scenario 04. Low–Fast | New Euljiro Baekban"
+      },
+      {
+       "type": "text",
+       "text": "을지로의 식생활에 대한 현장조사를 바탕으로 서민들의 식사 공간이 사라지는 미래를 상상하였다. 공간의 제약에서 벗어난 새로운 백반 식기를 디자인하고, 현재와 미래의 식생활을 대비시키는 영상으로 구현하였다.",
+       "text_en": "Based on fieldwork into how people eat in Euljiro, we imagined a future in which ordinary people's places to eat disappear. We designed new baekban (set-meal) tableware freed from the constraints of space, and made a film contrasting present and future ways of eating."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "新을지로 백반",
+       "caption_en": "New Euljiro Baekban",
+       "items": [
+        {
+         "src": "images/p006/09_uljiro_01.webp",
+         "alt": "新을지로 백반",
+         "alt_en": "New Euljiro Baekban",
+         "w": 1543,
+         "h": 1242
+        },
+        {
+         "src": "images/p006/09_uljiro_02.webp",
+         "alt": "新을지로 백반",
+         "alt_en": "New Euljiro Baekban",
+         "w": 2034,
+         "h": 2014
+        }
+       ],
+       "note": "09 / 2장."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "Design Future Food Feast 2028",
+     "heading_en": "Design Future Food Feast 2028",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "네 가지 미래 식생활 시나리오를 구체화한 결과물은 교내 전시 ‘Design Future Food Feast 2028’을 통해 공유되었다.\n\n네 가지 시나리오를 상징하는 이미지를 개발하고, 시나리오 플래닝의 4분면 구조를 전시 아이덴티티와 공간 디자인에 반영하였다. 서로 다른 미래의 식생활을 하나의 공간에서 비교하며 경험할 수 있도록 전시를 구성하였다.",
+       "text_en": "The outcomes of the four future food scenarios were shared through 'Design Future Food Feast 2028', an exhibition on campus.\n\nWe developed images symbolising the four scenarios and brought the four-quadrant structure of scenario planning into the exhibition identity and spatial design, so that visitors could compare and experience different future ways of eating in a single space."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p006/10_identity.webp",
+        "alt": "전시 아이덴티티",
+        "alt_en": "Exhibition identity",
+        "w": 1620,
+        "h": 2400,
+        "caption": "전시 아이덴티티",
+        "caption_en": "Exhibition identity",
+        "zoom": true
+       },
+       "note": "10 / 1장."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1Zq-VjvJ8qDCyVEG0ejv0KDlAHajP7P4k/view",
+       "caption": "Design Future Food Feast 2028",
+       "caption_en": "Design Future Food Feast 2028",
+       "note": "12_00.mov / 전시 기록 영상. Google Drive 원본 MOV 유지, 링크 기반 임베드, 클릭 재생, 자동재생 없음, 사운드 및 컨트롤 유지. 외부 재생 권한·호환성 확인; 불가 시 원본 링크 제공. YouTube 업로드 없음."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p006/12_exhibition_00.webp",
+        "alt": "전시 대표 사진",
+        "alt_en": "The exhibition",
+        "w": 2400,
+        "h": 1603,
+        "caption": "전시 대표 사진",
+        "caption_en": "The exhibition"
+       },
+       "note": "12_00.jpg / 1장."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "전시 세부 사진",
+       "caption_en": "Exhibition details",
+       "items": [
+        {
+         "src": "images/p006/12_exhibition_01.webp",
+         "alt": "전시 세부 사진",
+         "alt_en": "Exhibition details",
+         "w": 912,
+         "h": 1218
+        },
+        {
+         "src": "images/p006/12_exhibition_02.webp",
+         "alt": "전시 세부 사진",
+         "alt_en": "Exhibition details",
+         "w": 908,
+         "h": 1370
+        },
+        {
+         "src": "images/p006/12_exhibition_03.webp",
+         "alt": "전시 세부 사진",
+         "alt_en": "Exhibition details",
+         "w": 908,
+         "h": 1193
+        }
+       ],
+       "note": "12_01–03 / 3장."
+      },
+      {
+       "type": "heading",
+       "text": "전시에서 새로운 대화로",
+       "text_en": "From an exhibition to new conversations"
+      },
+      {
+       "type": "text",
+       "text": "전시 기간에는 연구 과정에서 협업한 식의학유전체실 연구진과 노상훈 셰프를 초대하여 미래의 음식과 식문화에 관한 대화를 나누었다.\n\n디자인을 통해 구체화한 미래를 매개로 서로 다른 분야의 지식과 관점이 교차하고, 상호 자극을 주고받을 수 있는 연구 환경을 만들어보고자 하였다.",
+       "text_en": "During the exhibition we invited researchers from the Food and Medical Genomics Lab and Chef Sanghoon Noh, who had worked with us during the research, to talk about future food and food culture.\n\nUsing futures made concrete through design as a medium, we tried to create a research setting where knowledge and perspectives from different fields could meet and stimulate one another."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "미래 음식 협업",
+       "caption_en": "Future food collaboration",
+       "items": [
+        {
+         "src": "images/p006/13_foodcollaboration_01.webp",
+         "alt": "미래 음식 협업",
+         "alt_en": "Future food collaboration",
+         "w": 2400,
+         "h": 1603
+        },
+        {
+         "src": "images/p006/13_foodcollaboration_02.webp",
+         "alt": "미래 음식 협업",
+         "alt_en": "Future food collaboration",
+         "w": 2400,
+         "h": 1603
+        }
+       ],
+       "note": "13 / 2장."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p006/14_talk.webp",
+        "alt": "전문가 Talk",
+        "alt_en": "Expert talk",
+        "w": 2400,
+        "h": 1603,
+        "caption": "전문가 Talk",
+        "caption_en": "Expert talk"
+       },
+       "note": "14_Talk.jpg / 1장."
+      },
+      {
+       "type": "video",
+       "layout": "Large",
+       "url": "https://drive.google.com/file/d/1W-wURCPZzAmzlxC8Kg3-jNlSuSievtjW/view",
+       "caption": "Talk & Food Tasting",
+       "caption_en": "Talk & Food Tasting",
+       "note": "14_Talk.mov / 토크 및 시식파티 영상. Google Drive 원본 MOV 유지, 링크 기반 임베드, 클릭 재생, 자동재생 없음, 사운드 및 컨트롤 유지. 외부 재생 권한·호환성 확인; 불가 시 원본 링크 제공. YouTube 업로드 없음."
+      },
+      {
+       "type": "text",
+       "text": "이번 프로젝트는 미래예측 방법론에 디자인의 사고와 구현 과정을 결합하고, 상상한 미래를 다른 분야의 전문가들과 공유하며 논의할 수 있는 연구 방식의 가능성을 탐구한 첫 번째 실험이었다.",
+       "text_en": "This project was a first experiment exploring a way of doing research that combines futures methods with design thinking and making, and shares and discusses imagined futures with experts from other fields."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
    "links": [],
-   "pid": "P006",
-   "start_year": 2018,
-   "end_year": 2018,
-   "period": "2018"
+   "credits": [
+    {
+     "role": "연구책임 및 지도",
+     "role_en": "Principal investigator and supervisor",
+     "names": "이장섭",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "연구원",
+     "role_en": "Researchers",
+     "names": "이수진, 김숙현, 고다현, 위은혜",
+     "names_en": "Sujin Lee, Sukhyun Kim, Dahyun Ko, Eunhye Wi"
+    },
+    {
+     "role": "수업",
+     "role_en": "Course",
+     "names": "2018년 2학기 대학원 디자인스튜디오42",
+     "names_en": "Graduate Design Studio 42, autumn 2018"
+    }
+   ],
+   "cover": {
+    "src": "images/p006/cover.webp",
+    "alt": "Design Future Food #1",
+    "alt_en": "Design Future Food Feast 2028"
+   },
+   "format": "대학원 수업, 전시",
+   "format_en": "Graduate course, Exhibition"
   }
  ]
 }
