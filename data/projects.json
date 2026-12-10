@@ -2241,7 +2241,7 @@
       },
       {
        "type": "image",
-       "layout": "Full Width",
+       "layout": "Standard",
        "image": {
         "src": "images/p007/06_foodtrends.webp",
         "alt": "미래 식문화의 변화 요인",
@@ -2266,7 +2266,7 @@
       },
       {
        "type": "image",
-       "layout": "Full Width",
+       "layout": "Standard",
        "image": {
         "src": "images/p007/08_keywordmapping.webp",
         "alt": "미래 키워드 매핑",
@@ -2286,7 +2286,7 @@
       },
       {
        "type": "image",
-       "layout": "Full Width",
+       "layout": "Standard",
        "image": {
         "src": "images/p007/09_scenarios.webp",
         "alt": "초기 시나리오 및 발전 과정",
@@ -2328,7 +2328,7 @@
       },
       {
        "type": "image",
-       "layout": "Full Width",
+       "layout": "Standard",
        "image": {
         "src": "images/p007/12_prototyping.webp",
         "alt": "소재 실험 및 프로토타입 제작 과정",
@@ -2377,7 +2377,7 @@
       },
       {
        "type": "video",
-       "layout": "Standard",
+       "layout": "Small",
        "url": "https://drive.google.com/file/d/1E3tLRjkstzNW4dbqHhQKURtqoIdy61wn/view",
        "caption": "전시 아이덴티티",
        "caption_en": "Exhibition identity",
