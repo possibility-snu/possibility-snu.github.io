@@ -286,6 +286,15 @@
           ${body}
           ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
       }
+      case 'mediagroup': {
+        // 영상(url, 누르면 재생)과 이미지를 한 줄에 같은 폭으로 섞어 놓는 묶음(P016 기초 워크숍).
+        const cap = pick(b, 'caption');
+        const items = b.items || [];
+        return `<div class="b-group b-clips b-media">
+          <div class="grid" data-layout="${L || 'Equal 3'}" data-count="${items.length}">${items.map((it) =>
+            it.url ? `<figure>${clip(it, pick(it, 'caption') || cap)}</figure>` : figure(it)).join('')}</div>
+          ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
+      }
       case 'video': {
         // 누르면 재생. 자동재생 없음. 로컬 mp4(src) 또는 드라이브·유튜브 주소(url)
         const cap = pick(b, 'caption');

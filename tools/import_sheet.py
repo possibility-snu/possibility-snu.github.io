@@ -215,6 +215,18 @@ def build(xlsx, pid, slug, names):
             else:      # 누르면 재생, 원래 소리 그대로
                 items = [{'url': u, 'caption': tt, 'caption_en': ''} for u, tt in zip(urls, titles)]
             b = {'type': 'videogroup', 'layout': lay or 'Equal 2', 'caption': content, 'caption_en': '', 'items': items}
+        elif t == 'media group':
+            # 영상과 이미지를 한 줄에 섞어 놓는 묶음(P016 03–05). Note 첫 줄들의 파일명 확장자로 영상/이미지를 가른다.
+            fnames = [ln.strip() for ln in note.splitlines() if re.match(r'P\d{3}_', ln.strip())]
+            urls = media_urls(r['Media Link'])
+            items = []
+            for i, (fid, u) in enumerate(zip(ids, urls)):
+                nm = fnames[i] if i < len(fnames) else ''
+                if re.search(r'\.(mov|mp4|m4v)$', nm, re.I):
+                    items.append({'url': u, 'caption': '', 'caption_en': ''})
+                else:
+                    items.append(image(fid, '', zoom))
+            b = {'type': 'mediagroup', 'layout': lay or 'Equal 3', 'caption': content, 'caption_en': '', 'items': items}
         else:
             print(f'! 모르는 Block Type: {r["Block Type"]}', file=sys.stderr)
             continue

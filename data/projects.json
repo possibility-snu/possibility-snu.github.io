@@ -2580,25 +2580,424 @@
   },
   {
    "id": "veritas-objects-2024",
-   "visible": false,
+   "pid": "P016",
+   "visible": true,
    "year": 2024,
+   "start_year": 2024,
+   "end_year": 2024,
+   "period": "2024",
+   "period_en": "2024.09–12",
    "title": "사물의 움직임",
    "title_en": "Movement of Objects",
+   "subtitle": "Movement of Objects · 베리타스 실천: 신체조형",
+   "subtitle_en": "Veritas Practice: Physical Graphics",
    "areas": [
     "education"
    ],
+   "partners": "주관: 서울대학교 기초교육원\n협력: 서울대학교 문화예술원",
+   "partners_en": "Organised by: Faculty of Liberal Education, Seoul National University\nIn collaboration with: Institute for Culture and Arts, Seoul National University",
+   "summary": "신체조형은 몸의 움직임을 매개로 음악, 시각예술, 기술을 융합하는 기초예술교육이다. 서로 다른 전공의 학생들이 동등하게 낯선 경험에서 출발하여 새로운 표현의 가능성을 발견하고, 협력을 통해 하나의 공연을 완성한다. 2024년에는 ‘사물의 움직임’을 주제로 일상의 사물과 신체의 관계에서 출발하는 공동 창작을 실험했다.",
+   "summary_en": "Physical Graphics is a foundation arts course that brings music, visual art and technology together through the movement of the body. Students from different majors start equally from an unfamiliar experience, discover new possibilities of expression and complete a performance together. In 2024, under the theme 'Movement of Objects', the course experimented with co-creation starting from the relationship between everyday objects and the body.",
+   "status": "원고·미디어 연결 / 웹 공개 전 / 03–05 혼합 Equal 3 / Drive 영상 9개 클릭 재생·추후 YouTube 교체 / HEIC 4개 변환·공개 권한 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "모두가 다시 처음이 되는 경험",
+     "heading_en": "Where everyone is a beginner again",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "디자인 전공 학생들을 대상으로 진행해 온 기초조형교육의 경험을 다양한 전공의 신입생들에게 확장하고자 했다.\n\n몸의 움직임은 기존의 지식이나 숙련도와 관계없이 모두에게 낯선 출발점을 제공한다. 경쟁적인 입시를 거쳐 대학에 입학한 학생들에게 불확실성을 견디며 스스로 방향을 찾아가는 힘과 협력을 통해 성취하는 경험을 제공하고자 수업을 설계했다.",
+       "text_en": "We wanted to extend our experience of foundation form education, long taught to design students, to first-year students from many different majors.\n\nMovement of the body gives everyone an unfamiliar starting point, regardless of prior knowledge or skill. We designed the course to give students who entered university through competitive admissions the strength to endure uncertainty and find their own direction, and the experience of achieving something through collaboration.",
+       "note": "01, 02 미등록: 이미지 블록 생략."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "표현의 도구를 익히다",
+     "heading_en": "Learning tools of expression",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "디자이너, 무용가, 음악가가 함께 수업을 설계하고 운영했다. 수업 전반부에는 움직임, 사운드, 그래픽이라는 세 가지 영역의 기초 워크숍을 통해 새로운 표현의 도구들을 익혔다.",
+       "text_en": "A designer, a dancer and a musician designed and ran the course together. In the first half, students learned new tools of expression through foundation workshops in three areas: movement, sound and graphics."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 3",
+       "caption": "움직임·사운드·그래픽 기초 워크숍",
+       "caption_en": "Foundation workshops in movement, sound and graphics",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1BTQTkwCtUkpSogADsmg--Bwd6Nsr9Gfv/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "src": "images/p016/04_soundworkshop.webp",
+         "alt": "움직임·사운드·그래픽 기초 워크숍",
+         "alt_en": "Foundation workshops in movement, sound and graphics",
+         "w": 2400,
+         "h": 1350
+        },
+        {
+         "src": "images/p016/05_graphicworkshop.webp",
+         "alt": "움직임·사운드·그래픽 기초 워크숍",
+         "alt_en": "Foundation workshops in movement, sound and graphics",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "P016_03_MovementWorkshop.MOV\nP016_04_SoundWorkshop.HEIC\nP016_05_GraphicWorkshop.heic\n03=Video, 04=Image, 05=Image. 데스크톱 한 줄 동일 폭, 순서 고정. 04/05 HEIC 웹용 JPG/WebP 변환. Drive 원본 보존. 클릭 재생, 자동재생 없음, 지연 로딩. YouTube 게시 후 링크 교체."
+      },
+      {
+       "type": "heading",
+       "text": "우연성을 창작의 조건으로",
+       "text_en": "Chance as a condition for creation"
+      },
+      {
+       "type": "text",
+       "text": "서로 다른 물성을 지닌 네 가지 사물, 모래, 뜰채, 멀티탭, 캐리어를 선정하고 각 팀에 무작위로 배정했다. 예측할 수 없는 출발점을 설정함으로써 익숙한 생각의 범위를 벗어나도록 했다.",
+       "text_en": "We chose four objects with different physical qualities — sand, a fishing net, a power strip and a suitcase — and assigned them to the teams at random. Setting an unpredictable starting point helped students move beyond the familiar range of their thinking.",
+       "note": "06 미등록: 텍스트만."
+      },
+      {
+       "type": "heading",
+       "text": "몸으로 생각하기",
+       "text_en": "Thinking with the body"
+      },
+      {
+       "type": "text",
+       "text": "학생들은 사물과 신체의 관계를 실험하면서 각 사물에 특화된 움직임을 발견했다. 미리 정해진 메시지를 움직임으로 표현하는 대신, 발견된 움직임에 의미를 부여하며 주제와 서사를 구체화했다.",
+       "text_en": "Experimenting with the relationship between object and body, students discovered movements particular to each object. Rather than expressing a predetermined message through movement, they gave meaning to the movements they found and developed themes and narratives from them."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "사물과 신체의 관계를 탐색하는 과정",
+       "caption_en": "Exploring the relationship between objects and the body",
+       "items": [
+        {
+         "src": "images/p016/07_movementexploration_01.webp",
+         "alt": "사물과 신체의 관계를 탐색하는 과정",
+         "alt_en": "Exploring the relationship between objects and the body",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p016/07_movementexploration_02.webp",
+         "alt": "사물과 신체의 관계를 탐색하는 과정",
+         "alt_en": "Exploring the relationship between objects and the body",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p016/07_movementexploration_03.webp",
+         "alt": "사물과 신체의 관계를 탐색하는 과정",
+         "alt_en": "Exploring the relationship between objects and the body",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p016/07_movementexploration_04.webp",
+         "alt": "사물과 신체의 관계를 탐색하는 과정",
+         "alt_en": "Exploring the relationship between objects and the body",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p016/07_movementexploration_05.webp",
+         "alt": "사물과 신체의 관계를 탐색하는 과정",
+         "alt_en": "Exploring the relationship between objects and the body",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "P016_07_MovementExploration_01.HEIC\nP016_07_MovementExploration_02.JPG\nP016_07_MovementExploration_03.HEIC\nP016_07_MovementExploration_04.JPG\nP016_07_MovementExploration_05.JPG\n5장: 3+2. 01/03 HEIC 웹용 JPG/WebP 변환. 06 미등록, 빈 칸 없음."
+      },
+      {
+       "type": "videogroup",
+       "layout": "Equal 2",
+       "caption": "움직임 실험 기록",
+       "caption_en": "Movement experiments",
+       "items": [
+        {
+         "url": "https://drive.google.com/file/d/1fdiHxroWivzkrDrapftoGz23kuOmu-o7/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/13KpcYH_grdHJHRBMbkjpoh3lS8yPwWCO/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1y1RwAU9IG68_fYM9g-D02ImXFbaApTLm/view",
+         "caption": "",
+         "caption_en": ""
+        },
+        {
+         "url": "https://drive.google.com/file/d/1ogiyvBlWc_SNKa8A6MXOE5hi6Uuvnxp1/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P016_07_MovementExploration_07.MOV\nP016_07_MovementExploration_08.MOV\nP016_07_MovementExploration_09.MOV\nP016_07_MovementExploration_10.MOV\n4개, 2+2. Drive 원본 보존. 클릭 재생, 자동재생 없음, 지연 로딩. YouTube 게시 후 링크 교체."
+      },
+      {
+       "type": "heading",
+       "text": "서로의 움직임에 기대어",
+       "text_en": "Leaning on each other's movement"
+      },
+      {
+       "type": "text",
+       "text": "팀별로 발견한 움직임과 서사를 바탕으로 음악을 직접 작곡하고, 시각적 표현과 무대 연출을 하나의 작품으로 통합했다. 교수자들은 창작의 내용을 결정하기보다 학생들이 발견한 표현을 효과적으로 구현할 수 있도록 지원했다.",
+       "text_en": "Building on the movements and narratives each team had found, students composed their own music and brought visual expression and staging together into a single work. Rather than deciding the content, the instructors supported students in realising the expressions they had discovered.",
+       "note": "08, 09 미등록: 텍스트만."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "완벽함이 아닌 완수의 경험",
+     "heading_en": "The experience of completion, not perfection",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "18명의 학생이 네 팀으로 나뉘어 창작한 공연은 서울대학교 파워플랜트에서 관객을 만나게 되었다.\n\n공연은 불확실했던 창작 과정을 완수하고 자신의 작업을 책임지는 경험이자 수업의 감정적 정점이다. 처음에는 가능하다고 생각하지 못했던 일을 스스로 완수하면서 자신의 표현 가능성을 새롭게 인식하는 순간을 수업 안에 마련하고자 했다.",
+       "text_en": "The performances created by eighteen students in four teams met an audience at Power Plant, Seoul National University.\n\nThe performance is the experience of completing an uncertain creative process and taking responsibility for one's own work, and it is the emotional peak of the course. We wanted to build into the course a moment when students, by completing something they had not thought possible, see their own capacity for expression anew.",
+       "note": "공연: 2024.12.06 제1 파워플랜트. 공식 기록: Related Links."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "모래 — 공연 사진",
+       "caption_en": "Sand — performance",
+       "items": [
+        {
+         "src": "images/p016/10_performance_sand_01.webp",
+         "alt": "모래 — 공연 사진",
+         "alt_en": "Sand — performance",
+         "w": 2400,
+         "h": 1341
+        },
+        {
+         "src": "images/p016/10_performance_sand_02.webp",
+         "alt": "모래 — 공연 사진",
+         "alt_en": "Sand — performance",
+         "w": 2400,
+         "h": 1341
+        },
+        {
+         "src": "images/p016/10_performance_sand_03.webp",
+         "alt": "모래 — 공연 사진",
+         "alt_en": "Sand — performance",
+         "w": 2400,
+         "h": 1341
+        }
+       ],
+       "note": "P016_10_Performance_Sand_01.jpg\nP016_10_Performance_Sand_02.jpg\nP016_10_Performance_Sand_03.jpg\n3장, 번호순."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1q21nrTfdALu7jUlRg_mTKz5YS85RVQRu/view",
+       "caption": "모래 — 공연 영상",
+       "caption_en": "Sand — performance film",
+       "note": "P016_10_Performance_Sand.mp4\nDrive 원본 보존. 클릭 재생, 자동재생 없음, 지연 로딩. YouTube 게시 후 링크 교체."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "뜰채 — 공연 사진",
+       "caption_en": "Net — performance",
+       "items": [
+        {
+         "src": "images/p016/11_performance_net_01.webp",
+         "alt": "뜰채 — 공연 사진",
+         "alt_en": "Net — performance",
+         "w": 2400,
+         "h": 1341
+        },
+        {
+         "src": "images/p016/11_performance_net_02.webp",
+         "alt": "뜰채 — 공연 사진",
+         "alt_en": "Net — performance",
+         "w": 2400,
+         "h": 1341
+        },
+        {
+         "src": "images/p016/11_performance_net_03.webp",
+         "alt": "뜰채 — 공연 사진",
+         "alt_en": "Net — performance",
+         "w": 2400,
+         "h": 1341
+        }
+       ],
+       "note": "P016_11_Performance_Net_01.jpg\nP016_11_Performance_Net_02.jpg\nP016_11_Performance_Net_03.jpg\n3장, 번호순."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1U62kN97xJM7UrqIhaSJ0v4fjXaop5sT-/view",
+       "caption": "뜰채 — 공연 영상",
+       "caption_en": "Net — performance film",
+       "note": "P016_11_Performance_Net.mp4\nDrive 원본 보존. 클릭 재생, 자동재생 없음, 지연 로딩. YouTube 게시 후 링크 교체."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "멀티탭 — 공연 사진",
+       "caption_en": "Power strip — performance",
+       "items": [
+        {
+         "src": "images/p016/12_performance_powerstrip_01.webp",
+         "alt": "멀티탭 — 공연 사진",
+         "alt_en": "Power strip — performance",
+         "w": 2400,
+         "h": 1341
+        },
+        {
+         "src": "images/p016/12_performance_powerstrip_02.webp",
+         "alt": "멀티탭 — 공연 사진",
+         "alt_en": "Power strip — performance",
+         "w": 2400,
+         "h": 1341
+        },
+        {
+         "src": "images/p016/12_performance_powerstrip_03.webp",
+         "alt": "멀티탭 — 공연 사진",
+         "alt_en": "Power strip — performance",
+         "w": 2400,
+         "h": 1341
+        }
+       ],
+       "note": "P016_12_Performance_PowerStrip_01.jpg\nP016_12_Performance_PowerStrip_02.jpg\nP016_12_Performance_PowerStrip_03.jpg\n3장, 번호순."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1gBcOnHpkwD15_G_7yemXx6a3Au2H0EIn/view",
+       "caption": "멀티탭 — 공연 영상",
+       "caption_en": "Power strip — performance film",
+       "note": "P016_12_Performance_PowerStrip.mp4\nDrive 원본 보존. 클릭 재생, 자동재생 없음, 지연 로딩. YouTube 게시 후 링크 교체."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "캐리어 — 공연 사진",
+       "caption_en": "Suitcase — performance",
+       "items": [
+        {
+         "src": "images/p016/13_performance_suitcase_01.webp",
+         "alt": "캐리어 — 공연 사진",
+         "alt_en": "Suitcase — performance",
+         "w": 2400,
+         "h": 1341
+        },
+        {
+         "src": "images/p016/13_performance_suitcase_02.webp",
+         "alt": "캐리어 — 공연 사진",
+         "alt_en": "Suitcase — performance",
+         "w": 2400,
+         "h": 1341
+        },
+        {
+         "src": "images/p016/13_performance_suitcase_03.webp",
+         "alt": "캐리어 — 공연 사진",
+         "alt_en": "Suitcase — performance",
+         "w": 2400,
+         "h": 1341
+        }
+       ],
+       "note": "P016_13_Performance_Suitcase_01.jpg\nP016_13_Performance_Suitcase_02.jpg\nP016_13_Performance_Suitcase_03.jpg\n3장, 번호순."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1I8Zaul1z5bbr4CuBd6DFux98LdcHsYeJ/view",
+       "caption": "캐리어 — 공연 영상",
+       "caption_en": "Suitcase — performance film",
+       "note": "P016_13_Performance_Suitcase.mp4\nDrive 원본 보존. 클릭 재생, 자동재생 없음, 지연 로딩. YouTube 게시 후 링크 교체."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p016/17_poster.webp",
+        "alt": "공연 포스터",
+        "alt_en": "Performance poster",
+        "w": 1699,
+        "h": 2400,
+        "caption": "공연 포스터",
+        "caption_en": "Performance poster",
+        "zoom": true
+       },
+       "note": "P016_17_Poster.jpg\n14–16 미등록: 생략."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p016/18_team.webp",
+        "alt": "신체조형 참여학생 단체사진",
+        "alt_en": "Physical Graphics students",
+        "w": 2400,
+        "h": 1600,
+        "caption": "신체조형 참여학생 단체사진",
+        "caption_en": "Physical Graphics students"
+       },
+       "note": "P016_18_team.JPG\n마지막 이미지."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
+   "links": [
+    {
+     "label": "사물의 움직임 Movement of Objects",
+     "label_en": "Movement of Objects",
+     "source": "서울대학교 문화예술원",
+     "source_en": "Institute for Culture and Arts, SNU",
+     "type": "Institution",
+     "url": "https://culture.snu.ac.kr/event/physical_graphics_movement_of_objects/"
+    }
+   ],
+   "credits": [
+    {
+     "role": "지도교수",
+     "names": "이장섭",
+     "role_en": "Professor",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "공동지도",
+     "names": "김민주, 나잠수",
+     "role_en": "Co-instructors",
+     "names_en": "Minju Kim, Jamsu Na"
+    },
+    {
+     "role": "수업조교",
+     "names": "김소희, 박주찬",
+     "role_en": "Teaching assistants",
+     "names_en": "Sohee Kim, Juchan Park"
+    },
+    {
+     "role": "참여학생",
+     "names": "김유민, 김준교, 이해나, 전지은, 김민서, 남기찬, 박신영, 이수찬, 이은재, 김지후, 김진오, 송건우, 이희경, 한다은, 김민서, 김한결, 장이진, 최지혜",
+     "role_en": "Students",
+     "names_en": "Yumin Kim, Jungyo Kim, Haena Lee, Jieun Jeon, Minseo Kim, Gichan Nam, Sinyoung Park, Suchan Lee, Eunjae Lee, Jihu Kim, Jino Kim, Geonwoo Song, Huikyung Lee, Daeun Han, Minseo Kim, Hangyeol Kim, Ijin Jang, Jihye Choi"
+    }
+   ],
+   "cover": {
+    "src": "images/p016/cover.webp",
+    "alt": "사물의 움직임",
+    "alt_en": "Movement of Objects"
+   },
    "format": "베리타스 수업",
-   "format_en": "Veritas course",
-   "partners": "",
-   "partners_en": "",
-   "summary": "신체조형과 같은 실험예술적 수업은 예술전공자들에게 유용하다. 신체성, 창의성, 협업, 난제에 도전하는 실험예술수업은 전공을 떠나 신입생들에게 기초교양으로 제공될 때 교육효과가 기대된다.",
-   "summary_en": "Experimental art classes like Physical Graphics are for art majors. An experimental art class built around the body, creativity, collaboration and hard problems can work for all first-year students, regardless of major.",
-   "images": [],
-   "links": [],
-   "pid": "P016",
-   "start_year": 2024,
-   "end_year": 2024,
-   "period": "2024"
+   "format_en": "Veritas course"
   },
   {
    "id": "physical-graphics-2024",
