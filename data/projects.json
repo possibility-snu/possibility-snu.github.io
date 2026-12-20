@@ -2654,24 +2654,14 @@
       },
       {
        "type": "heading",
-       "text": "우연성을 창작의 조건으로",
-       "text_en": "Chance as a condition for creation"
-      },
-      {
-       "type": "text",
-       "text": "서로 다른 물성을 지닌 네 가지 사물, 모래, 뜰채, 멀티탭, 캐리어를 선정하고 각 팀에 무작위로 배정했다. 예측할 수 없는 출발점을 설정함으로써 익숙한 생각의 범위를 벗어나도록 했다.",
-       "text_en": "We chose four objects with different physical qualities — sand, a fishing net, a power strip and a suitcase — and assigned them to the teams at random. Setting an unpredictable starting point helped students move beyond the familiar range of their thinking.",
-       "note": "06 미등록: 텍스트만."
-      },
-      {
-       "type": "heading",
        "text": "몸으로 생각하기",
        "text_en": "Thinking with the body"
       },
       {
        "type": "text",
-       "text": "학생들은 사물과 신체의 관계를 실험하면서 각 사물에 특화된 움직임을 발견했다. 미리 정해진 메시지를 움직임으로 표현하는 대신, 발견된 움직임에 의미를 부여하며 주제와 서사를 구체화했다.",
-       "text_en": "Experimenting with the relationship between object and body, students discovered movements particular to each object. Rather than expressing a predetermined message through movement, they gave meaning to the movements they found and developed themes and narratives from them."
+       "text": "서로 다른 물성을 지닌 사물을 각 팀에 무작위로 배정했다. 예측할 수 없는 출발점을 설정함으로써 익숙한 생각의 범위를 벗어나도록 했다.\n\n학생들은 사물과 신체의 관계를 실험하면서 각 사물에 특화된 움직임을 발견했다. 미리 정해진 메시지를 움직임으로 표현하는 대신, 발견된 움직임에 의미를 부여하며 주제와 서사를 구체화했다.",
+       "text_en": "Each team was given an object with distinct physical qualities, assigned at random. Setting an unpredictable starting point helped students move beyond the familiar range of their thinking.\n\nExperimenting with the relationship between object and body, students discovered movements particular to each object. Rather than expressing a predetermined message through movement, they gave meaning to the movements they found and developed themes and narratives from them.",
+       "note": "12-20: 위 \"우연성을 창작의 조건으로\" 문단과 합침(사물 4개 이름 삭제)."
       },
       {
        "type": "group",
