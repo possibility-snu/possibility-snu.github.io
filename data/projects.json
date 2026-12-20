@@ -2650,7 +2650,8 @@
          "h": 1800
         }
        ],
-       "note": "P016_03_MovementWorkshop.MOV\nP016_04_SoundWorkshop.HEIC\nP016_05_GraphicWorkshop.heic\n03=Video, 04=Image, 05=Image. 데스크톱 한 줄 동일 폭, 순서 고정. 04/05 HEIC 웹용 JPG/WebP 변환. Drive 원본 보존. 클릭 재생, 자동재생 없음, 지연 로딩. YouTube 게시 후 링크 교체."
+       "note": "P016_03_MovementWorkshop.MOV\nP016_04_SoundWorkshop.HEIC\nP016_05_GraphicWorkshop.heic\n03=Video, 04=Image, 05=Image. 데스크톱 한 줄 동일 폭, 순서 고정. 04/05 HEIC 웹용 JPG/WebP 변환. Drive 원본 보존. 클릭 재생, 자동재생 없음, 지연 로딩. YouTube 게시 후 링크 교체.",
+       "crop": "top"
       },
       {
        "type": "heading",
@@ -5384,25 +5385,587 @@
   },
   {
    "id": "physical-graphics-2023",
-   "visible": false,
+   "pid": "P014",
+   "visible": true,
    "year": 2023,
-   "title": "신체조형 + 음악조형 + 전시",
-   "title_en": "Physical Graphics + Music Form + Exhibition",
+   "start_year": 2023,
+   "end_year": 2023,
+   "period": "2023",
+   "period_en": "2023",
+   "title": "신체조형",
+   "title_en": "Physical Graphics",
+   "subtitle": "Physical Graphics · 디자인기초 1",
+   "subtitle_en": "Design Foundations 1",
    "areas": [
     "education"
    ],
+   "partners": "서울대학교 문화예술원(주최·주관)",
+   "partners_en": "Organised by SNU Cultural Arts Center",
+   "summary": "몸의 움직임을 새로운 조형 매체로 탐구하는 기초디자인교육 실험이다. 평면적이고 정적인 시각조형의 범위를 넘어 시간, 공간, 관계를 신체를 통해 경험하고, 장소에 대한 상상과 해석을 음악, 움직임, 그래픽으로 발전시켰다. 하나의 퍼포먼스가 영상과 물리적인 그래픽이라는 두 가지 작품으로 완성되는 조형적 가능성을 탐구하였다.",
+   "summary_en": "An experiment in foundation design education that explores bodily movement as a new medium of form. Going beyond the flat, static scope of visual form, students experienced time, space and relationships through the body, and developed their imagination and interpretation of places into music, movement and graphics. The course explored the possibility of a single performance being completed as two works: a film and a physical graphic.",
+   "status": "원고·미디어 연결 / 웹 공개 전 / P014_00_Cover.mov: 상세 무음 자동 반복, 목록 정지 프레임 / P014_01_Process_highlight.mp4 사용자 최종본 / 영상 외부 접근·재생 권한 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "익숙한 표현의 경계를 벗어나다",
+     "heading_en": "Leaving the bounds of familiar expression",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "2022년 디자인기초 1에서는 시각조형의 원리를 활용하여 음악을 작곡하는 실험을 진행하였다. 그러나 매체의 변화만으로는 학생들이 익숙한 표현 방식과 판단 기준에서 벗어나는 경험을 충분히 제공하기 어려웠다.\n\n2023년에는 보다 근본적인 매체의 전환을 시도하였다. 몸의 움직임을 조형의 수단으로 삼아 평면적이고 정적인 시각조형의 범위를 넘어 시간, 공간, 관계를 직접 경험하는 기초교육을 설계하였다. 신체를 통해 모션그래픽의 조형적 특성을 물리적으로 경험하는 실험이었다.",
+       "text_en": "In Design Foundations 1 in 2022, we ran an experiment in composing music using the principles of visual form. But a change of medium alone was not enough to give students the experience of leaving their familiar ways of expression and standards of judgement.\n\nIn 2023 we attempted a more fundamental change of medium. Taking bodily movement as a means of form, we designed a foundation course in which students experience time, space and relationships directly, beyond the flat and static scope of visual form. It was an experiment in physically experiencing the formal qualities of motion graphics through the body."
+      },
+      {
+       "type": "heading",
+       "text": "새로운 배움의 장소",
+       "text_en": "A new place to learn"
+      },
+      {
+       "type": "text",
+       "text": "당시 파워플랜트는 수업 공간으로 정비되지 않은 거친 폐건물이었다. 그러나 신체의 움직임과 표현에 제약이 없고, 익숙한 교육환경에서 벗어날 수 있다는 점에서 신체조형의 실험에 적합한 장소였다.\n\n새로운 표현 매체뿐 아니라 새로운 공간에서 배움을 시작하도록 수업의 조건을 설계하였다. 신체조형은 이 공간에서 이루어진 최초의 수업이었다.",
+       "text_en": "At the time, Power Plant was a rough, disused building not yet fitted out for teaching. But with no limits on bodily movement and expression, and as a way out of the familiar learning environment, it suited the experiments of Physical Graphics.\n\nWe designed the conditions of the course so that learning began not only with a new medium of expression but in a new space. Physical Graphics was the first class held there."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "수업이 시작된 파워플랜트",
+       "caption_en": "Power Plant, where the course began",
+       "items": [
+        {
+         "src": "images/p014/01_powerplant_01.webp",
+         "alt": "수업이 시작된 파워플랜트",
+         "alt_en": "Power Plant, where the course began",
+         "w": 1920,
+         "h": 1280
+        },
+        {
+         "src": "images/p014/01_powerplant_02.webp",
+         "alt": "수업이 시작된 파워플랜트",
+         "alt_en": "Power Plant, where the course began",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p014/01_powerplant_03.webp",
+         "alt": "수업이 시작된 파워플랜트",
+         "alt_en": "Power Plant, where the course began",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p014/01_powerplant_04.webp",
+         "alt": "수업이 시작된 파워플랜트",
+         "alt_en": "Power Plant, where the course began",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P014_01_PowerPlant_01–04.jpg / 2열 × 2행, 순서 고정."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "몸이라는 조형 매체",
+     "heading_en": "The body as a medium of form",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "디자이너 이장섭, 무용가 김민주, 음악가 나잠수가 함께 수업을 설계하고 운영하였다.\n\n수업은 자신의 몸을 이해하고 움직임을 조절하는 기초적인 훈련에서 시작하였다. 시간에 맞춰 움직이고, 공간에 따라 움직임을 변화시키며, 다른 사람과 함께 움직이는 과정에서 시간성, 공간성, 관계성을 탐구하였다.\n\n나아가 이야기를 움직임으로 표현하고 음악에 반응하는 워크숍을 통해 신체가 지닌 표현의 가능성을 탐구하였다.",
+       "text_en": "Designer Jangsub Lee, dancer Minju Kim and musician Jamsu Na designed and ran the course together.\n\nThe course began with basic training in understanding one's own body and controlling movement. Moving in time, changing movement according to space, and moving together with others, students explored temporality, spatiality and relationship.\n\nWorkshops in expressing stories through movement and responding to music then explored the expressive possibilities of the body."
+      },
+      {
+       "type": "heading",
+       "text": "장소를 움직임으로 해석하다",
+       "text_en": "Interpreting places through movement"
+      },
+      {
+       "type": "text",
+       "text": "초기 워크숍에서는 각자 선택한 공간에서 이야기를 만들어내고, 공간의 특성과 이야기를 신체의 움직임으로 표현하는 실험을 진행하였다.\n\n최종 프로젝트에서는 각 팀에 서로 다른 장소를 창작의 주제로 부여하였다. 일상적인 장소뿐 아니라 심해와 같은 직접 경험하기 어려운 장소도 상상의 대상이 되었다.\n\n학생들은 장소의 환경과 분위기, 그곳에서 느낄 수 있는 감각을 관찰하거나 상상하고, 자신들의 해석을 음악과 움직임으로 발전시켰다.",
+       "text_en": "In the early workshops, students created stories in spaces of their own choosing and expressed the character of each space and its story through bodily movement.\n\nIn the final project, each team was given a different place as its creative theme. Alongside everyday places, places that are hard to experience directly, such as the deep sea, also became subjects of imagination.\n\nStudents observed or imagined the environment and atmosphere of their place and the sensations it might offer, and developed their interpretations into music and movement."
+      },
+      {
+       "type": "heading",
+       "text": "움직임이 그래픽이 되는 과정",
+       "text_en": "How movement becomes graphics"
+      },
+      {
+       "type": "text",
+       "text": "신체의 움직임을 퍼포먼스로 완성하는 것과 동시에, 움직임이 물리적인 시각적 조형으로 남는 방법을 탐구하였다.\n\n학생들은 움직임을 그래픽으로 전환하기 위한 재료와 도구, 표현 방식을 실험하였다. 음악과 움직임, 그래픽을 각각 독립적으로 완성하는 것이 아니라 하나의 퍼포먼스 안에서 서로 연결되는 조형적 요소로 설계하였다.\n\n움직임을 마치는 순간 하나의 그래픽 작품도 함께 완성되는 퍼포먼스 그래픽의 실험이었다.",
+       "text_en": "While completing bodily movement as performance, we also explored ways for movement to remain as physical visual form.\n\nStudents experimented with materials, tools and modes of expression to turn movement into graphics. Rather than completing music, movement and graphics independently, they designed them as formal elements connected within a single performance.\n\nIt was an experiment in performance graphics, in which a graphic work is completed at the moment the movement ends.",
+       "note": "02–06 소스 없음: 별도 이미지 블록 생략."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1P3FRSJbancVKaNIu3-XQzKd5N6QTbDnb/view",
+       "caption": "신체조형 수업 과정",
+       "caption_en": "The Physical Graphics course",
+       "note": "P014_01_Process_highlight.mp4 (사용자 최종 편집본, 원본 영상·사운드 동기 유지). 클릭 재생, 자동재생 없음. 기존 01_Process.mp4 및 이전 편집본 미사용."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "퍼포먼스 연습",
+       "caption_en": "Performance practice",
+       "items": [
+        {
+         "src": "images/p014/07_performancepractice_01.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1347
+        },
+        {
+         "src": "images/p014/07_performancepractice_02.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1347
+        },
+        {
+         "src": "images/p014/07_performancepractice_03.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1347
+        },
+        {
+         "src": "images/p014/07_performancepractice_04.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2036,
+         "h": 1079
+        },
+        {
+         "src": "images/p014/07_performancepractice_05.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2035,
+         "h": 994
+        },
+        {
+         "src": "images/p014/07_performancepractice_06.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1336
+        },
+        {
+         "src": "images/p014/07_performancepractice_07.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1336
+        },
+        {
+         "src": "images/p014/07_performancepractice_08.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 956,
+         "h": 1598
+        },
+        {
+         "src": "images/p014/07_performancepractice_09.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1337
+        },
+        {
+         "src": "images/p014/07_performancepractice_10.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1337
+        },
+        {
+         "src": "images/p014/07_performancepractice_11.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2040,
+         "h": 992
+        },
+        {
+         "src": "images/p014/07_performancepractice_12.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1352
+        },
+        {
+         "src": "images/p014/07_performancepractice_13.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1337
+        },
+        {
+         "src": "images/p014/07_performancepractice_14.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1335
+        },
+        {
+         "src": "images/p014/07_performancepractice_15.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1335
+        },
+        {
+         "src": "images/p014/07_performancepractice_16.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1337
+        }
+       ],
+       "note": "P014_07_PerformancePractice_01–16 (JPG/PNG). 3열 × 5행 + 마지막 1장, 빈 슬롯 없이 순서 유지."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "하나의 움직임, 두 가지 작품",
+     "heading_en": "One movement, two works",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "44명의 학생들은 아홉 개의 팀을 구성하여 각각의 장소에 대한 해석을 음악, 움직임, 그래픽으로 완성하였다.\n\n한 번의 퍼포먼스를 영상으로 기록하고, 그 과정에서 만들어진 물리적인 그래픽을 또 하나의 작품으로 남겼다. 영상은 시간 속에서 펼쳐지는 움직임을 담고, 그래픽은 움직임이 남긴 흔적을 하나의 화면에 축적한다.\n\n동일한 조형적 행위가 서로 다른 매체를 통해 두 가지 작품으로 존재하는 형식을 실험하였다.",
+       "text_en": "Forty-four students formed nine teams and completed their interpretations of their places in music, movement and graphics.\n\nEach performance was recorded on film, and the physical graphic made in the process was kept as a second work. The film holds movement unfolding in time; the graphic accumulates the traces of that movement on a single surface.\n\nWe experimented with a form in which the same formal act exists as two works through different media."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "지하철",
+       "caption_en": "Subway",
+       "items": [
+        {
+         "src": "images/p014/08_subway.webp",
+         "alt": "지하철",
+         "alt_en": "Subway",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/1z3TDOQY3gF3YPUsB5JSkQ5MnlsqjKa1C/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_08_Subway.JPG\nP014_08_Subway.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "802701년 00월 00일",
+       "caption_en": "00/00/802701",
+       "items": [
+        {
+         "src": "images/p014/09_802701.webp",
+         "alt": "802701년 00월 00일",
+         "alt_en": "00/00/802701",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/1Hd2FIZTFQn48Dnrd1oLmWAsz-LDb0FQK/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_09_802701.JPG\nP014_09_802701.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "세이렌",
+       "caption_en": "Siren",
+       "items": [
+        {
+         "src": "images/p014/10_siren.webp",
+         "alt": "세이렌",
+         "alt_en": "Siren",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/1Kj4uHxixsttCYTfHNwyVE1PWIOdsjwjR/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_10_Siren.JPG\nP014_10_Siren.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "原宿 in 화성",
+       "caption_en": "Harajuku on Mars",
+       "items": [
+        {
+         "src": "images/p014/11_harajukuonmars.webp",
+         "alt": "原宿 in 화성",
+         "alt_en": "Harajuku on Mars",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/1wd-GuM-GA5bRdjMTqpPNYRzATgbgxASP/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_11_HarajukuOnMars.JPG\nP014_11_HarajukuOnMars.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "헤덤비다",
+       "caption_en": "Hedeombida",
+       "items": [
+        {
+         "src": "images/p014/12_hedeombida.webp",
+         "alt": "헤덤비다",
+         "alt_en": "Hedeombida",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/19F_vsx8an4SpCuR6l3UQVer804UMh5FJ/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_12_Hedeombida.JPG\nP014_12_Hedeombida.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "사원",
+       "caption_en": "Temple",
+       "items": [
+        {
+         "src": "images/p014/13_temple.webp",
+         "alt": "사원",
+         "alt_en": "Temple",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/1rNs0V6QELrjqw_GGfmyNsLHaHhHkGAdn/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_13_Temple.JPG\nP014_13_Temple.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "개미굴 – 규칙적인 그리고 반복적인",
+       "caption_en": "Ant Nest – Regular and Repetitive",
+       "items": [
+        {
+         "src": "images/p014/14_antnest.webp",
+         "alt": "개미굴 – 규칙적인 그리고 반복적인",
+         "alt_en": "Ant Nest – Regular and Repetitive",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/1ti3VTEIr0GjRabbgvQ4DwItnCUAp0CtV/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_14_AntNest.JPG\nP014_14_AntNest.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "미지의 동굴, 탐험 그리고 무언가",
+       "caption_en": "The Unknown Cave, Exploration and Something",
+       "items": [
+        {
+         "src": "images/p014/15_cave.webp",
+         "alt": "미지의 동굴, 탐험 그리고 무언가",
+         "alt_en": "The Unknown Cave, Exploration and Something",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/1UJRxPBdk7M-9O6HNx0Fom1yg8iqFITsz/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_15_Cave.JPG\nP014_15_Cave.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "mediagroup",
+       "layout": "Equal 2",
+       "caption": "Luminous",
+       "caption_en": "Luminous",
+       "items": [
+        {
+         "src": "images/p014/16_luminous.webp",
+         "alt": "Luminous",
+         "alt_en": "Luminous",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "url": "https://drive.google.com/file/d/1Ixpxn3vk4An0Qy5rtFBDdYEQjPPnYrlU/view",
+         "caption": "",
+         "caption_en": ""
+        }
+       ],
+       "note": "P014_16_Luminous.JPG\nP014_16_Luminous.mp4\n좌: 그래픽 작품 사진 / 우: 퍼포먼스 영상. 원본 비례 유지. Drive 링크 클릭 재생, 자동재생 없음, 지연 로딩. 모바일 기존 반응형 규칙. / 사이트: 왼쪽 그래픽 사진(원본 비율), 오른쪽 퍼포먼스 영상(드라이브 클릭 재생)."
+      },
+      {
+       "type": "heading",
+       "text": "제작 과정이 전시가 되다",
+       "text_en": "The making becomes an exhibition"
+      },
+      {
+       "type": "text",
+       "text": "2023년 6월 15일부터 19일까지 서울대학교 파워플랜트에서 수업의 결과물을 전시하였다. 각 팀의 영상과 그래픽을 함께 전시하고, 오프닝에서는 두 팀의 라이브 퍼포먼스를 진행하여 그래픽이 만들어지는 과정도 관객에게 공개하였다.\n\n수업이 이루어진 공간은 한 학기 동안의 조형적 실험을 공유하는 전시 공간으로 전환되었다.",
+       "text_en": "The results of the course were exhibited at Power Plant, Seoul National University, from 15 to 19 June 2023. Each team's film and graphic were shown together, and at the opening two teams gave live performances, revealing to the audience how the graphics are made.\n\nThe space where the class had taken place became an exhibition space sharing a semester of formal experiments."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p014/17_exhibition_01.webp",
+        "alt": "전시 전경",
+        "alt_en": "Exhibition view",
+        "w": 2400,
+        "h": 1600,
+        "caption": "전시 전경",
+        "caption_en": "Exhibition view"
+       },
+       "note": "P014_17_Exhibition_01.JPG"
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "전시 및 오프닝 기록",
+       "caption_en": "Exhibition and opening",
+       "items": [
+        {
+         "src": "images/p014/17_exhibition_02.webp",
+         "alt": "전시 및 오프닝 기록",
+         "alt_en": "Exhibition and opening",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p014/17_exhibition_03.webp",
+         "alt": "전시 및 오프닝 기록",
+         "alt_en": "Exhibition and opening",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p014/17_exhibition_04.webp",
+         "alt": "전시 및 오프닝 기록",
+         "alt_en": "Exhibition and opening",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p014/17_exhibition_05.webp",
+         "alt": "전시 및 오프닝 기록",
+         "alt_en": "Exhibition and opening",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P014_17_Exhibition_02–05.JPG / 2열 × 2행. 18, 20 미등록: 별도 블록 생략."
+      },
+      {
+       "type": "videogroup",
+       "size": "Small",
+       "layout": "Equal 1",
+       "caption": "전시 모션 포스터",
+       "caption_en": "Exhibition motion poster",
+       "note": "P014_19_Poster.mp4 / 무음 자동 반복, 모바일 인라인 재생. 웹용 최적화 MP4 사용. / 사이트 직접(960×720, 무음 자동반복), Small.",
+       "items": [
+        {
+         "src": "images/p014/19_poster.mp4",
+         "poster": "images/p014/19_poster_poster.webp",
+         "alt": "전시 모션 포스터",
+         "alt_en": "Exhibition motion poster"
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
+   "links": [
+    {
+     "label": "신체조형 Physical Graphics — 전시 기록 및 김소정 비평",
+     "label_en": "Physical Graphics — exhibition record and review by Sojung Kim",
+     "source": "서울대학교 문화예술원",
+     "source_en": "SNU Cultural Arts Center",
+     "type": "Institution",
+     "url": "https://culture.snu.ac.kr/event/physical_graphics/"
+    }
+   ],
+   "credits": [
+    {
+     "role": "지도교수",
+     "names": "이장섭",
+     "role_en": "Professor",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "공동지도",
+     "names": "김민주, 나잠수",
+     "role_en": "Co-instructors",
+     "names_en": "Minju Kim, Jamsu Na"
+    },
+    {
+     "role": "수업조교",
+     "names": "이주현",
+     "role_en": "Teaching assistant",
+     "names_en": "Juhyun Lee"
+    },
+    {
+     "role": "참여학생",
+     "names": "강유진, 권나연, 김승환, 김의진, 김지현, 김필립, 김한비, 김해욱, 김희서, 박민서, 박재용, 안수빈, 양준영, 양지원, 어현서, 오지승, 우지선, 위현서, 유규희, 이다현, 이서윤, 이세영, 이시현, 이재연, 이주영, 이지현, 이채원, 이화인, 전비아, 전윤서, 정영준, 정인경, 정지은, 조민경, 조은별, 조현욱, 최서이, 최예원, 최준혁, 한수정, 한태희, 홍서경, 홍지우, 황지현",
+     "role_en": "Students",
+     "names_en": "Yujin Kang, Nayeon Kwon, Seunghwan Kim, Euijin Kim, Jihyun Kim, Philip Kim, Hanbi Kim, Haeuk Kim, Heeseo Kim, Minseo Park, Jaeyong Park, Subin Ahn, Junyoung Yang, Jiwon Yang, Hyunseo Eo, Jiseung Oh, Jiseon Woo, Hyunseo Wi, Gyuhee Yu, Dahyun Lee, Seoyun Lee, Seyoung Lee, Sihyun Lee, Jaeyeon Lee, Juyoung Lee, Jihyun Lee, Chaewon Lee, Hwain Lee, Bia Jeon, Yunseo Jeon, Youngjun Jeong, Inkyung Jeong, Jieun Jeong, Minkyung Cho, Eunbyul Cho, Hyunuk Cho, Seoi Choi, Yewon Choi, Junhyuk Choi, Sujeong Han, Taehee Han, Seokyung Hong, Jiwoo Hong, Jihyun Hwang"
+    },
+    {
+     "role": "촬영",
+     "names": "스누라이브, 스튜디오 스택, 김이중",
+     "role_en": "Filming",
+     "names_en": "SNU Live, Studio Stack, Ijung Kim"
+    },
+    {
+     "role": "설비/철거",
+     "names": "아이지엠",
+     "role_en": "Installation",
+     "names_en": "IGM"
+    }
+   ],
+   "cover": {
+    "video": "images/p014/cover.mp4",
+    "poster": "images/p014/cover_poster.webp",
+    "src": "images/p014/cover.webp",
+    "muted": true,
+    "alt": "신체조형 대표 영상",
+    "alt_en": "Physical Graphics, key film",
+    "note": "P014_00_Cover.mov(62초, 1080p) → 1600px 무음 mp4, 상세 페이지 자동·반복. 목록은 10초 지점 정지 프레임(타이틀 장면)."
+   },
    "format": "학부 수업",
-   "format_en": "Undergraduate course",
-   "partners": "",
-   "partners_en": "",
-   "summary": "디자인과의 기초조형교육은 시각에 기반한다. 음악과 움직임을 조형적으로 다루어 보는 경험은 조형의 범주를 넓히고, 이 과정이 창의성을 높인다.",
-   "summary_en": "Foundation design education is based on the visual. Treating music and movement as form widens what form can be, and the process raises creativity.",
-   "images": [],
-   "links": [],
-   "pid": "P014",
-   "start_year": 2023,
-   "end_year": 2023,
-   "period": "2023"
+   "format_en": "Undergraduate course"
   },
   {
    "id": "sunshine-3-2022",
