@@ -302,3 +302,10 @@ figcaption, .b-cap { font-size: 12px; color: var(--ink-2); line-height: 1.5; mar
 /* 영상+이미지 섞은 묶음(P016): 칸 폭 같게, 이미지는 영상과 같은 16:9 높이로 맞추고 위를 기준으로 아래를 잘라 냄(12-20 사용자 요청) */
 .b-media[data-crop="top"] .grid figure img { aspect-ratio: 16 / 9; width: 100%; height: auto; object-fit: cover; object-position: top; display: block; }
 .b-media .grid figure { margin: 0; }
+
+/* 영상+이미지 묶음, 크롭 없는 경우(P014): 데스크탑에서 한 줄 높이를 맞춤 — 칸마다 비율(--ar)만큼 폭을 나눠 가짐 */
+@media (min-width: 721px) {
+  .b-media:not([data-crop]) .grid { display: flex; align-items: flex-start; }
+  .b-media:not([data-crop]) .grid > figure { flex: var(--ar, 1) 1 0; min-width: 0; margin: 0; }
+  .b-media:not([data-crop]) .grid > figure img { width: 100%; height: auto; display: block; }
+}

@@ -292,7 +292,9 @@
         const items = b.items || [];
         return `<div class="b-group b-clips b-media"${b.crop ? ` data-crop="${esc(b.crop)}"` : ''}>
           <div class="grid" data-layout="${L || 'Equal 3'}" data-count="${items.length}">${items.map((it) =>
-            it.url ? `<figure>${clip(it, pick(it, 'caption') || cap)}</figure>` : figure(it)).join('')}</div>
+            // 칸 폭을 각 미디어의 비율만큼 나눠 한 줄 높이를 맞춘다(영상 16:9, 이미지는 원본 w/h). 크롭 묶음은 제외.
+            it.url ? `<figure style="--ar:${it.ratio ? String(it.ratio).split(':').reduce((a, b) => a / b) : 16 / 9}">${clip(it, pick(it, 'caption') || cap)}</figure>`
+                   : figure(it, '', it.w && it.h ? `--ar:${(it.w / it.h).toFixed(4)}` : '')).join('')}</div>
           ${cap ? `<p class="b-cap">${esc(cap)}</p>` : ''}</div>`;
       }
       case 'video': {
