@@ -688,6 +688,13 @@
        "caption_en": "Sensing interface and performance",
        "items": [
         {
+         "src": "images/p008/15_interface_01.webp",
+         "alt": "센싱 인터페이스 및 퍼포먼스",
+         "alt_en": "Sensing interface and performance",
+         "w": 2400,
+         "h": 1602
+        },
+        {
          "src": "images/p008/17_performance_01.webp",
          "alt": "센싱 인터페이스 및 퍼포먼스",
          "alt_en": "Sensing interface and performance",
@@ -1042,8 +1049,8 @@
     {
      "role": "수업",
      "names": "2025년도 대학원 디자인스튜디오42",
-     "names_en": "Design Studio 42 (graduate), 2025",
-     "role_en": "Course"
+     "role_en": "Course",
+     "names_en": "Design Studio 42 (graduate), 2025"
     }
    ],
    "cover": {
