@@ -739,7 +739,7 @@
       },
       {
        "type": "image",
-       "layout": "Full Width",
+       "layout": "Standard",
        "image": {
         "src": "images/p008/14_experienceflow.webp",
         "alt": "공간 구성 및 경험 동선 설계",
@@ -1022,7 +1022,7 @@
       },
       {
        "type": "image",
-       "layout": "Standard",
+       "layout": "Small",
        "image": {
         "src": "images/p008/29_team.webp",
         "alt": "참여 연구원",
