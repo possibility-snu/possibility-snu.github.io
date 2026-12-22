@@ -267,7 +267,9 @@
         return b.level === 4 ? `<h4 class="b-heading b-sub">${esc(pick(b, 'text'))}</h4>`
                              : `<h3 class="b-heading">${esc(pick(b, 'text'))}</h3>`;
       case 'text':
-        return `<div class="b-text">${paras(pick(b, 'text'))}</div>`;
+        // link: 본문 끝에 다른 프로젝트로 가는 내부 링크(P008 → P004)
+        return `<div class="b-text">${paras(pick(b, 'text'))}${b.link
+          ? `<p class="b-link"><a href="${ROOT}project.html?id=${encodeURIComponent(b.link.id)}${draftQ}">→ ${esc(pick(b.link, 'label'))}</a></p>` : ''}</div>`;
       case 'image':
         return `<div class="b-image" data-layout="${L || 'Standard'}">${figure(b.image)}</div>`;
       case 'textimage':

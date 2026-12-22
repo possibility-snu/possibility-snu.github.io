@@ -538,25 +538,535 @@
   },
   {
    "id": "dff-3-2025",
-   "visible": false,
+   "pid": "P008",
+   "visible": true,
    "year": 2025,
+   "start_year": 2025,
+   "end_year": 2025,
+   "period": "2025",
+   "period_en": "2025",
    "title": "Design Future Food #3",
-   "title_en": "",
+   "title_en": "Design Future Food #3",
+   "subtitle": "Memorial Food : Life in Bite",
+   "subtitle_en": "Memorial Food: Life in Bite",
    "areas": [
     "social"
    ],
-   "format": "대학원 수업",
-   "format_en": "Graduate course",
    "partners": "",
    "partners_en": "",
-   "summary": "디자이너들의 과학적 상상으로 과학자들을 자극하기는 어렵다. 인공지능과 지적인 탐색을 병행하면 디자이너의 과학적 상상은 현실적인 대안이 될 수 있다. 상상력이 극대화된 경험은 몰입과 재미를 더해 순수과학 결과물 이상의 가치를 지닐 수 있다.",
-   "summary_en": "Designers’ scientific imagination can hardly provoke scientists. Combined with AI and intellectual inquiry, designers’ scientific imagination can become a realistic alternative. An experience that maximizes imagination adds immersion and fun, holding value beyond pure science outputs.",
-   "images": [],
+   "summary": "하나의 미래 식문화 시나리오를 깊이 있게 발전시키고, 기억과 감정을 맛과 형태로 재구성하는 가상의 식품 브랜드 Life in Bite를 설계한 연구이다. 디자인 픽션과 세 차례의 사용자 테스트를 통해 미래의 식문화 경험을 구체화하고 국제 푸드테크 컨퍼런스에서 체험형 전시로 제안하였다.",
+   "summary_en": "A study that developed a single future food-culture scenario in depth and designed Life in Bite, a fictional food brand that reconstructs memories and emotions as taste and form. Through design fiction and three rounds of user testing, the future food experience was made concrete and presented as an immersive exhibition at an international food-tech conference.",
+   "status": "원고·미디어 연결 / 대표 이미지 포함 사진 35장, 영상 1개 / 02 Drive 클릭 재생(약 1.28GB), 공유 권한·실제 재생 확인 / 세부 크레디트 및 행사 공식명 확인 필요 / 2026 과학관 전시 P004 연결",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "",
+     "heading_en": "",
+     "blocks": [
+      {
+       "type": "heading",
+       "text": "상상하는 미래에서 경험하는 미래로",
+       "text_en": "From an imagined future to an experienced future"
+      },
+      {
+       "type": "text",
+       "text": "2024년 Design Future Food가 다양한 미래 식문화 시나리오를 제안하는 실험이었다면, 2025년에는 하나의 시나리오를 깊이 있게 발전시키고 이를 구체적인 경험으로 구현하는 것을 목표로 했다.\n\n푸드테크 분야의 전문가들이 모이는 국제 컨퍼런스를 발표의 장으로 설정하고, 미래의 상황을 실제처럼 경험할 수 있는 전시를 기획했다. 연구원들은 하나의 주제를 공유하며 브랜드, 제품, 인터페이스, 영상, 공간 등 각 영역의 디자인을 분담했다.",
+       "text_en": "If Design Future Food in 2024 was an experiment in proposing a range of future food-culture scenarios, in 2025 the aim was to develop a single scenario in depth and realise it as a concrete experience.\n\nWe chose an international conference of food-tech experts as the venue and planned an exhibition in which a future situation could be experienced as if it were real. The researchers shared one theme and divided the design of brand, product, interface, film and space between them."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "미래 시나리오를 만드는 방법",
+     "heading_en": "How to build a future scenario",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "미래 시나리오를 구상하는 다양한 방법 중 이번 연구에서는 바람직한 미래를 전제하는 방식을 선택했다.\n\n브랜드, 프로토타이핑, 사용자 경험, 영상, 전시 디자인의 다섯 영역에서 도출한 키워드들을 교차하고 조합하며 새로운 가능성을 탐색했다. 이러한 과정에서 버려지는 자원이 새로운 음식으로 재탄생하는 순환의 개념을 인간의 삶과 죽음, 기억의 문제로 연결하는 아이디어가 등장했다.",
+       "text_en": "Among the many ways of imagining future scenarios, this study chose to start from a desirable future.\n\nKeywords drawn from five areas (brand, prototyping, user experience, film and exhibition design) were crossed and combined to explore new possibilities. In the process an idea emerged that linked the cycle of discarded resources being reborn as new food to questions of human life, death and memory."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p008/03_futurematrix.webp",
+        "alt": "미래의 방향성 설정",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1338,
+        "caption": "미래의 방향성 설정",
+        "caption_en": "Setting the direction of the future",
+        "zoom": true
+       },
+       "note": "P008_03_FutureMatrix.png\n클릭 확대. 원본 비례 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p008/04_keywordmatrix_1.webp",
+        "alt": "영역별 키워드 도출",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1415,
+        "caption": "영역별 키워드 도출",
+        "caption_en": "Keywords by area",
+        "zoom": true
+       },
+       "note": "P008_04_KeywordMatrix_1.png\n클릭 확대. 원본 비례 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p008/04_keywordmatrix_2.webp",
+        "alt": "키워드의 조합과 선택",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1157,
+        "caption": "키워드의 조합과 선택",
+        "caption_en": "Combining and selecting keywords",
+        "zoom": true
+       },
+       "note": "P008_04_KeywordMatrix_2.png\n클릭 확대. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "기억을 맛볼 수 있다면",
+       "text_en": "If we could taste memories"
+      },
+      {
+       "type": "text",
+       "text": "메모리얼 푸드(Memorial Food)는 인간의 기억과 감정을 데이터화하고, 이를 새로운 맛과 형태의 음식으로 재구성할 수 있는 미래의 식문화를 제안한다.\n\n뇌와 감각에 관한 미래 기술, 인공지능을 통한 맛의 설계, 리퀴드 3D 푸드 프린팅 등을 전제로 기억을 음식으로 경험하는 가상의 브랜드 Life in Bite를 구상했다.\n\n시나리오가 구체화되면서 초기의 자원순환이라는 주제보다 기억을 매개로 한 새로운 식문화와 경험의 가능성에 연구의 중심을 두었다.",
+       "text_en": "Memorial Food proposes a future food culture in which human memories and emotions are turned into data and reconstructed as food with new tastes and forms.\n\nAssuming future technologies of the brain and the senses, taste designed by artificial intelligence and liquid 3D food printing, we conceived Life in Bite, a fictional brand through which memories are experienced as food.\n\nAs the scenario took shape, the focus of the research moved from the initial theme of resource circulation to the possibilities of a new food culture and experience mediated by memory."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p008/07_scenario.webp",
+        "alt": "브랜드의 서비스 및 기술 시나리오",
+        "alt_en": "",
+        "w": 2660,
+        "h": 1406,
+        "caption": "브랜드의 서비스 및 기술 시나리오",
+        "caption_en": "The brand’s service and technology scenario",
+        "zoom": true
+       },
+       "note": "P008_07_Scenario.png\n클릭 확대. 원본 비례 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p008/13_concept.webp",
+        "alt": "기억과 감정을 맛으로 변환하는 가상의 기술 체계",
+        "alt_en": "",
+        "w": 2400,
+        "h": 798,
+        "caption": "기억과 감정을 맛으로 변환하는 가상의 기술 체계",
+        "caption_en": "A fictional technology for turning memories and emotions into taste",
+        "zoom": true
+       },
+       "note": "P008_13_Concept.png\n클릭 확대. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "디자인 픽션의 구현",
+       "text_en": "Realising design fiction"
+      },
+      {
+       "type": "text",
+       "text": "이번 연구에서는 현재의 기술적 한계에 맞추어 미래의 상상을 축소하기보다, 상상한 미래의 경험을 최대한 충실하게 구현하고자 했다.\n\n리퀴드 3D 푸드 프린팅으로 다양한 형태와 맛을 구현한다는 설정은 실제 프린팅 기술과 다른 제작 방식을 병행하여 구현했다. 음식의 맛을 구현하는 방법은 셰프의 전문적인 도움을 받았으며, 구체적인 맛과 형태의 디자인은 연구원들이 직접 수행했다.\n\n기억을 데이터화하는 가상의 뇌 센싱 기술은 인터페이스와 연극적 연출을 통해 구현했다. 체험 이후에는 관람자에게 이러한 설정이 디자인 픽션임을 밝혔다.",
+       "text_en": "Rather than scaling the imagined future down to the limits of present technology, this study tried to realise the imagined experience as faithfully as possible.\n\nThe premise that liquid 3D food printing produces a variety of forms and tastes was realised by combining actual printing technology with other making methods. A chef gave professional help with how to achieve the tastes, and the researchers designed the specific tastes and forms themselves.\n\nThe fictional brain-sensing technology that turns memories into data was realised through an interface and theatrical staging. After the experience, visitors were told that the premise was design fiction."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "센싱 인터페이스 및 퍼포먼스",
+       "caption_en": "Sensing interface and performance",
+       "items": [
+        {
+         "src": "images/p008/17_performance_01.webp",
+         "alt": "센싱 인터페이스 및 퍼포먼스",
+         "alt_en": "Sensing interface and performance",
+         "w": 2400,
+         "h": 1602
+        }
+       ],
+       "note": "P008_15_Interface_01.jpg\nP008_17_Performance_01.jpg\n2장, 1행. 원본 비례 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "메모리얼 푸드의 형태와 구성",
+       "caption_en": "The form and composition of Memorial Food",
+       "items": [
+        {
+         "src": "images/p008/18_experiencedetails_01.webp",
+         "alt": "메모리얼 푸드의 형태와 구성",
+         "alt_en": "The form and composition of Memorial Food",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/18_experiencedetails_02.webp",
+         "alt": "메모리얼 푸드의 형태와 구성",
+         "alt_en": "The form and composition of Memorial Food",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P008_18_ExperienceDetails_01.jpg\nP008_18_ExperienceDetails_02.jpg\n2장, 1행. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "미래 경험의 완성도",
+       "text_en": "The completeness of a future experience"
+      },
+      {
+       "type": "text",
+       "text": "미래 상황에 대한 몰입도를 이번 연구의 주요 평가 기준으로 설정했다.\n\n관람자가 공간에 진입하는 순간부터 기억을 데이터화하고, 음식이 만들어지고, 이를 맛보는 순간까지 하나의 연속적인 경험으로 설계했다. 공간과 동선, 장치와 인터페이스, 음식, 그래픽, 사운드, 진행자의 역할 등 경험을 구성하는 각각의 요소를 구체화했다.\n\n세 차례의 사용자 테스트를 진행하며 경험의 흐름과 각각의 요소를 지속적으로 수정하고 보완했다.",
+       "text_en": "Immersion in the future situation was set as the main criterion for evaluating the study.\n\nFrom the moment a visitor enters the space, through the turning of memories into data and the making of the food, to the moment of tasting, the whole was designed as one continuous experience. Each element of the experience was developed in detail: space and circulation, devices and interface, food, graphics, sound and the role of the hosts.\n\nOver three rounds of user testing, the flow of the experience and each of its elements were revised and refined."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p008/14_experienceflow.webp",
+        "alt": "공간 구성 및 경험 동선 설계",
+        "alt_en": "",
+        "w": 1870,
+        "h": 1270,
+        "caption": "공간 구성 및 경험 동선 설계",
+        "caption_en": "Spatial layout and visitor flow"
+       },
+       "note": "P008_14_ExperienceFlow.png\n원본 비례 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "체험 환경, 테이블과 그래픽",
+       "caption_en": "Experience setting, tables and graphics",
+       "items": [
+        {
+         "src": "images/p008/18_experiencedetails_03.webp",
+         "alt": "체험 환경, 테이블과 그래픽",
+         "alt_en": "Experience setting, tables and graphics",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/18_experiencedetails_04.webp",
+         "alt": "체험 환경, 테이블과 그래픽",
+         "alt_en": "Experience setting, tables and graphics",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/18_experiencedetails_05.webp",
+         "alt": "체험 환경, 테이블과 그래픽",
+         "alt_en": "Experience setting, tables and graphics",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P008_18_ExperienceDetails_03.jpg\nP008_18_ExperienceDetails_04.jpg\nP008_18_ExperienceDetails_05.jpg\n3장, 1행. 번호순."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "Life in Bite — 전시",
+     "heading_en": "Life in Bite — the exhibition",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "설계한 미래 시나리오는 2025년 국제 푸드테크 컨퍼런스에서 체험형 전시로 구현되었다. 관람자는 미래에 존재할 수 있는 가상의 서비스를 경험하고 메모리얼 푸드를 직접 맛볼 수 있었다.",
+       "text_en": "The future scenario was realised as an immersive exhibition at an international food-tech conference in 2025. Visitors experienced a fictional service that could exist in the future and tasted Memorial Food for themselves."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p008/23_exhibitionview_01.webp",
+        "alt": "전시 공간 전경",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1600,
+        "caption": "전시 공간 전경",
+        "caption_en": "Exhibition space"
+       },
+       "note": "P008_23_ExhibitionView_01.jpg\n원본 비례 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "전시 공간 내부",
+       "caption_en": "Inside the exhibition",
+       "items": [
+        {
+         "src": "images/p008/24_exhibitiondetails_01.webp",
+         "alt": "전시 공간 내부",
+         "alt_en": "Inside the exhibition",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_02.webp",
+         "alt": "전시 공간 내부",
+         "alt_en": "Inside the exhibition",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_03.webp",
+         "alt": "전시 공간 내부",
+         "alt_en": "Inside the exhibition",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P008_24_ExhibitionDetails_01.jpg\nP008_24_ExhibitionDetails_02.jpg\nP008_24_ExhibitionDetails_03.jpg\n3장, 1행. 번호순."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "메모리얼 푸드 전시 구성",
+       "caption_en": "Memorial Food on display",
+       "items": [
+        {
+         "src": "images/p008/24_exhibitiondetails_04.webp",
+         "alt": "메모리얼 푸드 전시 구성",
+         "alt_en": "Memorial Food on display",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_05.webp",
+         "alt": "메모리얼 푸드 전시 구성",
+         "alt_en": "Memorial Food on display",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_06.webp",
+         "alt": "메모리얼 푸드 전시 구성",
+         "alt_en": "Memorial Food on display",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_07.webp",
+         "alt": "메모리얼 푸드 전시 구성",
+         "alt_en": "Memorial Food on display",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_08.webp",
+         "alt": "메모리얼 푸드 전시 구성",
+         "alt_en": "Memorial Food on display",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P008_24_ExhibitionDetails_04.jpg\nP008_24_ExhibitionDetails_05.jpg\nP008_24_ExhibitionDetails_06.jpg\nP008_24_ExhibitionDetails_07.jpg\nP008_24_ExhibitionDetails_08.jpg\n5장, 3+2. 마지막 행 동일 폭.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "전시 그래픽, 브랜드, 제작 장치",
+       "caption_en": "Exhibition graphics, brand and making device",
+       "items": [
+        {
+         "src": "images/p008/24_exhibitiondetails_09.webp",
+         "alt": "전시 그래픽, 브랜드, 제작 장치",
+         "alt_en": "Exhibition graphics, brand and making device",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_10.webp",
+         "alt": "전시 그래픽, 브랜드, 제작 장치",
+         "alt_en": "Exhibition graphics, brand and making device",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_11.webp",
+         "alt": "전시 그래픽, 브랜드, 제작 장치",
+         "alt_en": "Exhibition graphics, brand and making device",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P008_24_ExhibitionDetails_09.jpg\nP008_24_ExhibitionDetails_10.jpg\nP008_24_ExhibitionDetails_11.jpg\n3장, 1행. 번호순."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "메모리얼 푸드 개별 작품",
+       "caption_en": "Individual Memorial Food pieces",
+       "items": [
+        {
+         "src": "images/p008/24_exhibitiondetails_12.webp",
+         "alt": "메모리얼 푸드 개별 작품",
+         "alt_en": "Individual Memorial Food pieces",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_13.webp",
+         "alt": "메모리얼 푸드 개별 작품",
+         "alt_en": "Individual Memorial Food pieces",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_14.webp",
+         "alt": "메모리얼 푸드 개별 작품",
+         "alt_en": "Individual Memorial Food pieces",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_15.webp",
+         "alt": "메모리얼 푸드 개별 작품",
+         "alt_en": "Individual Memorial Food pieces",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p008/24_exhibitiondetails_16.webp",
+         "alt": "메모리얼 푸드 개별 작품",
+         "alt_en": "Individual Memorial Food pieces",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P008_24_ExhibitionDetails_12.jpg\nP008_24_ExhibitionDetails_13.jpg\nP008_24_ExhibitionDetails_14.jpg\nP008_24_ExhibitionDetails_15.jpg\nP008_24_ExhibitionDetails_16.jpg\n5장, 3+2. 마지막 행 동일 폭.",
+       "fixed": true
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p008/24_exhibitiondetails_17.webp",
+        "alt": "전시 공간과 퍼포머",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1600,
+        "caption": "전시 공간과 퍼포머",
+        "caption_en": "The exhibition space and performers"
+       },
+       "note": "P008_24_ExhibitionDetails_17.jpg\n원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "기술의 미래를 문화적으로 상상하기",
+       "text_en": "Imagining the future of technology culturally"
+      },
+      {
+       "type": "text",
+       "text": "이번 전시는 기술 자체의 가능성을 제시하기보다 기술이 인간의 삶과 문화에 어떤 변화를 만들어낼 수 있는지를 구체적인 경험으로 제안하는 실험이었다.\n\n푸드테크 분야의 연구자들에게 자신들이 연구하고 있는 기술의 새로운 활용과 문화적 가능성을 상상할 수 있는 자극을 제공하고자 했다. 전시 현장에서 관련 분야 연구자들과 의견과 피드백을 나누었다.",
+       "text_en": "Rather than presenting the possibilities of technology itself, the exhibition was an experiment in proposing, as a concrete experience, the changes technology could bring to human life and culture.\n\nWe hoped to give food-tech researchers a prompt to imagine new uses and cultural possibilities for the technologies they work on. At the exhibition we exchanged views and feedback with researchers in related fields."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "관람자 체험 및 메모리얼 푸드 시식",
+       "caption_en": "Visitors experiencing and tasting Memorial Food",
+       "items": [
+        {
+         "src": "images/p008/26_tasting_01.webp",
+         "alt": "관람자 체험 및 메모리얼 푸드 시식",
+         "alt_en": "Visitors experiencing and tasting Memorial Food",
+         "w": 2400,
+         "h": 1602
+        },
+        {
+         "src": "images/p008/26_tasting_02.webp",
+         "alt": "관람자 체험 및 메모리얼 푸드 시식",
+         "alt_en": "Visitors experiencing and tasting Memorial Food",
+         "w": 2400,
+         "h": 1602
+        }
+       ],
+       "note": "P008_26_Tasting_01.jpg\nP008_26_Tasting_02.jpg\n2장, 1행. 번호순."
+      },
+      {
+       "type": "heading",
+       "text": "연구의 확장",
+       "text_en": "Extending the research"
+      },
+      {
+       "type": "text",
+       "text": "이 연구는 이후 국립중앙과학관의 제안으로 대중을 위한 체험형 전시로 발전했으며, 2026년 상상과학 특별전 《기억을 먹을 수 있다면?》으로 이어졌다.",
+       "text_en": "At the invitation of the National Science Museum, the study later grew into an immersive exhibition for the public, continuing as the 2026 special exhibition What if We Could Eat Memories?",
+       "note": "Related Project: P004 기억을 먹을 수 있다면? 내부 프로젝트 링크. S001 시리즈 연결 유지.",
+       "link": {
+        "id": "memory-food-2026",
+        "label": "기억을 먹을 수 있다면? (2026)",
+        "label_en": "What if We Could Eat Memories? (2026)"
+       }
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p008/29_team.webp",
+        "alt": "참여 연구원",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1350,
+        "caption": "참여 연구원",
+        "caption_en": "Research team"
+       },
+       "note": "P008_29_Team.png\n원본 비례 유지. 세부 크레디트 확인 필요."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
    "links": [],
-   "pid": "P008",
-   "start_year": 2025,
-   "end_year": 2025,
-   "period": "2025"
+   "credits": [
+    {
+     "role": "기획 및 디렉팅",
+     "names": "이장섭, 서울대학교 DISCO Lab",
+     "role_en": "Concept and direction",
+     "names_en": "Jangsub Lee, SNU DISCO Lab"
+    },
+    {
+     "role": "수업",
+     "names": "2025년도 대학원 디자인스튜디오42",
+     "names_en": "Design Studio 42 (graduate), 2025",
+     "role_en": "Course"
+    }
+   ],
+   "cover": {
+    "src": "images/p008/cover.webp",
+    "alt": "Life in Bite — 메모리얼 푸드",
+    "alt_en": "Life in Bite — Memorial Food"
+   },
+   "format": "대학원 수업",
+   "format_en": "Graduate course",
+   "related": [
+    "memory-food-2026"
+   ],
+   "intro": [
+    {
+     "type": "video",
+     "layout": "Full Width",
+     "url": "https://drive.google.com/file/d/1VbZRAqiyHsYnETzDMhqZsdHe1SI2AUDO/view",
+     "caption": "Life in Bite — 인트로 영상",
+     "caption_en": "Life in Bite — intro film",
+     "note": "P008_02_IntroFilm.mp4\nDrive 원본 약 1.28GB. 클릭 재생, 자동재생 없음, 원본 사운드 유지, 지연 로딩. 공개 권한 및 실제 재생/영상 내용 확인 필요.",
+     "lazy": true
+    }
+   ]
   },
   {
    "id": "doughnut-greenpeace-2025",
