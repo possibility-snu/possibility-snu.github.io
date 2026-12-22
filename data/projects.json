@@ -6764,7 +6764,7 @@
     "muted": true,
     "alt": "신체조형 대표 영상",
     "alt_en": "Physical Graphics, key film",
-    "note": "P014_00_Cover.mov(62초, 1080p) → 1600px 무음 mp4, 상세 페이지 자동·반복. 목록은 10초 지점 정지 프레임(타이틀 장면)."
+    "note": "P014_00_Cover.mov(62초, 1080p) → 1600px 무음 mp4, 상세 페이지 자동·반복. 목록 카드는 사용자가 올린 P014_00_Cover.jpg(12-22, 공연 장면) → cover.webp. 상세 영상 포스터는 cover_poster.webp(10초 지점)."
    },
    "format": "학부 수업",
    "format_en": "Undergraduate course"
