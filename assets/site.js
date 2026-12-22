@@ -263,7 +263,9 @@
     const L = esc(b.layout || '');
     switch (b.type) {
       case 'heading':
-        return `<h3 class="b-heading">${esc(pick(b, 'text'))}</h3>`;
+        // level 4: 묶음 안의 작은 제목(P015 팀 이름). 영상·작품 사진과 한 단위로 보이게 위 여백을 넓힘
+        return b.level === 4 ? `<h4 class="b-heading b-sub">${esc(pick(b, 'text'))}</h4>`
+                             : `<h3 class="b-heading">${esc(pick(b, 'text'))}</h3>`;
       case 'text':
         return `<div class="b-text">${paras(pick(b, 'text'))}</div>`;
       case 'image':
@@ -276,7 +278,8 @@
         const items = b.items || [];
         const eq = /^Equal (\d)$/.exec(b.layout || '');
         // Equal N 이고 이미지 크기를 알면: 한 줄에 N장, 줄마다 높이를 맞추고 원래 비율을 지킨다(잘라내지 않음)
-        const rows = eq && items.length && items.every((im) => im.w && im.h);
+        // fixed: 줄 맞춤 대신 같은 폭 N열 그리드(마지막 줄도 같은 폭, 원본 비율) — P015 05·17
+        const rows = !b.fixed && eq && items.length && items.every((im) => im.w && im.h);
         const body = rows
           ? `<div class="jgrid" data-n="${eq[1]}">${items.map((im) =>
               figure(im, '', `--r:${(im.w / im.h).toFixed(4)}`)).join('')}</div>`

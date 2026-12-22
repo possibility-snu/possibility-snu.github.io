@@ -134,6 +134,8 @@ a.row:hover { background: var(--hover); text-decoration: none; }
 .b-text .t-list { margin: 0; padding-left: 1.2em; list-style: disc; }
 .b-text .t-list li { padding-left: .2em; }
 .b-heading { font-size: 17px; font-weight: 600; margin: 36px 0 14px; }
+.b-heading.b-sub { font-size: 15px; margin: 56px 0 12px; }
+.b-heading + .b-heading.b-sub { margin-top: 20px; }
 figcaption, .b-cap { font-size: 12px; color: var(--ink-2); line-height: 1.5; margin-top: 8px; }
 .b-cap a { text-decoration: underline; text-underline-offset: 3px; }
 

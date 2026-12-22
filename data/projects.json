@@ -2992,25 +2992,834 @@
   },
   {
    "id": "physical-graphics-2024",
-   "visible": false,
+   "pid": "P015",
+   "visible": true,
    "year": 2024,
-   "title": "신체조형 — 움직임·리듬·그래픽",
-   "title_en": "Physical Graphics — Movement, Rhythm, Graphics",
+   "start_year": 2024,
+   "end_year": 2024,
+   "period": "2024",
+   "period_en": "2024",
+   "title": "신체조형 — 형용모순",
+   "title_en": "Physical Graphics — Oxymoron",
+   "subtitle": "Physical Graphics · Oxymoron · 디자인기초 1",
+   "subtitle_en": "Physical Graphics · Oxymoron · Design Foundations 1",
    "areas": [
     "education"
    ],
-   "format": "학부 수업",
-   "format_en": "Undergraduate course",
    "partners": "",
    "partners_en": "",
-   "summary": "디자인과의 기초조형교육은 시각에 기반한다. 음악과 움직임을 조형적으로 다루어 보는 경험은 조형의 범주를 넓히고, 이 과정이 창의성을 높인다.",
-   "summary_en": "Foundation design education is based on the visual. Treating music and movement as form widens what form can be, and the process raises creativity.",
-   "images": [],
+   "summary": "몸의 움직임을 조형의 매체로 탐구하는 기초디자인교육의 두 번째 실험이다. 2023년 수업의 경험을 바탕으로 교육과정을 체계화하고, 신체의 움직임을 그래픽으로 전환하는 새로운 도구와 표현 방식을 탐구하였다. 형용모순을 공통 주제로 설정하고 언어적 상상에서 출발하여 음악, 움직임, 그래픽을 하나의 퍼포먼스로 완성하였다.",
+   "summary_en": "The second experiment in foundation design education that explores bodily movement as a medium of form. Building on the 2023 course, we gave the curriculum a clearer structure and explored new tools and modes of expression for turning bodily movement into graphics. With the oxymoron as a shared theme, students began from linguistic imagination and brought music, movement and graphics together in a single performance.",
+   "status": "원고·미디어 연결 / 웹 공개 전 / 71개 미디어(이미지 62장, 영상 9개) / 07 현재 등록본, 편집 보류 / 팀 제목·학생·공동지도·조교 크레디트·전시 장소·일정 확인 필요 / Drive 영상 공유 및 재생 권한 확인 필요",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "실험에서 교육과정으로",
+     "heading_en": "From experiment to curriculum",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "2023년에는 몸의 움직임을 새로운 조형 매체로 삼는 기초디자인교육의 가능성을 처음 탐구하였다. 2024년에는 그 경험을 바탕으로 수업의 프로세스를 점검하고 교육과정의 체계를 다듬고자 하였다.\n\n특히 첫 번째 수업에서 충분히 탐구하지 못했던 신체의 움직임을 그래픽으로 전환하는 도구와 표현 방식에 주목하였다. 이전의 결과물을 반복하기보다 새로운 조형적 가능성을 발견할 수 있도록 그래픽 도구의 개발과 실험을 강화하였다.",
+       "text_en": "In 2023 we first explored the possibility of a foundation design course that takes bodily movement as a new medium of form. In 2024, building on that experience, we reviewed the process of the course and refined the structure of the curriculum.\n\nWe focused in particular on what the first course had not explored enough: the tools and modes of expression that turn bodily movement into graphics. Rather than repeating earlier results, we strengthened the development of and experimentation with graphic tools so that students could discover new formal possibilities."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "수업 및 실험 전경",
+       "caption_en": "Class and experiments",
+       "items": [
+        {
+         "src": "images/p015/01_class_01.webp",
+         "alt": "수업 및 실험 전경",
+         "alt_en": "Class and experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/01_class_02.webp",
+         "alt": "수업 및 실험 전경",
+         "alt_en": "Class and experiments",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/01_class_03.webp",
+         "alt": "수업 및 실험 전경",
+         "alt_en": "Class and experiments",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "P015_01_Class_01.HEIC\nP015_01_Class_02.HEIC\nP015_01_Class_03.HEIC\n3장, 번호순. / HEIC 웹용 JPEG/WebP 변환. 원본 비례 유지."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "몸을 통해 확장되는 조형의 감각",
+     "heading_en": "A sense of form extended through the body",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "즉흥 움직임을 통해 자신의 신체 감각을 깨우고, 다른 사람의 움직임에 반응하며 관계 속에서 움직임을 확장하였다.\n\n시간과 리듬에 따른 움직임, 공간의 특성에 반응하는 움직임, 이야기를 전달하는 움직임을 단계적으로 실험하면서 몸이 지닌 다양한 표현의 가능성을 탐구하였다.",
+       "text_en": "Through improvised movement, students awakened their own bodily senses, responded to the movements of others, and extended movement within relationships.\n\nExperimenting step by step with movement in time and rhythm, movement that responds to the qualities of a space, and movement that tells a story, they explored the many expressive possibilities of the body."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "움직임 워크숍",
+       "caption_en": "Movement workshop",
+       "items": [
+        {
+         "src": "images/p015/02_movementworkshop_01.webp",
+         "alt": "움직임 워크숍",
+         "alt_en": "Movement workshop",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/02_movementworkshop_02.webp",
+         "alt": "움직임 워크숍",
+         "alt_en": "Movement workshop",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/02_movementworkshop_03.webp",
+         "alt": "움직임 워크숍",
+         "alt_en": "Movement workshop",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "P015_02_MovementWorkshop_01.jpeg\nP015_02_MovementWorkshop_02.jpeg\nP015_02_MovementWorkshop_03.jpeg\n3장. 원본 비례 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "장소와 움직임",
+       "caption_en": "Place and movement",
+       "items": [
+        {
+         "src": "images/p015/03_spaceworkshop_01.webp",
+         "alt": "장소와 움직임",
+         "alt_en": "Place and movement",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/03_spaceworkshop_02.webp",
+         "alt": "장소와 움직임",
+         "alt_en": "Place and movement",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/03_spaceworkshop_03.webp",
+         "alt": "장소와 움직임",
+         "alt_en": "Place and movement",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "P015_03_SpaceWorkshop_01.jpeg\nP015_03_SpaceWorkshop_02.jpeg\nP015_03_SpaceWorkshop_03.jpeg\n3장. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "모순에서 발견하는 새로운 의미",
+       "text_en": "New meaning found in contradiction"
+      },
+      {
+       "type": "text",
+       "text": "최종 프로젝트의 공통 주제로 형용모순(Oxymoron)을 제시하였다.\n\n이미 존재하는 관용적 표현을 차용하는 것이 아니라, 서로 모순되는 개념을 새롭게 조합하고 그 안에서 발견되는 의미를 창작의 출발점으로 삼았다.\n\n여덟 개의 팀은 각자의 주제에 대한 해석을 음악으로 구체화하였다. 직접 작곡한 음악을 바탕으로 움직임을 개발하고, 이를 그래픽으로 전환하는 방법을 탐구하였다.",
+       "text_en": "The oxymoron was set as the shared theme of the final project.\n\nRather than borrowing existing idiomatic expressions, students made new combinations of contradictory concepts and took the meanings they found there as the starting point for their work.\n\nEight teams developed their interpretations of their themes into music. Building movement on music they had composed themselves, they explored ways of turning it into graphics.",
+       "note": "04 Composition 미등록: 텍스트만, 빈 블록 없음."
+      },
+      {
+       "type": "heading",
+       "text": "새로운 그래픽 도구를 개발하다",
+       "text_en": "Developing new graphic tools"
+      },
+      {
+       "type": "text",
+       "text": "신체를 그래픽 도구로 활용한다는 것은 몸으로 그림을 그리는 것에 그치지 않는다. 움직임을 시각적 결과로 전환하는 다양한 원리를 발견하는 과정이기도 하다.\n\n학생들은 불규칙하게 튀어가는 공의 움직임을 통해 우연성을 극대화하거나, 신체의 움직임이 남기는 시각적 흔적을 확장하는 실험을 진행하였다. 물과 빛의 파동처럼 물리적 현상을 그래픽 표현으로 활용하는 가능성도 탐구하였다.\n\n이러한 실험을 통해 각 팀은 주제와 음악, 움직임에 적합한 그래픽 도구와 표현 방식을 발전시켰다.",
+       "text_en": "Using the body as a graphic tool is not simply drawing with the body. It is also a process of discovering the many principles by which movement becomes a visual result.\n\nStudents maximised chance through the unpredictable bounce of balls, and experimented with extending the visual traces left by bodily movement. They also explored using physical phenomena, such as waves of water and light, as graphic expression.\n\nThrough these experiments, each team developed graphic tools and modes of expression suited to its theme, music and movement.",
+       "note": "물과 빛의 파동은 과정 실험이며 최종 작품에는 미사용."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 도구 실험",
+       "caption_en": "Graphic tool experiments",
+       "items": [
+        {
+         "src": "images/p015/05_graphictool_01.webp",
+         "alt": "그래픽 도구 실험",
+         "alt_en": "Graphic tool experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/05_graphictool_02.webp",
+         "alt": "그래픽 도구 실험",
+         "alt_en": "Graphic tool experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/05_graphictool_03.webp",
+         "alt": "그래픽 도구 실험",
+         "alt_en": "Graphic tool experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/05_graphictool_04.webp",
+         "alt": "그래픽 도구 실험",
+         "alt_en": "Graphic tool experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/05_graphictool_05.webp",
+         "alt": "그래픽 도구 실험",
+         "alt_en": "Graphic tool experiments",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/05_graphictool_06.webp",
+         "alt": "그래픽 도구 실험",
+         "alt_en": "Graphic tool experiments",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/05_graphictool_07.webp",
+         "alt": "그래픽 도구 실험",
+         "alt_en": "Graphic tool experiments",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P015_05_GraphicTool_01.jpeg\nP015_05_GraphicTool_02.jpeg\nP015_05_GraphicTool_03.jpeg\nP015_05_GraphicTool_04.jpeg\nP015_05_GraphicTool_05.HEIC\nP015_05_GraphicTool_06.HEIC\nP015_05_GraphicTool_07.HEIC\n7장, 3+3+1. 마지막 행 동일 폭. / HEIC 웹용 JPEG/WebP 변환. 원본 비례 유지.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "퍼포먼스 연습",
+       "caption_en": "Performance practice",
+       "items": [
+        {
+         "src": "images/p015/06_performancepractice_01.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/06_performancepractice_02.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/06_performancepractice_03.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/06_performancepractice_04.webp",
+         "alt": "퍼포먼스 연습",
+         "alt_en": "Performance practice",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "P015_06_PerformancePractice_01.HEIC\nP015_06_PerformancePractice_02.HEIC\nP015_06_PerformancePractice_03.jpeg\nP015_06_PerformancePractice_04.jpeg\n4장, 2×2. / HEIC 웹용 JPEG/WebP 변환. 원본 비례 유지."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1wWB27HRYiRF4CiHAPetZOXY2-OOjGuVG/view",
+       "caption": "수업 과정 기록",
+       "caption_en": "The course in process",
+       "note": "P015_07_Process.mp4 현재 등록본 사용. Drive 클릭 재생, 원본 사운드 유지, 자동재생 없음. 편집본 제작 보류; 이후 교체 가능.",
+       "lazy": true
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "하나의 퍼포먼스, 두 가지 작품",
+     "heading_en": "One performance, two works",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "실기실을 퍼포먼스 촬영이 가능한 공간으로 전환하고, 여덟 개 팀의 최종 퍼포먼스를 영상으로 기록하였다.\n\n단 한 번의 퍼포먼스는 시간 속에서 펼쳐지는 움직임을 담은 영상과 그 움직임의 흔적을 담은 물리적인 그래픽 작품으로 완성되었다.\n\n그래픽 도구에 대한 탐구를 강화하면서 전년도에 비해 입체적인 표현이 늘어났으며, 작품의 규모와 형식도 다양해졌다.",
+       "text_en": "The studio was turned into a space for filming performance, and the final performances of the eight teams were recorded on film.\n\nA single performance was completed as a film holding movement unfolding in time, and as a physical graphic work holding the traces of that movement.\n\nWith the stronger focus on graphic tools, three-dimensional expression increased compared with the previous year, and the scale and format of the works became more varied."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "퍼포먼스 촬영 공간 및 현장",
+       "caption_en": "Performance filming space and shoot",
+       "items": [
+        {
+         "src": "images/p015/08_filming_01.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/08_filming_02.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/08_filming_03.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/08_filming_04.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/08_filming_05.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/08_filming_06.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/08_filming_07.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/08_filming_08.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/08_filming_09.webp",
+         "alt": "퍼포먼스 촬영 공간 및 현장",
+         "alt_en": "Performance filming space and shoot",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P015_08_Filming_01.HEIC\nP015_08_Filming_02.HEIC\nP015_08_Filming_03.HEIC\nP015_08_Filming_04.HEIC\nP015_08_Filming_05.HEIC\nP015_08_Filming_06.HEIC\nP015_08_Filming_07.HEIC\nP015_08_Filming_08.HEIC\nP015_08_Filming_09.HEIC\n9장, 3×3. / HEIC 웹용 JPEG/WebP 변환. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "여덟 개의 형용모순",
+       "text_en": "Eight oxymorons"
+      },
+      {
+       "type": "heading",
+       "text": "나락으로 부상하다",
+       "text_en": "Rising into the Abyss",
+       "note": "팀 1 / 워크숍 기록상 주제명(최종 작품 제목 확인 후 공개).",
+       "level": 4
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1LvrcyU5B7W9rxb8_v1EcjZDTO9ix4Ij6/view",
+       "caption": "퍼포먼스 영상",
+       "caption_en": "Performance film",
+       "note": "P015_09_Team01.MP4 / Drive 클릭 재생, 원본 사운드 유지, 지연 로딩. 자동재생 없음.",
+       "lazy": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 작품",
+       "caption_en": "Graphic work",
+       "items": [
+        {
+         "src": "images/p015/09_team01_1.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1600,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/09_team01_2.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1600,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/09_team01_3.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1600,
+         "h": 2400
+        }
+       ],
+       "note": "P015_09_Team01_1.JPG\nP015_09_Team01_2.JPG\nP015_09_Team01_3.JPG\n3장, 동일 폭, 번호순. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "무중력 트램펄린",
+       "text_en": "Zero-Gravity Trampoline",
+       "note": "팀 2 / 워크숍 기록상 주제명(최종 작품 제목 확인 후 공개).",
+       "level": 4
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/18MVdcGfz_G71ES4AFBh9iY9meE9KzJin/view",
+       "caption": "퍼포먼스 영상",
+       "caption_en": "Performance film",
+       "note": "P015_10_Team02.MOV / Drive 클릭 재생, 원본 사운드 유지, 지연 로딩. 자동재생 없음.",
+       "lazy": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 작품",
+       "caption_en": "Graphic work",
+       "items": [
+        {
+         "src": "images/p015/10_team02_1.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/10_team02_2.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/10_team02_3.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1600,
+         "h": 2400
+        }
+       ],
+       "note": "P015_10_Team02_1.JPG\nP015_10_Team02_2.JPG\nP015_10_Team02_3.JPG\n3장, 동일 폭, 번호순. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "Random Order",
+       "text_en": "Random Order",
+       "note": "팀 3 / 워크숍 기록상 주제명(최종 작품 제목 확인 후 공개).",
+       "level": 4
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1B1_fYpsSQ-aoFzuhHtMp0Llb9U_K4TUy/view",
+       "caption": "퍼포먼스 영상",
+       "caption_en": "Performance film",
+       "note": "P015_11_Team03.MP4 / Drive 클릭 재생, 원본 사운드 유지, 지연 로딩. 자동재생 없음.",
+       "lazy": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 작품",
+       "caption_en": "Graphic work",
+       "items": [
+        {
+         "src": "images/p015/11_team03_1.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 2002
+        },
+        {
+         "src": "images/p015/11_team03_2.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1982,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/11_team03_3.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P015_11_Team03_1.JPG\nP015_11_Team03_2.JPG\nP015_11_Team03_3.JPG\n3장, 동일 폭, 번호순. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "작은 우주",
+       "text_en": "A Small Universe",
+       "note": "팀 4 / 워크숍 기록상 주제명(최종 작품 제목 확인 후 공개).",
+       "level": 4
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1Q3vR83Bzziecp8UjbmHvj-50M3fRoee0/view",
+       "caption": "퍼포먼스 영상",
+       "caption_en": "Performance film",
+       "note": "P015_12_Team04.mp4 / Drive 클릭 재생, 원본 사운드 유지, 지연 로딩. 자동재생 없음.",
+       "lazy": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 작품",
+       "caption_en": "Graphic work",
+       "items": [
+        {
+         "src": "images/p015/12_team04_1.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/12_team04_2.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/12_team04_3.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P015_12_Team04_1.JPG\nP015_12_Team04_2.JPG\nP015_12_Team04_3.JPG\n3장, 동일 폭, 번호순. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "통제된 혼란",
+       "text_en": "Controlled Chaos",
+       "note": "팀 5 / 워크숍 기록상 주제명(최종 작품 제목 확인 후 공개).",
+       "level": 4
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/17wm-GbEjB_yZhRDRsd_Begsl-O3WrQu9/view",
+       "caption": "퍼포먼스 영상",
+       "caption_en": "Performance film",
+       "note": "P015_13_Team05.mp4 / Drive 클릭 재생, 원본 사운드 유지, 지연 로딩. 자동재생 없음.",
+       "lazy": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 작품",
+       "caption_en": "Graphic work",
+       "items": [
+        {
+         "src": "images/p015/13_team05_1.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1949
+        },
+        {
+         "src": "images/p015/13_team05_2.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/13_team05_3.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P015_13_Team05_1.JPG\nP015_13_Team05_2.JPG\nP015_13_Team05_3.JPG\n3장, 동일 폭, 번호순. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "느린 빛",
+       "text_en": "Slow Light",
+       "note": "팀 6 / 워크숍 기록상 주제명(최종 작품 제목 확인 후 공개).",
+       "level": 4
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1mHp6iGeuSx_YFnyK6bo8QJNRP4GJhdUr/view",
+       "caption": "퍼포먼스 영상",
+       "caption_en": "Performance film",
+       "note": "P015_14_Team06.MP4 / Drive 클릭 재생, 원본 사운드 유지, 지연 로딩. 자동재생 없음.",
+       "lazy": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 작품",
+       "caption_en": "Graphic work",
+       "items": [
+        {
+         "src": "images/p015/14_team06_1.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1600,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/14_team06_2.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1600,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/14_team06_3.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1600,
+         "h": 2400
+        }
+       ],
+       "note": "P015_14_Team06_1.JPG\nP015_14_Team06_2.JPG\nP015_14_Team06_3.JPG\n3장, 동일 폭, 번호순. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "아름다움과 추함",
+       "text_en": "Beauty and Ugliness",
+       "note": "팀 7 / 워크숍 기록상 주제명(최종 작품 제목 확인 후 공개).",
+       "level": 4
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1XE98jwdkdkfdjlUn77bobRUkVP1aHD1X/view",
+       "caption": "퍼포먼스 영상",
+       "caption_en": "Performance film",
+       "note": "P015_15_Team07.MP4 / Drive 클릭 재생, 원본 사운드 유지, 지연 로딩. 자동재생 없음.",
+       "lazy": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 작품",
+       "caption_en": "Graphic work",
+       "items": [
+        {
+         "src": "images/p015/15_team07_1.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1856
+        },
+        {
+         "src": "images/p015/15_team07_2.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/15_team07_3.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 1600,
+         "h": 2400
+        }
+       ],
+       "note": "P015_15_Team07_1.JPG\nP015_15_Team07_2.JPG\nP015_15_Team07_3.JPG\n3장, 동일 폭, 번호순. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "풍성한 대머리",
+       "text_en": "A Lush Bald Head",
+       "note": "팀 8 / 워크숍 기록상 주제명(최종 작품 제목 확인 후 공개).",
+       "level": 4
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1_m_LHS2TwpgplrwTRG_h_X0HdlJwizQJ/view",
+       "caption": "퍼포먼스 영상",
+       "caption_en": "Performance film",
+       "note": "P015_16_Team08.mp4 / Drive 클릭 재생, 원본 사운드 유지, 지연 로딩. 자동재생 없음.",
+       "lazy": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "그래픽 작품",
+       "caption_en": "Graphic work",
+       "items": [
+        {
+         "src": "images/p015/16_team08_1.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/16_team08_2.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/16_team08_3.webp",
+         "alt": "그래픽 작품",
+         "alt_en": "Graphic work",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P015_16_Team08_1.JPG\nP015_16_Team08_2.JPG\nP015_16_Team08_3.JPG\n3장, 동일 폭, 번호순. 원본 비례 유지."
+      },
+      {
+       "type": "heading",
+       "text": "조형적 가능성에서 교육적 가능성으로",
+       "text_en": "From formal possibility to educational possibility"
+      },
+      {
+       "type": "text",
+       "text": "최종 전시에서는 각 팀의 퍼포먼스 영상과 그 과정에서 완성된 그래픽 작품을 함께 선보였다.\n\n두 차례의 디자인기초 1 수업을 통해 신체의 움직임을 매개로 음악과 시각예술을 연결하는 교육과정의 기반이 마련되었다.",
+       "text_en": "The final exhibition showed each team's performance film together with the graphic work completed in the process.\n\nAcross two Design Foundations 1 courses, the groundwork was laid for a curriculum that connects music and visual art through bodily movement."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "전시 준비 과정",
+       "caption_en": "Preparing the exhibition",
+       "items": [
+        {
+         "src": "images/p015/17_exhibition_01.webp",
+         "alt": "전시 준비 과정",
+         "alt_en": "Preparing the exhibition",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p015/17_exhibition_02.webp",
+         "alt": "전시 준비 과정",
+         "alt_en": "Preparing the exhibition",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/17_exhibition_03.webp",
+         "alt": "전시 준비 과정",
+         "alt_en": "Preparing the exhibition",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/17_exhibition_04.webp",
+         "alt": "전시 준비 과정",
+         "alt_en": "Preparing the exhibition",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p015/17_exhibition_05.webp",
+         "alt": "전시 준비 과정",
+         "alt_en": "Preparing the exhibition",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P015_17_Exhibition_01.jpeg\nP015_17_Exhibition_02.HEIC\nP015_17_Exhibition_03.HEIC\nP015_17_Exhibition_04.HEIC\nP015_17_Exhibition_05.HEIC\n5장, 3+2. 마지막 행 2장의 폭 확대 금지. 첫 장 강조 없음. / HEIC 웹용 JPEG/WebP 변환. 원본 비례 유지.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "최종 전시 기록",
+       "caption_en": "Final exhibition",
+       "items": [
+        {
+         "src": "images/p015/18_exhibition_01.webp",
+         "alt": "최종 전시 기록",
+         "alt_en": "Final exhibition",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/18_exhibition_02.webp",
+         "alt": "최종 전시 기록",
+         "alt_en": "Final exhibition",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p015/18_exhibition_03.webp",
+         "alt": "최종 전시 기록",
+         "alt_en": "Final exhibition",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P015_18_Exhibition_01.JPG\nP015_18_Exhibition_02.JPG\nP015_18_Exhibition_03.JPG\n3장. 19 포스터 미등록: 빈 블록 없이 생략. 원본 비례 유지."
+      },
+      {
+       "type": "text",
+       "text": "물리적인 그래픽 작품의 제작이라는 조건을 내려놓고 퍼포먼스 자체에 집중한다면, 디자인 전공자를 넘어 다양한 전공의 학생들이 함께 참여하는 기초예술교육으로 확장할 수 있겠다는 가능성을 발견하였다. 이러한 경험은 이후 베리타스 실천 신체조형 수업을 설계하는 기반이 되었다.",
+       "text_en": "We found that if the condition of making a physical graphic work were set aside and the focus placed on the performance itself, the course could grow into a foundation arts education joined by students from many majors, beyond design. This experience became the basis for designing the Veritas Practice Physical Graphics course that followed.",
+       "note": "전시 장소·일정 및 참여학생·공동지도·조교 크레디트 확인 필요."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
    "links": [],
-   "pid": "P015",
-   "start_year": 2024,
-   "end_year": 2024,
-   "period": "2024"
+   "credits": [
+    {
+     "role": "지도교수",
+     "names": "이장섭",
+     "role_en": "Professor",
+     "names_en": "Jangsub Lee"
+    }
+   ],
+   "cover": {
+    "src": "images/p015/cover.webp",
+    "alt": "신체조형 — 형용모순 대표 이미지",
+    "alt_en": "Physical Graphics — Oxymoron, key image"
+   },
+   "format": "학부 수업",
+   "format_en": "Undergraduate course"
   },
   {
    "id": "campus-cup-2024",
