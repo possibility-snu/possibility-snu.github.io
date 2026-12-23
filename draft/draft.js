@@ -54,4 +54,36 @@
       a.addEventListener('mouseleave', () => { peek.style.display = 'none'; });
     });
   }
+  if (kind === 'b2') {
+    const img = (p) => p && p.cover && (p.cover.src || p.cover.poster) ? `../${esc(p.cover.src || p.cover.poster)}` : '';
+    const strands = series.map((s, si) => {
+      const ps = s.projects.map((id) => byId[id]).filter(Boolean);
+      const openPs = ps.filter(open);
+      const lead = openPs[openPs.length - 1];           // 대표 이미지: 가장 최근에 공개된 작업
+      const range = `${Math.min(...ps.map(yS))}–${Math.max(...ps.map(yE))} · ${ps.length}개 작업`;
+      const film = ps.map((p) => open(p)
+        ? `<a class="f on${p === lead ? ' cur' : ''}" href="${url(p)}" data-img="${img(p)}" data-s="${si}"><span class="th"><img src="${img(p)}" alt="" loading="lazy"></span><span class="y">${yrs(p)}</span><span class="t">${esc(p.title)}</span></a>`
+        : `<span class="f off"><span class="th"></span><span class="y">${yrs(p)}</span><span class="t">${esc(p.title)}</span></span>`).join('<span class="link" aria-hidden="true"></span>');
+      return `<li class="strand">
+        <a class="lead" href="${lead ? url(lead) : '../works.html?view=series'}" id="lead-${si}">${lead ? `<img src="${img(lead)}" alt="${esc(lead.title)}">` : ''}</a>
+        <div><p class="s-title">${esc(s.title)}</p><p class="s-meta">${range}</p><p class="s-sum">${esc(s.summary || '')}</p>
+        <div class="film">${film}</div></div></li>`;
+    }).join('');
+    document.getElementById('toc').innerHTML = `
+      <li><span class="n">1</span><span class="h"><a href="../about.html">연구</a></span>
+        <dl class="rq"><dt>가능성 Possibility</dt><dd>디자인 과정에서 가능성은 어떻게 생겨나고 달라지는가.</dd>
+        <dt>탐험 Exploration</dt><dd>아직 알지 못하는 영역에서 디자인은 어떻게 새로운 가능성을 발견하고 만들어가는가.</dd>
+        <dt>탐험력 Explorativity</dt><dd>답을 모르는 상황에서 불확실함을 견디며 스스로 방향을 찾고 성과에 이르는 힘은 어떻게 길러지는가.</dd></dl></li>
+      <li class="wide"><span class="n">2</span><span class="h">연구 줄기</span><ol class="strands">${strands}</ol></li>
+      <li><span class="n">3</span><span class="h"><a href="../works.html">작업</a></span><ul>
+        ${AREAS.map(([k, en, ko]) => `<li><a href="../works.html?area=${k}">${en}</a><span class="m">${ko} · ${cnt(k)}</span></li>`).join('')}
+        <li><a href="../works.html">전체 작업</a><span class="m">${all.length}개 · 공개 ${nOpen}</span></li></ul></li>
+      <li class="off"><span class="n">4</span><span class="h">지식</span><ul><li>방법론과 레시피<span class="m">준비 중</span></li></ul></li>`;
+    // 작은 이미지에 마우스를 올리면 그 줄기의 대표 이미지가 바뀐다
+    document.querySelectorAll('.film .f.on').forEach((a) => a.addEventListener('mouseenter', () => {
+      const lead = document.getElementById(`lead-${a.dataset.s}`);
+      lead.href = a.href; lead.querySelector('img').src = a.dataset.img;
+      a.parentNode.querySelectorAll('.f').forEach((f) => f.classList.toggle('cur', f === a));
+    }));
+  }
 })();
