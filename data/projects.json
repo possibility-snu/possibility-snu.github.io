@@ -2606,25 +2606,455 @@
   },
   {
    "id": "hankook-tire-2024",
-   "visible": false,
+   "pid": "P017",
+   "visible": true,
    "year": 2025,
-   "title": "한국타이어 산학프로젝트",
-   "title_en": "Hankook Tire Industry Project",
+   "start_year": 2024,
+   "end_year": 2025,
+   "period": "2024–2025",
+   "period_en": "2024–2025",
+   "title": "Bladder Upcycling Series",
+   "title_en": "Bladder Upcycling Series",
+   "subtitle": "폐브라다의 순환 가능성과 업사이클 소재 개발",
+   "subtitle_en": "Circular possibilities for waste tyre bladders and developing an upcycled material",
    "areas": [
     "circular"
    ],
+   "partners": "한국타이어앤테크놀로지",
+   "partners_en": "Hankook Tire & Technology",
+   "summary": "타이어 생산 부산물인 폐브라다의 자원순환 구조와 소재의 가능성을 탐색하고, 다양한 업사이클링 시나리오를 연구한 산학협력 프로젝트. 2차년도에는 3D 프린팅을 중심으로 복합소재와 제작 공정을 개발하여 시제품을 구현했다.",
+   "summary_en": "An industry–academia project that explored the resource-circulation structure and material potential of waste bladders, a by-product of tyre production, and studied a range of upcycling scenarios. In the second year, the research centred on 3D printing, developing a composite material and production process and realising prototypes.",
+   "status": "원고·미디어 연결 / 이미지 27장(커버 1, 본문 26) / 01·22 Small, 02 Standard, 03 Equal 2 / 15는 커버와 동일하나 본문 유지 / 내부 보고서·상세 레시피 비공개 / 공개 전 실험 이미지 및 권한 점검",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "산업폐기물의 새로운 가능성",
+     "heading_en": "New possibilities for industrial waste",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "타이어 생산 과정에서 사용되는 브라다는 타이어의 형태를 잡아주는 고무 소재의 성형용 내피다. 사용을 마친 브라다는 대부분 열에너지 회수를 위해 소각되어 왔다. 물질 재활용의 가능성이 있지만 기존에 활용되지 않았던 폐브라다를 대상으로 한국타이어와 공동연구를 시작했다.",
+       "text_en": "The bladder used in tyre production is a rubber inner mould that gives the tyre its shape. Most bladders, once used, have been incinerated to recover heat energy. We began joint research with Hankook Tire on waste bladders, which could be recycled as material but had not been used that way."
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p017/01_bladder.webp",
+        "alt": "폐브라다 원소재",
+        "alt_en": "",
+        "w": 1589,
+        "h": 1291,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P017_01_Bladder.png\n원본 비례 유지."
+      },
+      {
+       "type": "text",
+       "text": "첫해에는 소재의 특성과 기존 자원순환 구조를 이해하는 것에서 출발했다. 소재가 생산되고 폐기되는 과정과 다양한 이해관계자를 분석하고, 새로운 순환 경로를 탐색했다. 여러 시나리오를 제시하고 기업 연구팀과 함께 논의하며 산업폐기물 재생에 대한 기존 접근을 확장하고자 했다.",
+       "text_en": "In the first year we started by understanding the material’s properties and the existing resource-circulation structure. We analysed how the material is produced and discarded and the many stakeholders involved, and explored new circulation paths. Presenting several scenarios and discussing them with the company’s research team, we sought to widen the existing approach to recycling industrial waste."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p017/02_circularsystem.webp",
+        "alt": "폐브라다 자원순환 구조 및 가능성",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1263,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P017_02_CircularSystem.png\n원본 비례 유지."
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "소재를 이해하며 가능성을 발견하다",
+     "heading_en": "Finding possibilities by understanding the material",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "폐브라다의 업사이클링에 관한 선행 사례가 충분하지 않았기 때문에 물성을 이해하는 실험과 조형적 실험을 병행했다. 가공 과정에서 발견한 특성을 새로운 아이디어로 발전시키고, 이를 다시 제작하고 검토하는 과정을 반복했다.",
+       "text_en": "Because there were few precedents for upcycling waste bladders, we ran experiments to understand the material’s properties alongside formal experiments. Characteristics discovered during processing were developed into new ideas, which we then made and reviewed again, repeating the cycle."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "소재 및 물성 실험",
+       "caption_en": "Material and property experiments",
+       "items": [
+        {
+         "src": "images/p017/03_materialexperiment_1.webp",
+         "alt": "소재 및 물성 실험",
+         "alt_en": "Material and property experiments",
+         "w": 1397,
+         "h": 1787
+        },
+        {
+         "src": "images/p017/03_materialexperiment_2.webp",
+         "alt": "소재 및 물성 실험",
+         "alt_en": "Material and property experiments",
+         "w": 2400,
+         "h": 1078
+        }
+       ],
+       "note": "P017_03_MaterialExperiment_1.png\nP017_03_MaterialExperiment_2.png\n2장, 1행. 배합비·실험조건 등 비공개 정보 포함 여부를 공개 전 확인. 이미지 내 재생 아이콘은 정지 이미지 일부이며 별도 영상 없음.",
+       "fixed": true
+      },
+      {
+       "type": "heading",
+       "text": "네 가지 순환 시나리오",
+       "text_en": "Four circulation scenarios"
+      },
+      {
+       "type": "text",
+       "text": "소재 실험을 바탕으로 재생고무 제품화, 3D 프린팅 소재화, 플레이크와 바인더를 결합한 제품화, 폐브라다의 직접 가공이라는 네 가지 시나리오를 구체화했다. 각각의 제작 가능성과 환경영향을 검토했다.",
+       "text_en": "Building on the material experiments, we developed four scenarios: products made from reclaimed rubber, a 3D-printing material, products combining flakes with a binder, and direct processing of waste bladders. We reviewed the feasibility and environmental impact of each."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "재생고무 소재화",
+       "caption_en": "Reclaimed rubber as material",
+       "items": [
+        {
+         "src": "images/p017/06_reclaimedrubber_1.webp",
+         "alt": "재생고무 소재화",
+         "alt_en": "Reclaimed rubber as material",
+         "w": 1500,
+         "h": 927
+        },
+        {
+         "src": "images/p017/06_reclaimedrubber_2.webp",
+         "alt": "재생고무 소재화",
+         "alt_en": "Reclaimed rubber as material",
+         "w": 1500,
+         "h": 843
+        }
+       ],
+       "note": "P017_06_ReclaimedRubber_1.png\nP017_06_ReclaimedRubber_2.png\n2장, 1행.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "3D 프린팅 소재화 실험",
+       "caption_en": "3D-printing material experiments",
+       "items": [
+        {
+         "src": "images/p017/07_3dprinting_1.webp",
+         "alt": "3D 프린팅 소재화 실험",
+         "alt_en": "3D-printing material experiments",
+         "w": 1500,
+         "h": 843
+        },
+        {
+         "src": "images/p017/07_3dprinting_2.webp",
+         "alt": "3D 프린팅 소재화 실험",
+         "alt_en": "3D-printing material experiments",
+         "w": 1500,
+         "h": 843
+        },
+        {
+         "src": "images/p017/07_3dprinting_3.webp",
+         "alt": "3D 프린팅 소재화 실험",
+         "alt_en": "3D-printing material experiments",
+         "w": 1500,
+         "h": 843
+        },
+        {
+         "src": "images/p017/07_3dprinting_4.webp",
+         "alt": "3D 프린팅 소재화 실험",
+         "alt_en": "3D-printing material experiments",
+         "w": 1500,
+         "h": 843
+        }
+       ],
+       "note": "P017_07_3DPrinting_1.png\nP017_07_3DPrinting_2.png\nP017_07_3DPrinting_3.png\nP017_07_3DPrinting_4.png\n4장, 2열 × 2행. 번호순.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "플레이크와 바인더를 결합한 브릭 실험",
+       "caption_en": "Brick experiments combining flakes and binder",
+       "items": [
+        {
+         "src": "images/p017/08_brickexperiment_1.webp",
+         "alt": "플레이크와 바인더를 결합한 브릭 실험",
+         "alt_en": "Brick experiments combining flakes and binder",
+         "w": 983,
+         "h": 639
+        },
+        {
+         "src": "images/p017/08_brickexperiment_2.webp",
+         "alt": "플레이크와 바인더를 결합한 브릭 실험",
+         "alt_en": "Brick experiments combining flakes and binder",
+         "w": 1500,
+         "h": 843
+        }
+       ],
+       "note": "P017_08_BrickExperiment_1.png\nP017_08_BrickExperiment_2.png\n2장, 1행.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "폐브라다 직접 가공 실험",
+       "caption_en": "Direct processing of waste bladders",
+       "items": [
+        {
+         "src": "images/p017/09_directprocessing_1.webp",
+         "alt": "폐브라다 직접 가공 실험",
+         "alt_en": "Direct processing of waste bladders",
+         "w": 1541,
+         "h": 843
+        },
+        {
+         "src": "images/p017/09_directprocessing_3.webp",
+         "alt": "폐브라다 직접 가공 실험",
+         "alt_en": "Direct processing of waste bladders",
+         "w": 1500,
+         "h": 843
+        },
+        {
+         "src": "images/p017/09_directprocessing_4.webp",
+         "alt": "폐브라다 직접 가공 실험",
+         "alt_en": "Direct processing of waste bladders",
+         "w": 1500,
+         "h": 843
+        }
+       ],
+       "note": "P017_09_DirectProcessing_1.png\nP017_09_DirectProcessing_3.png\nP017_09_DirectProcessing_4.png\n3장, 1행. _2 미등록, 빈자리 없이 배열.",
+       "fixed": true
+      },
+      {
+       "type": "text",
+       "text": "업사이클링의 환경적 효과를 판단할 때는 가공 단계의 일부만 개선하는 데 그치지 않고 전체 자원순환 과정의 환경영향을 고려해야 한다. 각 시나리오에 대한 환경영향 평가를 연구 과정에 포함한 이유다. 이 가운데 연구실이 주도하여 실제 제작에 가까운 단계까지 발전시킬 수 있는 3D 프린팅 소재화 가능성을 2차년도 연구의 주요 방향으로 선정했다.",
+       "text_en": "Judging the environmental benefit of upcycling means considering the impact of the whole resource-circulation process, not just improving one processing step. That is why environmental impact assessment of each scenario was part of the research. Of the scenarios, we chose 3D-printing material, which the lab could lead and develop close to actual production, as the main direction for the second year.",
+       "note": "세부 평가 수치 및 내부 연구보고서 비공개."
+      }
+     ]
+    },
+    {
+     "key": "further",
+     "heading": "새로운 물성과 미감의 구현",
+     "heading_en": "Realising new properties and a new aesthetic",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "재생소재에 대한 전형적인 미감은 새로운 활용을 주저하게 만드는 이유가 되기도 한다. 폐브라다 특유의 거친 질감을 유지하면서도 3D 프린팅의 섬세한 가공을 통해 새로운 미감을 구현하고자 했다. 이러한 디자인 방향을 Refined Naturalization이라는 개념으로 설정했다.",
+       "text_en": "The typical look of recycled materials can itself make people hesitate to use them in new ways. We aimed to keep the rough texture particular to waste bladders while achieving a new aesthetic through the fine control of 3D printing. We named this design direction Refined Naturalization."
+      },
+      {
+       "type": "text",
+       "text": "연구실은 외부 생산업체를 발굴하고 소재 배합, 프린팅 성능, 제작 공정의 설계를 함께 실험했다. 생산업체는 제작 노하우를 바탕으로 소재 실험에 협력하고, 한국타이어 연구팀은 개발된 소재의 산업화 가능성을 검토했다.",
+       "text_en": "The lab found an outside manufacturer and experimented with them on the material mix, printing performance and the design of the production process. The manufacturer contributed its making know-how to the material experiments, and Hankook Tire’s research team reviewed the industrial potential of the developed material."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p017/15_surfacedetail.webp",
+        "alt": "개발 소재의 표면 디테일",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1600,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P017_15_SurfaceDetail.jpg\n00 커버와 동일한 이미지이나 본문 디테일로 유지. 원본 비례."
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "소재에서 시제품으로",
+     "heading_en": "From material to prototype",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "산업용 3D 프린팅에 폐브라다를 활용할 수 있는 복합소재의 조성과 제작 공정을 개발하고, 이를 이용해 벤치와 테이블 등의 시제품을 구현했다. 소량생산에 적합한 제작 방식으로 실제 활용의 가능성을 탐색한 것이다. 연구는 시제품 제작까지 진행되었으며 복합소재에 대한 특허는 출원 중이다. 양산 및 상용화가 완료된 것은 아니다.",
+       "text_en": "We developed the composition of a composite material and a production process that allow waste bladders to be used in industrial 3D printing, and used them to make prototypes including a bench and a table. This explored real-world use through a making method suited to small-batch production. The research went as far as prototypes, and a patent for the composite material is pending. It has not reached mass production or commercialisation."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p017/16_furniture_1.webp",
+        "alt": "폐브라다 업사이클 가구",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1800,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P017_16_Furniture_1.jpg\n원본 비례 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "업사이클 가구 시제품",
+       "caption_en": "Upcycled furniture prototypes",
+       "items": [
+        {
+         "src": "images/p017/16_furniture_2.webp",
+         "alt": "업사이클 가구 시제품",
+         "alt_en": "Upcycled furniture prototypes",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p017/16_furniture_3.webp",
+         "alt": "업사이클 가구 시제품",
+         "alt_en": "Upcycled furniture prototypes",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P017_16_Furniture_2.jpg\nP017_16_Furniture_3.jpg\n2장, 1행.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 2",
+       "caption": "폐브라다 업사이클 키링",
+       "caption_en": "Upcycled bladder keyrings",
+       "items": [
+        {
+         "src": "images/p017/20_keyring.webp",
+         "alt": "폐브라다 업사이클 키링",
+         "alt_en": "Upcycled bladder keyrings",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p017/20_keyring_2.webp",
+         "alt": "폐브라다 업사이클 키링",
+         "alt_en": "Upcycled bladder keyrings",
+         "w": 1920,
+         "h": 2400
+        }
+       ],
+       "note": "P017_20_Keyring.jpg\nP017_20_Keyring_2.jpg\n2장, 1행. 접미사 없는 파일 먼저.",
+       "fixed": true
+      },
+      {
+       "type": "heading",
+       "text": "새로운 자원순환의 가능성을 제안하다",
+       "text_en": "Proposing new possibilities for resource circulation"
+      },
+      {
+       "type": "text",
+       "text": "공동개발 결과물인 Bladder Upcycling Series는 2025년 서울디자인페스티벌에서 공개되어 한국타이어의 자원순환 비전을 제시했다. 이 시리즈는 2026년 A’ Design Award에서 금상을 수상했다. 연구실은 소재의 가능성 탐색과 시나리오 제안, 소재 실험 및 제품 디자인·시제품 제작 과정에 참여했다.",
+       "text_en": "Bladder Upcycling Series, the result of the joint development, was unveiled at Seoul Design Festival 2025, presenting Hankook Tire’s vision for resource circulation. The series won Gold at the A’ Design Award in 2026. The lab took part in exploring the material’s possibilities and proposing scenarios, material experiments, product design and prototyping.",
+       "note": "상설전시 및 후속 연구는 미정이므로 본문에 포함하지 않음. 수상 보도자료는 Related Links."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p017/21_exhibition_1.webp",
+        "alt": "서울디자인페스티벌 2025 전시",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1600,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P017_21_Exhibition_1.jpg\n원본 비례 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "서울디자인페스티벌 전시 기록",
+       "caption_en": "Seoul Design Festival exhibition",
+       "items": [
+        {
+         "src": "images/p017/21_exhibition_2.webp",
+         "alt": "서울디자인페스티벌 전시 기록",
+         "alt_en": "Seoul Design Festival exhibition",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p017/21_exhibition_3.webp",
+         "alt": "서울디자인페스티벌 전시 기록",
+         "alt_en": "Seoul Design Festival exhibition",
+         "w": 2400,
+         "h": 1600
+        },
+        {
+         "src": "images/p017/21_exhibition_4.webp",
+         "alt": "서울디자인페스티벌 전시 기록",
+         "alt_en": "Seoul Design Festival exhibition",
+         "w": 2400,
+         "h": 1600
+        }
+       ],
+       "note": "P017_21_Exhibition_2.jpg\nP017_21_Exhibition_3.jpg\nP017_21_Exhibition_4.jpg\n3장, 1행.",
+       "fixed": true
+      },
+      {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p017/22_team.webp",
+        "alt": "연구팀 현장 방문",
+        "alt_en": "",
+        "w": 1318,
+        "h": 1664,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P017_22_Team.png\n본문 마지막. 원본 비례."
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
+   "links": [
+    {
+     "label": "한국타이어, 이탈리아 A 디자인 어워드 금상 수상 영예",
+     "label_en": "Hankook Tire wins Gold at the A’ Design Award (press release)",
+     "source": "한국타이어",
+     "source_en": "Hankook Tire",
+     "type": "Media",
+     "url": "https://www.hankooktire.com/kr/ko/company/media-list/media-detail.633548.html"
+    }
+   ],
+   "credits": [
+    {
+     "role": "책임연구원",
+     "names": "이장섭",
+     "role_en": "Principal investigator",
+     "names_en": "Jangsub Lee"
+    },
+    {
+     "role": "2024 참여연구원",
+     "names": "박솔몬, 박진후, 안성현, 김소희, 김혜린, 맹자윤, 박주찬, 설유진, 임정빈",
+     "role_en": "Researchers, 2024",
+     "names_en": "Solmon Park, Jinhoo Park, Sunghyun Ahn, Sohee Kim, Hyerin Kim, Jayoon Maeng, Juchan Park, Yujin Seol, Jeongbin Lim"
+    },
+    {
+     "role": "2025 참여연구원",
+     "names": "박솔몬, 안성현, 김혜린, 박주찬, 설유진, 임정빈",
+     "role_en": "Researchers, 2025",
+     "names_en": "Solmon Park, Sunghyun Ahn, Hyerin Kim, Juchan Park, Yujin Seol, Jeongbin Lim"
+    }
+   ],
+   "cover": {
+    "src": "images/p017/cover.webp",
+    "alt": "폐브라다 업사이클 소재의 표면",
+    "alt_en": "The surface of the upcycled bladder material"
+   },
    "format": "대학원 수업",
-   "format_en": "Graduate course",
-   "partners": "한국타이어",
-   "partners_en": "Hankook Tire",
-   "summary": "소재개발은 연구실 엔지니어의 몫이며, 디자이너는 이를 활용하는 역할에 그친다. 다양한 리서치 방법과 창의성을 동원해 소재개발의 가능성을 다각도로 열어 두면, 소재에 대한 새로운 접근을 만들 수 있다.",
-   "summary_en": "Material development belongs to lab engineers; designers only apply it. Bringing diverse research methods and creativity to keep many paths of material development open creates new approaches to materials.",
-   "images": [],
-   "links": [],
-   "pid": "P017",
-   "start_year": 2024,
-   "end_year": 2025,
-   "period": "2024–2025"
+   "format_en": "Graduate course"
   },
   {
    "id": "dff-2-2024",
