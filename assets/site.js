@@ -19,6 +19,7 @@
     starting:  { ko: 'Starting Point', en: 'Starting Point' },
     exploration: { ko: 'Exploration', en: 'Exploration' },
     outcomes:  { ko: 'Outcomes', en: 'Outcomes' },
+    further:   { ko: 'Further Exploration', en: 'Further Exploration' },
     knowledge: { ko: 'Knowledge Assets', en: 'Knowledge Assets' },
     links:     { ko: 'Related Links', en: 'Related Links' },
     credits:   { ko: 'Credits', en: 'Credits' },

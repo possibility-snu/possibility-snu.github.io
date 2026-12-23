@@ -21,7 +21,7 @@ except ImportError:
     sys.exit('openpyxl 이 필요하다: pip install openpyxl')
 
 ROOT = Path(__file__).resolve().parent.parent
-SECTION_KEY = {'starting point': 'starting', 'exploration': 'exploration', 'outcomes': 'outcomes'}
+SECTION_KEY = {'starting point': 'starting', 'exploration': 'exploration', 'outcomes': 'outcomes', 'further exploration': 'further'}
 AREA_KEY = {'social': 'social', 'circular': 'circular', 'education': 'education'}
 DRIVE_ID = re.compile(r'/d/([A-Za-z0-9_-]{20,})')
 

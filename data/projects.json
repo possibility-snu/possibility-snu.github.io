@@ -6008,25 +6008,621 @@
   },
   {
    "id": "vortex-2023",
-   "visible": false,
-   "year": 2023,
+   "pid": "P019",
+   "visible": true,
+   "year": 2025,
+   "start_year": 2023,
+   "end_year": 2025,
+   "period": "2023",
+   "period_en": "2023–2025",
    "title": "Vortex",
-   "title_en": "",
+   "title_en": "Vortex",
+   "subtitle": "해조류 기반 바이오패브릭",
+   "subtitle_en": "Seaweed-based biofabric",
    "areas": [
     "circular"
    ],
-   "format": "워크플레이",
-   "format_en": "WorkPlay",
    "partners": "",
    "partners_en": "",
-   "summary": "디자이너가 개발하는 소재는 제품화될 수 없다. 멋진 프로토타입에서 그친다. 디자이너의 아이디어를 기술력을 갖춘 기업과의 협업을 전제로 발전시키면 양산 모델로 갈 수 있다.",
-   "summary_en": "Materials developed by designers can’t become products. They stop at nice prototypes. If a designer’s idea is developed on the premise of working with a technically capable company, it can reach mass production.",
-   "images": [],
+   "summary": "VORTEX는 해조류를 기반으로 한 바이오플라스틱에 한지의 주성분인 닥섬유를 결합하여 개발한 바이오패브릭이다. 한지의 강도와 질감, 바이오플라스틱의 유연함과 투명성을 함께 갖는 소재로, 기존 천연가죽과 플라스틱 기반 인조가죽을 대체할 가능성을 탐구한 연구이다.",
+   "summary_en": "VORTEX is a biofabric developed by combining a seaweed-based bioplastic with mulberry fibre, the main component of hanji (Korean paper). Bringing together the strength and texture of hanji with the flexibility and translucency of bioplastic, the study explored its potential to replace both natural leather and plastic-based synthetic leather.",
+   "status": "원고·미디어 연결 / 웹 공개 검토 전 / 이미지 51장+영상 1개 / 04 Standard, 17 반시계 90° 회전 후 Full Width / 10 HEIC 변환, 대용량 JPG 웹 최적화 / 20 영상 페이지 마지막 Drive 클릭 재생·권한 확인 / 00 커버 미업로드: 04 잠정 연결 / 크레디트 확인 필요 / 미디어 폴더: https://drive.google.com/drive/folders/14AAY8LiSm6ROnTjZB46BUggpHiY8aIPJ",
+   "sheet_visibility": "검토 전",
+   "sections": [
+    {
+     "key": "starting",
+     "heading": "소재의 이해",
+     "heading_en": "소재의 이해",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "해조류 기반 바이오플라스틱의 가능성을 이해하기 위해 공개된 소재 레시피와 선행 연구를 바탕으로 실험을 시작했다. 소재의 배합 비율과 두께, 건조 조건, 첨가물 등을 변화시키며 물성과 가공성의 변화를 관찰했다.\n\n기존 플라스틱의 탄성과 강도를 구현하려는 과정에서 중력에 의해 형태가 무너지거나 건조 과정에서 뒤틀리는 등 소재의 한계도 발견할 수 있었다.",
+       "text_en": "To understand the potential of seaweed-based bioplastic, we began experimenting from published material recipes and earlier research. Varying the mix ratio, thickness, drying conditions and additives, we observed how the material’s physical properties and workability changed.\n\nIn trying to achieve the elasticity and strength of conventional plastic, we also met the material’s limits: forms collapsing under gravity and sheets warping as they dried."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "초기 원재료와 배합",
+       "caption_en": "Early ingredients and mixing",
+       "items": [
+        {
+         "src": "images/p019/01_ingredients_1.webp",
+         "alt": "초기 원재료와 배합",
+         "alt_en": "Early ingredients and mixing",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/01_ingredients_2.webp",
+         "alt": "초기 원재료와 배합",
+         "alt_en": "Early ingredients and mixing",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/01_ingredients_3.webp",
+         "alt": "초기 원재료와 배합",
+         "alt_en": "Early ingredients and mixing",
+         "w": 2400,
+         "h": 1800
+        }
+       ],
+       "note": "P019_01_Ingredients_1.jpg\nP019_01_Ingredients_2.jpg\nP019_01_Ingredients_3.jpg\n3장, 1행. Small 이미지 크기 적용, 원본 비례.",
+       "size": "Small",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "초기 소재 실험",
+       "caption_en": "Early material experiments",
+       "items": [
+        {
+         "src": "images/p019/02_initialexperiment_1.webp",
+         "alt": "초기 소재 실험",
+         "alt_en": "Early material experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/02_initialexperiment_2.webp",
+         "alt": "초기 소재 실험",
+         "alt_en": "Early material experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/02_initialexperiment_3.webp",
+         "alt": "초기 소재 실험",
+         "alt_en": "Early material experiments",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/02_initialexperiment_4.webp",
+         "alt": "초기 소재 실험",
+         "alt_en": "Early material experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/02_initialexperiment_5.webp",
+         "alt": "초기 소재 실험",
+         "alt_en": "Early material experiments",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/02_initialexperiment_6.webp",
+         "alt": "초기 소재 실험",
+         "alt_en": "Early material experiments",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P019_02_InitialExperiment_1.jpg\nP019_02_InitialExperiment_2.jpg\nP019_02_InitialExperiment_3.jpg\nP019_02_InitialExperiment_4.jpg\nP019_02_InitialExperiment_5.jpg\nP019_02_InitialExperiment_6.jpg\n6장, 3열 × 2행. Small 이미지 크기 적용, 원본 비례.",
+       "size": "Small",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "첨가물에 따른 물성 실험",
+       "caption_en": "Testing properties with additives",
+       "items": [
+        {
+         "src": "images/p019/03_additives_01.webp",
+         "alt": "첨가물에 따른 물성 실험",
+         "alt_en": "Testing properties with additives",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/03_additives_02.webp",
+         "alt": "첨가물에 따른 물성 실험",
+         "alt_en": "Testing properties with additives",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/03_additives_03.webp",
+         "alt": "첨가물에 따른 물성 실험",
+         "alt_en": "Testing properties with additives",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P019_03_Additives_01.jpg\nP019_03_Additives_02.jpg\nP019_03_Additives_03.jpg\n3장, 1행. Small 이미지 크기 적용, 원본 비례. 실제 파일명 Additives 사용.",
+       "size": "Small",
+       "fixed": true
+      }
+     ]
+    },
+    {
+     "key": "exploration",
+     "heading": "의도하지 않았던 발견",
+     "heading_en": "의도하지 않았던 발견",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "필름의 두께를 높이는 실험 과정에서 이전에 없던 표면의 패턴이 발견되었다. 소재가 건조되면서 발생하는 수분의 이동과 첨가물의 상호작용이 바닷속 모래의 물결무늬를 닮은 패턴을 만들어냈다.\n\n기존 플라스틱의 물성을 모방하는 과정에서 출발했지만, 오히려 그 소재만이 갖는 고유한 미적 특성을 발견하게 되었다. 이후 소재 자체의 특성과 가능성을 탐색하는 방향으로 연구를 발전시켰다.",
+       "text_en": "While experimenting with thicker films, a surface pattern appeared that we had not seen before. The movement of moisture as the material dried, interacting with the additives, produced a pattern resembling ripples in sand on the seabed.\n\nWe had set out to imitate the properties of conventional plastic, but instead discovered an aesthetic quality unique to this material. From then on the research turned to exploring the material’s own character and possibilities."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p019/04_vortexpattern.webp",
+        "alt": "자연발생적 물결무늬와 VORTEX 소재",
+        "alt_en": "",
+        "w": 1800,
+        "h": 2400,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P019_04_VortexPattern.jpeg\n원본 비례 유지. 12-23 사용자: Large → Standard. 00 커버 미업로드로 대표 이미지 후보로 연결."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "초기 실험의 전시 기록",
+       "caption_en": "Exhibiting the early experiments",
+       "items": [
+        {
+         "src": "images/p019/06_phase1exhibition_01.webp",
+         "alt": "초기 실험의 전시 기록",
+         "alt_en": "Exhibiting the early experiments",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/06_phase1exhibition_02.webp",
+         "alt": "초기 실험의 전시 기록",
+         "alt_en": "Exhibiting the early experiments",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/06_phase1exhibition_03.webp",
+         "alt": "초기 실험의 전시 기록",
+         "alt_en": "Exhibiting the early experiments",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P019_06_Phase1Exhibition_01.jpg\nP019_06_Phase1Exhibition_02.jpeg\nP019_06_Phase1Exhibition_03.jpeg\n3장, 1행. 전시가 연구의 출발점이 아님.",
+       "fixed": true
+      },
+      {
+       "type": "heading",
+       "text": "고유한 소재의 개발",
+       "text_en": "Developing a material of our own"
+      },
+      {
+       "type": "text",
+       "text": "기존 레시피를 재현하는 단계에서 나아가 연구실 자체의 소재를 개발하기 위해 한지의 주성분인 닥섬유를 첨가하는 실험을 진행했다.\n\n닥섬유를 결합함으로써 바이오플라스틱의 유연함과 투명성을 유지하면서 한지의 강도와 질감을 갖는 새로운 물성을 발견했다. 다양한 배합과 가공 실험을 거쳐 연구실 규모에서 안정적으로 제작할 수 있는 소재 레시피를 완성했다.",
+       "text_en": "Moving beyond reproducing existing recipes, we experimented with adding mulberry fibre, the main component of hanji, to develop a material of the lab’s own.\n\nCombining mulberry fibre produced new properties: the strength and texture of hanji while keeping the flexibility and translucency of bioplastic. Through many trials of mixing and processing, we completed a material recipe that can be made reliably at lab scale."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "닥섬유를 결합한 소재 실험",
+       "caption_en": "Experiments combining mulberry fibre",
+       "items": [
+        {
+         "src": "images/p019/07_mulberryfiber_01.webp",
+         "alt": "닥섬유를 결합한 소재 실험",
+         "alt_en": "Experiments combining mulberry fibre",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/07_mulberryfiber_02.webp",
+         "alt": "닥섬유를 결합한 소재 실험",
+         "alt_en": "Experiments combining mulberry fibre",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/07_mulberryfiber_03.webp",
+         "alt": "닥섬유를 결합한 소재 실험",
+         "alt_en": "Experiments combining mulberry fibre",
+         "w": 1440,
+         "h": 1800
+        }
+       ],
+       "note": "P019_07_MulberryFiber_01.jpeg\nP019_07_MulberryFiber_02.jpeg\nP019_07_MulberryFiber_03.jpeg\n3장, 1행. 원본 비례.",
+       "fixed": true
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p019/09_biofabric.webp",
+        "alt": "바이오패브릭의 반투명성",
+        "alt_en": "",
+        "w": 1440,
+        "h": 1800,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P019_09_Biofabric.jpeg\n원본 비례 유지."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "첨가물 실험",
+       "caption_en": "Additive experiments",
+       "items": [
+        {
+         "src": "images/p019/10_additives_01.webp",
+         "alt": "첨가물 실험",
+         "alt_en": "Additive experiments",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/10_additives_02.webp",
+         "alt": "첨가물 실험",
+         "alt_en": "Additive experiments",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/10_additives_03.webp",
+         "alt": "첨가물 실험",
+         "alt_en": "Additive experiments",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P019_10_Additives_01.HEIC\nP019_10_Additives_02.HEIC\nP019_10_Additives_03.HEIC\n3장, 1행. Small 이미지 크기 적용. HEIC 원본을 웹용 JPG/WebP로 변환.",
+       "size": "Small",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "개발된 소재의 샘플",
+       "caption_en": "Samples of the developed material",
+       "items": [
+        {
+         "src": "images/p019/11_materialsamples_01.webp",
+         "alt": "개발된 소재의 샘플",
+         "alt_en": "Samples of the developed material",
+         "w": 2400,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/11_materialsamples_02.webp",
+         "alt": "개발된 소재의 샘플",
+         "alt_en": "Samples of the developed material",
+         "w": 2400,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/11_materialsamples_03.webp",
+         "alt": "개발된 소재의 샘플",
+         "alt_en": "Samples of the developed material",
+         "w": 2400,
+         "h": 2400
+        }
+       ],
+       "note": "P019_11_MaterialSamples_01.JPG\nP019_11_MaterialSamples_02.JPG\nP019_11_MaterialSamples_03.JPG\n3장, 1행. 원본 비례.",
+       "fixed": true
+      }
+     ]
+    },
+    {
+     "key": "outcomes",
+     "heading": "새로운 쓰임의 탐색",
+     "heading_en": "새로운 쓰임의 탐색",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "개발된 소재의 물성을 바탕으로 기존 가죽을 대체할 수 있는 가능성에 주목했다. 다양한 오브제와 의류를 직접 제작하며 소재의 가공성과 조형적 가능성을 탐구했다.\n\n산업적 양산 단계에는 도달하지 않았지만, 실제 제품의 형태로 구현해 봄으로써 새로운 소재의 쓰임과 가능성을 구체적으로 제안할 수 있었다.",
+       "text_en": "Building on the material’s properties, we focused on its potential to replace leather. Making a range of objects and garments ourselves, we explored the material’s workability and formal possibilities.\n\nAlthough it did not reach industrial production, realising it in the form of actual products let us propose the new material’s uses and possibilities in concrete terms."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "VORTEX를 활용한 오브제",
+       "caption_en": "Objects made with VORTEX",
+       "items": [
+        {
+         "src": "images/p019/14_objects_01.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 2400,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/14_objects_02.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 2400,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/14_objects_03.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 2400,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/14_objects_04.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 2400,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/14_objects_05.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 2400,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/14_objects_06.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 2400,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/14_objects_07.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 1600,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/14_objects_08.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 1714,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/14_objects_09.webp",
+         "alt": "VORTEX를 활용한 오브제",
+         "alt_en": "Objects made with VORTEX",
+         "w": 1600,
+         "h": 2400
+        }
+       ],
+       "note": "P019_14_Objects_01.JPG\nP019_14_Objects_02.JPG\nP019_14_Objects_03.JPG\nP019_14_Objects_04.JPG\nP019_14_Objects_05.JPG\nP019_14_Objects_06.JPG\nP019_14_Objects_07.JPG\nP019_14_Objects_08.JPG\nP019_14_Objects_09.JPG\n9장, 3열 × 3행. 번호순, 동일 폭.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "VORTEX를 활용한 의류",
+       "caption_en": "Garments made with VORTEX",
+       "items": [
+        {
+         "src": "images/p019/15_garment_01.webp",
+         "alt": "VORTEX를 활용한 의류",
+         "alt_en": "Garments made with VORTEX",
+         "w": 1714,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/15_garment_02.webp",
+         "alt": "VORTEX를 활용한 의류",
+         "alt_en": "Garments made with VORTEX",
+         "w": 1714,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/15_garment_03.webp",
+         "alt": "VORTEX를 활용한 의류",
+         "alt_en": "Garments made with VORTEX",
+         "w": 1714,
+         "h": 2400
+        }
+       ],
+       "note": "P019_15_Garment_01.JPG\nP019_15_Garment_02.JPG\nP019_15_Garment_03.JPG\n3장, 1행. 번호순, 동일 폭.",
+       "fixed": true
+      },
+      {
+       "type": "heading",
+       "text": "가능성으로서의 소재",
+       "text_en": "Material as possibility"
+      },
+      {
+       "type": "text",
+       "text": "개발된 소재와 그 결과물은 국립현대미술관 전시를 통해 공개되었다.\n\n소재 개발이라는 현실적인 실험에서 출발한 연구였지만, 전시를 통해 새로운 소재가 만들어낼 수 있는 미래의 모습을 제안하는 사변적 디자인의 관점으로 확장되었다.",
+       "text_en": "The material and the works made from it were presented in an exhibition at the National Museum of Modern and Contemporary Art, Korea (MMCA).\n\nThe research began as a practical experiment in material development, but through the exhibition it expanded into speculative design, proposing the future a new material could bring about."
+      },
+      {
+       "type": "image",
+       "layout": "Full Width",
+       "image": {
+        "src": "images/p019/17_mmca_overview.webp",
+        "alt": "국립현대미술관 전시 전경",
+        "alt_en": "",
+        "w": 2400,
+        "h": 1800,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P019_17_MMCA_Overview.jpg\n12-23 사용자: 반시계 방향 90° 회전하여 가로 이미지로 적용 후 Full Width. 크롭하지 않고 회전된 원본 비례 유지. 원본 파일 보존, 웹용 파생 이미지에 적용."
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "국립현대미술관 전시",
+       "caption_en": "Exhibition at MMCA",
+       "items": [
+        {
+         "src": "images/p019/18_mmca_exhibition_01.webp",
+         "alt": "국립현대미술관 전시",
+         "alt_en": "Exhibition at MMCA",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/18_mmca_exhibition_02.webp",
+         "alt": "국립현대미술관 전시",
+         "alt_en": "Exhibition at MMCA",
+         "w": 1800,
+         "h": 2400
+        },
+        {
+         "src": "images/p019/18_mmca_exhibition_03.webp",
+         "alt": "국립현대미술관 전시",
+         "alt_en": "Exhibition at MMCA",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P019_18_MMCA_Exhibition_01.jpg\nP019_18_MMCA_Exhibition_02.jpg\nP019_18_MMCA_Exhibition_03.jpg\n3장, 1행. 번호순, 동일 폭.",
+       "fixed": true
+      },
+      {
+       "type": "group",
+       "layout": "Equal 3",
+       "caption": "전시 및 소재 디테일",
+       "caption_en": "Exhibition and material details",
+       "items": [
+        {
+         "src": "images/p019/19_mmca_details_01.webp",
+         "alt": "전시 및 소재 디테일",
+         "alt_en": "Exhibition and material details",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/19_mmca_details_02.webp",
+         "alt": "전시 및 소재 디테일",
+         "alt_en": "Exhibition and material details",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/19_mmca_details_03.webp",
+         "alt": "전시 및 소재 디테일",
+         "alt_en": "Exhibition and material details",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/19_mmca_details_04.webp",
+         "alt": "전시 및 소재 디테일",
+         "alt_en": "Exhibition and material details",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/19_mmca_details_05.webp",
+         "alt": "전시 및 소재 디테일",
+         "alt_en": "Exhibition and material details",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/19_mmca_details_06.webp",
+         "alt": "전시 및 소재 디테일",
+         "alt_en": "Exhibition and material details",
+         "w": 2400,
+         "h": 1800
+        },
+        {
+         "src": "images/p019/19_mmca_details_07.webp",
+         "alt": "전시 및 소재 디테일",
+         "alt_en": "Exhibition and material details",
+         "w": 1800,
+         "h": 2400
+        }
+       ],
+       "note": "P019_19_MMCA_Details_01.jpg\nP019_19_MMCA_Details_02.jpg\nP019_19_MMCA_Details_03.jpg\nP019_19_MMCA_Details_04.jpg\nP019_19_MMCA_Details_05.jpg\nP019_19_MMCA_Details_06.jpg\nP019_19_MMCA_Details_07.jpg\n7장, 3+3+1. 마지막 행도 동일 폭, 빈 칸은 비워둠.",
+       "fixed": true
+      }
+     ]
+    },
+    {
+     "key": "further",
+     "heading": "VORTEX: Undressing — 소재의 분해와 자연으로의 회귀",
+     "heading_en": "VORTEX: Undressing — 소재의 분해와 자연으로의 회귀",
+     "blocks": [
+      {
+       "type": "text",
+       "text": "2025년 진행된 후속 전시에서는 소재의 제작과 활용을 넘어, 사용 이후의 소멸 과정을 탐구했다.\n\nVORTEX로 제작된 의류를 수조에 넣고 전시 기간 동안 서서히 분해되는 과정을 보여주었다. 완성된 결과물이 사라지는 과정 자체를 작품으로 제시한 것이다.\n\n이 연구를 통해 축적된 실험의 기록과 레시피, 제작 노하우는 남아 있지만, 제작된 실물은 분해되어 사라졌다.",
+       "text_en": "In a follow-up exhibition in 2025, we moved beyond making and using the material to explore its disappearance after use.\n\nA garment made from VORTEX was placed in a water tank and shown slowly decomposing over the course of the exhibition. The process of a finished work disappearing was itself presented as the work.\n\nThe records of the experiments, the recipe and the know-how built up through this research remain, but the physical works have decomposed and are gone."
+      },
+      {
+       "type": "image",
+       "layout": "Large",
+       "image": {
+        "src": "images/p019/20_undressing.webp",
+        "alt": "VORTEX: Undressing (2025)",
+        "alt_en": "",
+        "w": 1829,
+        "h": 2400,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P019_20_Undressing.jpg\n사진. 원본 비례 유지."
+      },
+      {
+       "type": "image",
+       "layout": "Standard",
+       "image": {
+        "src": "images/p019/21_undressingprocess.webp",
+        "alt": "소재의 분해 과정",
+        "alt_en": "",
+        "w": 2133,
+        "h": 2400,
+        "caption": "",
+        "caption_en": ""
+       },
+       "note": "P019_21_UndressingProcess.jpg\n원본 비례 유지."
+      },
+      {
+       "type": "video",
+       "layout": "Full Width",
+       "url": "https://drive.google.com/file/d/1G2CUGvzWqqxmJUwc3trOf-aoNlhoeqc-/view",
+       "caption": "VORTEX: Undressing — 영상",
+       "caption_en": "VORTEX: Undressing — film",
+       "note": "P019_20_Undressing.mp4\n페이지 최하단 배치. Drive 원본 클릭 재생, 자동재생 없음, 원본 사운드 유지, 지연 로딩. 공유 권한 및 실제 재생 확인.",
+       "lazy": true
+      }
+     ]
+    }
+   ],
+   "knowledge": [],
    "links": [],
-   "pid": "P019",
-   "start_year": 2023,
-   "end_year": 2023,
-   "period": "2023"
+   "credits": [],
+   "cover": {
+    "src": "images/p019/04_vortexpattern.webp",
+    "alt": "VORTEX 소재의 물결무늬",
+    "alt_en": "The ripple pattern of the VORTEX material"
+   },
+   "format": "워크플레이",
+   "format_en": "WorkPlay"
   },
   {
    "id": "sunshine-4-2023",
