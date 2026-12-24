@@ -2851,7 +2851,7 @@
          "h": 843
         }
        ],
-       "note": "P017_08_BrickExperiment_1.png\nP017_08_BrickExperiment_2.png\n2장, 1행.",
+       "note": "P017_08_BrickExperiment_1.png\nP017_08_BrickExperiment_2.png\n2장, 1행. / 12-24 사용자: 1번을 가운데 기준으로 위아래를 잘라 2번과 같은 비율(16:9)로 맞춤.",
        "fixed": true
       },
       {
@@ -2872,14 +2872,14 @@
          "alt": "재생고무 소재화",
          "alt_en": "Direct processing of waste bladders",
          "w": 1499,
-         "h": 843
+         "h": 820
         },
         {
          "src": "images/p017/09_directprocessing_4.webp",
          "alt": "폐브라다 직접 가공 실험",
          "alt_en": "Direct processing of waste bladders",
          "w": 1500,
-         "h": 843
+         "h": 821
         }
        ],
        "note": "P017_09_DirectProcessing_1.png\nP017_09_DirectProcessing_3.png\nP017_09_DirectProcessing_4.png\n3장, 1행. _2 미등록, 빈자리 없이 배열.",
