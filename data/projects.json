@@ -2689,8 +2689,8 @@
         "src": "images/p017/03_materialexperiment_1.webp",
         "alt": "소재 및 물성 실험",
         "alt_en": "Material and property experiments",
-        "w": 685,
-        "h": 720,
+        "w": 683,
+        "h": 718,
         "caption": "",
         "caption_en": ""
        }
@@ -2705,50 +2705,50 @@
          "src": "images/p017/03_materialexperiment_2.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 781,
-         "h": 518
+         "w": 780,
+         "h": 516
         },
         {
          "src": "images/p017/03_materialexperiment_3.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 710,
-         "h": 556
+         "w": 709,
+         "h": 554
         },
         {
          "src": "images/p017/03_materialexperiment_4.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 499,
-         "h": 527
+         "w": 498,
+         "h": 525
         },
         {
          "src": "images/p017/03_materialexperiment_5.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 993,
-         "h": 370
+         "w": 992,
+         "h": 368
         },
         {
          "src": "images/p017/03_materialexperiment_6.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 527,
-         "h": 543
+         "w": 526,
+         "h": 542
         },
         {
          "src": "images/p017/03_materialexperiment_7.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 606,
-         "h": 452
+         "w": 604,
+         "h": 451
         },
         {
          "src": "images/p017/03_materialexperiment_8.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 479,
-         "h": 449
+         "w": 477,
+         "h": 448
         }
        ],
        "note": "P017_03_MaterialExperiment_1.png\nP017_03_MaterialExperiment_2.png\nP017_03_MaterialExperiment_3.png\nP017_03_MaterialExperiment_4.png\nP017_03_MaterialExperiment_5.png\nP017_03_MaterialExperiment_6.png\nP017_03_MaterialExperiment_7.png\nP017_03_MaterialExperiment_8.png\n12-24 사용자: 기존 콜라주(2번)를 2~8번으로 나눠 다시 올림. 8장, 4장씩 2줄, 줄마다 높이를 맞춤(원본 비례, 크롭 없음). 재생 아이콘 문제 해소. / 12-24 사용자: 1번(연구원 사진)은 따로 Small 한 줄, 나머지 7장은 4+3 두 줄로 줄마다 폭을 꽉 채움(사이트 rows:[4,3]).",
@@ -2789,7 +2789,7 @@
          "h": 843
         }
        ],
-       "note": "P017_06_ReclaimedRubber_1.png\nP017_06_ReclaimedRubber_2.png\n2장, 1행.",
+       "note": "P017_06_ReclaimedRubber_1.png\nP017_06_ReclaimedRubber_2.png\n2장, 1행. / 12-24 사용자: 1번을 가운데 기준으로 위아래 배경만 잘라 2번과 같은 높이(1500×843)로 맞춤.",
        "fixed": true
       },
       {
@@ -2816,7 +2816,7 @@
          "src": "images/p017/07_3dprinting_3.webp",
          "alt": "3D 프린팅 소재화 실험",
          "alt_en": "3D-printing material experiments",
-         "w": 1500,
+         "w": 1499,
          "h": 843
         },
         {
@@ -2838,16 +2838,16 @@
        "items": [
         {
          "src": "images/p017/08_brickexperiment_1.webp",
-         "alt": "3D 프린팅 소재화 실험",
+         "alt": "재생고무 소재화",
          "alt_en": "Brick experiments combining flakes and binder",
-         "w": 983,
-         "h": 639
+         "w": 982,
+         "h": 638
         },
         {
          "src": "images/p017/08_brickexperiment_2.webp",
-         "alt": "3D 프린팅 소재화 실험",
+         "alt": "재생고무 소재화",
          "alt_en": "Brick experiments combining flakes and binder",
-         "w": 1500,
+         "w": 1498,
          "h": 843
         }
        ],
@@ -2862,16 +2862,16 @@
        "items": [
         {
          "src": "images/p017/09_directprocessing_1.webp",
-         "alt": "플레이크와 바인더를 결합한 브릭 실험",
+         "alt": "3D 프린팅 소재화 실험",
          "alt_en": "Direct processing of waste bladders",
          "w": 1541,
          "h": 843
         },
         {
          "src": "images/p017/09_directprocessing_3.webp",
-         "alt": "플레이크와 바인더를 결합한 브릭 실험",
+         "alt": "3D 프린팅 소재화 실험",
          "alt_en": "Direct processing of waste bladders",
-         "w": 1500,
+         "w": 1499,
          "h": 843
         },
         {
