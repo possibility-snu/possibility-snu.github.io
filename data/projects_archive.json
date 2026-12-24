@@ -273,6 +273,30 @@
    "summary_en": "Bringing fully real social design into a class is hard. We found campus funding to make a classroom outside the school possible, built partnerships in advance, and brought the partners into the class.",
    "images": [],
    "links": []
+  },
+  {
+   "id": "witmal-2023",
+   "visible": false,
+   "year": 2023,
+   "title": "Co-design with Local Community / 윗말협의회",
+   "title_en": "Co-design with Local Community / Witmal Council",
+   "areas": [
+    "social",
+    "education"
+   ],
+   "format": "대학원 수업",
+   "format_en": "Graduate course",
+   "partners": "윗말협의회",
+   "partners_en": "Witmal Council",
+   "summary": "독거 중장년(기초생활수급자)을 위한 사회적 비즈니스 개발은 어렵다. 참여가 소극적이고 아이디어가 제한된다. 본격적인 개발 이전의 테스트베드로서 디자이너들과 함께 프로토타입을 만들어 보는 것만으로도 동기부여, 용기, 흥미가 생기고 창업의 다음 단계로 넘어갈 수 있게 된다.",
+   "summary_en": "Developing a social business with middle-aged people living alone on basic welfare is hard. Participation is passive and ideas are limited. Simply making prototypes together with designers, as a testbed before real development, built motivation, courage and interest, and let them move on to the next step of starting a business.",
+   "images": [],
+   "links": [],
+   "pid": "P011",
+   "start_year": 2023,
+   "end_year": 2023,
+   "period": "2023",
+   "removed": "2026-12-24 사용자 결정: 포트폴리오에서 제외"
   }
  ]
 }
