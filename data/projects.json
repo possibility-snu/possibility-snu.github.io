@@ -2624,7 +2624,7 @@
    "partners_en": "Hankook Tire & Technology",
    "summary": "타이어 생산 부산물인 폐브라다의 자원순환 구조와 소재의 가능성을 탐색하고, 다양한 업사이클링 시나리오를 연구한 산학협력 프로젝트. 2차년도에는 3D 프린팅을 중심으로 복합소재와 제작 공정을 개발하여 시제품을 구현했다.",
    "summary_en": "An industry–academia project that explored the resource-circulation structure and material potential of waste bladders, a by-product of tyre production, and studied a range of upcycling scenarios. In the second year, the research centred on 3D printing, developing a composite material and production process and realising prototypes.",
-   "status": "원고·미디어 연결 / 이미지 27장(커버 1, 본문 26) / 01·22 Small, 02 Standard, 03 Equal 2 / 15는 커버와 동일하나 본문 유지 / 내부 보고서·상세 레시피 비공개 / 공개 전 실험 이미지 및 권한 점검",
+   "status": "원고·미디어 연결 / 웹 공개(검토용, 2026-12-23) / 이미지 27장 WebP(PNG 둥근 모서리 투명 부분은 흰 배경) / 사진 묶음 전부 같은 폭 고정 / 09는 1·3·4만 / 섹션 순서는 시트대로 Starting→Exploration→Further Exploration→Outcomes / 03 실험 콜라주(배합 수치 없음, 열처리 사진에 재생 아이콘) 공개 여부 확인 / 연구원 영문 이름 임시 / 상세 페이지 상단 커버와 15가 같은 사진이라 연달아 보임",
    "sheet_visibility": "검토 전",
    "sections": [
     {
@@ -2644,12 +2644,12 @@
         "src": "images/p017/01_bladder.webp",
         "alt": "폐브라다 원소재",
         "alt_en": "",
-        "w": 1589,
-        "h": 1291,
+        "w": 2076,
+        "h": 1380,
         "caption": "",
         "caption_en": ""
        },
-       "note": "P017_01_Bladder.png\n원본 비례 유지."
+       "note": "P017_01_Bladder.png\n원본 비례 유지. / 12-24 사용자 재업로드로 교체."
       },
       {
        "type": "text",
@@ -2684,7 +2684,7 @@
       },
       {
        "type": "group",
-       "layout": "Equal 2",
+       "layout": "Equal 4",
        "caption": "소재 및 물성 실험",
        "caption_en": "Material and property experiments",
        "items": [
@@ -2692,19 +2692,61 @@
          "src": "images/p017/03_materialexperiment_1.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 1397,
-         "h": 1787
+         "w": 685,
+         "h": 720
         },
         {
          "src": "images/p017/03_materialexperiment_2.webp",
          "alt": "소재 및 물성 실험",
          "alt_en": "Material and property experiments",
-         "w": 2400,
-         "h": 1078
+         "w": 781,
+         "h": 518
+        },
+        {
+         "src": "images/p017/03_materialexperiment_3.webp",
+         "alt": "소재 및 물성 실험",
+         "alt_en": "Material and property experiments",
+         "w": 710,
+         "h": 556
+        },
+        {
+         "src": "images/p017/03_materialexperiment_4.webp",
+         "alt": "소재 및 물성 실험",
+         "alt_en": "Material and property experiments",
+         "w": 499,
+         "h": 527
+        },
+        {
+         "src": "images/p017/03_materialexperiment_5.webp",
+         "alt": "소재 및 물성 실험",
+         "alt_en": "Material and property experiments",
+         "w": 993,
+         "h": 370
+        },
+        {
+         "src": "images/p017/03_materialexperiment_6.webp",
+         "alt": "소재 및 물성 실험",
+         "alt_en": "Material and property experiments",
+         "w": 527,
+         "h": 543
+        },
+        {
+         "src": "images/p017/03_materialexperiment_7.webp",
+         "alt": "소재 및 물성 실험",
+         "alt_en": "Material and property experiments",
+         "w": 606,
+         "h": 452
+        },
+        {
+         "src": "images/p017/03_materialexperiment_8.webp",
+         "alt": "소재 및 물성 실험",
+         "alt_en": "Material and property experiments",
+         "w": 479,
+         "h": 449
         }
        ],
-       "note": "P017_03_MaterialExperiment_1.png\nP017_03_MaterialExperiment_2.png\n2장, 1행. 배합비·실험조건 등 비공개 정보 포함 여부를 공개 전 확인. 이미지 내 재생 아이콘은 정지 이미지 일부이며 별도 영상 없음.",
-       "fixed": true
+       "note": "P017_03_MaterialExperiment_1.png\nP017_03_MaterialExperiment_2.png\nP017_03_MaterialExperiment_3.png\nP017_03_MaterialExperiment_4.png\nP017_03_MaterialExperiment_5.png\nP017_03_MaterialExperiment_6.png\nP017_03_MaterialExperiment_7.png\nP017_03_MaterialExperiment_8.png\n12-24 사용자: 기존 콜라주(2번)를 2~8번으로 나눠 다시 올림. 8장, 4장씩 2줄, 줄마다 높이를 맞춤(원본 비례, 크롭 없음). 재생 아이콘 문제 해소.",
+       "fixed": false
       },
       {
        "type": "heading",
@@ -3007,12 +3049,12 @@
         "src": "images/p017/22_team.webp",
         "alt": "연구팀 현장 방문",
         "alt_en": "",
-        "w": 1318,
-        "h": 1664,
+        "w": 1294,
+        "h": 1548,
         "caption": "",
         "caption_en": ""
        },
-       "note": "P017_22_Team.png\n본문 마지막. 원본 비례."
+       "note": "P017_22_Team.png\n본문 마지막. 원본 비례. / 12-24 사용자 재업로드로 교체."
       }
      ]
     }
