@@ -2882,7 +2882,7 @@
          "h": 821
         }
        ],
-       "note": "P017_09_DirectProcessing_1.png\nP017_09_DirectProcessing_3.png\nP017_09_DirectProcessing_4.png\n3장, 1행. _2 미등록, 빈자리 없이 배열.",
+       "note": "P017_09_DirectProcessing_1.png\nP017_09_DirectProcessing_3.png\nP017_09_DirectProcessing_4.png\n3장, 1행. _2 미등록, 빈자리 없이 배열. / 12-24 사용자: 3·4번을 가운데 기준으로 위아래를 잘라 1번과 같은 높이로 맞춤.",
        "fixed": true
       },
       {
@@ -2959,7 +2959,7 @@
          "alt": "업사이클 가구 시제품",
          "alt_en": "Upcycled furniture prototypes",
          "w": 2400,
-         "h": 1800
+         "h": 1600
         },
         {
          "src": "images/p017/16_furniture_3.webp",
