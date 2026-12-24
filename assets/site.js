@@ -284,7 +284,7 @@
         // fixed: 줄 맞춤 대신 같은 폭 N열 그리드(마지막 줄도 같은 폭, 원본 비율) — P015 05·17
         const rows = !b.fixed && eq && items.length && items.every((im) => im.w && im.h);
         const body = rows
-          ? `<div class="jgrid" data-n="${eq[1]}">${items.map((im) =>
+          ? `<div class="jgrid" data-n="${eq[1]}"${b.rows ? ` data-rows="${b.rows.join(',')}"` : ''}>${items.map((im) =>
               figure(im, '', `--r:${(im.w / im.h).toFixed(4)}`)).join('')}</div>`
           : `<div class="grid" data-layout="${L}" data-count="${items.length}">${items.map((im) => figure(im)).join('')}</div>`;
         // size: 'Small' 이면 묶음 전체 폭을 줄인다(2장이면 한 장이 Small(35%) 정도)
@@ -365,12 +365,15 @@
       const n = Math.min(Number(g.dataset.n) || 2, narrow.matches ? 2 : 9);
       const avg = figs.reduce((a, f) => a + Number(f.style.getPropertyValue('--r')), 0) / figs.length;
       g.replaceChildren();
-      for (let i = 0; i < figs.length; i += n) {
+      // rows: 줄마다 장수를 직접 정하면 빈 칸 없이 줄마다 꽉 채운다(P017 03: 4+3). 모바일은 기본 방식.
+      const plan = g.dataset.rows && !narrow.matches ? g.dataset.rows.split(',').map(Number) : null;
+      for (let i = 0, r = 0; i < figs.length; r++) {
+        const step = plan ? (plan[r] || n) : n;
         const row = document.createElement('div');
         row.className = 'jrow';
-        const part = figs.slice(i, i + n);
+        const part = figs.slice(i, i + step); i += step;
         part.forEach((f) => row.append(f));
-        for (let k = part.length; k < n; k++) {
+        if (!plan) for (let k = part.length; k < n; k++) {
           const fill = document.createElement('span');
           fill.className = 'jfill'; fill.style.setProperty('--r', avg.toFixed(4));
           row.append(fill);

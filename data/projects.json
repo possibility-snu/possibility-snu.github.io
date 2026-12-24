@@ -2683,18 +2683,24 @@
        "text_en": "Because there were few precedents for upcycling waste bladders, we ran experiments to understand the material’s properties alongside formal experiments. Characteristics discovered during processing were developed into new ideas, which we then made and reviewed again, repeating the cycle."
       },
       {
+       "type": "image",
+       "layout": "Small",
+       "image": {
+        "src": "images/p017/03_materialexperiment_1.webp",
+        "alt": "소재 및 물성 실험",
+        "alt_en": "Material and property experiments",
+        "w": 685,
+        "h": 720,
+        "caption": "",
+        "caption_en": ""
+       }
+      },
+      {
        "type": "group",
        "layout": "Equal 4",
        "caption": "소재 및 물성 실험",
        "caption_en": "Material and property experiments",
        "items": [
-        {
-         "src": "images/p017/03_materialexperiment_1.webp",
-         "alt": "소재 및 물성 실험",
-         "alt_en": "Material and property experiments",
-         "w": 685,
-         "h": 720
-        },
         {
          "src": "images/p017/03_materialexperiment_2.webp",
          "alt": "소재 및 물성 실험",
@@ -2746,7 +2752,11 @@
         }
        ],
        "note": "P017_03_MaterialExperiment_1.png\nP017_03_MaterialExperiment_2.png\nP017_03_MaterialExperiment_3.png\nP017_03_MaterialExperiment_4.png\nP017_03_MaterialExperiment_5.png\nP017_03_MaterialExperiment_6.png\nP017_03_MaterialExperiment_7.png\nP017_03_MaterialExperiment_8.png\n12-24 사용자: 기존 콜라주(2번)를 2~8번으로 나눠 다시 올림. 8장, 4장씩 2줄, 줄마다 높이를 맞춤(원본 비례, 크롭 없음). 재생 아이콘 문제 해소.",
-       "fixed": false
+       "fixed": false,
+       "rows": [
+        4,
+        3
+       ]
       },
       {
        "type": "heading",
