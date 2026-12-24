@@ -2624,7 +2624,7 @@
    "partners_en": "Hankook Tire & Technology",
    "summary": "타이어 생산 부산물인 폐브라다의 자원순환 구조와 소재의 가능성을 탐색하고, 다양한 업사이클링 시나리오를 연구한 산학협력 프로젝트. 2차년도에는 3D 프린팅을 중심으로 복합소재와 제작 공정을 개발하여 시제품을 구현했다.",
    "summary_en": "An industry–academia project that explored the resource-circulation structure and material potential of waste bladders, a by-product of tyre production, and studied a range of upcycling scenarios. In the second year, the research centred on 3D printing, developing a composite material and production process and realising prototypes.",
-   "status": "원고·미디어 연결 / 웹 공개(검토용, 2026-12-23) / 이미지 27장 WebP(PNG 둥근 모서리 투명 부분은 흰 배경) / 사진 묶음 전부 같은 폭 고정 / 09는 1·3·4만 / 섹션 순서는 시트대로 Starting→Exploration→Further Exploration→Outcomes / 03 실험 콜라주(배합 수치 없음, 열처리 사진에 재생 아이콘) 공개 여부 확인 / 연구원 영문 이름 임시 / 상세 페이지 상단 커버와 15가 같은 사진이라 연달아 보임",
+   "status": "원고·미디어 연결 / 웹 공개(검토용, 2026-12-23) / 이미지 27장 WebP(PNG 둥근 모서리 투명 부분은 흰 배경) / 사진 묶음 전부 같은 폭 고정 / 09는 1·3·4만 / 섹션 순서는 시트대로 Starting→Exploration→Further Exploration→Outcomes / 03 실험 콜라주(배합 수치 없음, 열처리 사진에 재생 아이콘) 공개 여부 확인 / 연구원 영문 이름 임시 / 상세 페이지 상단 커버와 15가 같은 사진이라 연달아 보임 / 12-24 웹용 이미지 12장의 가장자리 1~2px 선(캡처 때 생긴 검은·흰 테두리) 잘라냄: 03 1~8, 07_3, 08_1·2, 09_3. 드라이브 원본은 그대로",
    "sheet_visibility": "검토 전",
    "sections": [
     {
@@ -2841,7 +2841,7 @@
          "alt": "재생고무 소재화",
          "alt_en": "Brick experiments combining flakes and binder",
          "w": 982,
-         "h": 638
+         "h": 553
         },
         {
          "src": "images/p017/08_brickexperiment_2.webp",
@@ -2862,14 +2862,14 @@
        "items": [
         {
          "src": "images/p017/09_directprocessing_1.webp",
-         "alt": "3D 프린팅 소재화 실험",
+         "alt": "재생고무 소재화",
          "alt_en": "Direct processing of waste bladders",
          "w": 1541,
          "h": 843
         },
         {
          "src": "images/p017/09_directprocessing_3.webp",
-         "alt": "3D 프린팅 소재화 실험",
+         "alt": "재생고무 소재화",
          "alt_en": "Direct processing of waste bladders",
          "w": 1499,
          "h": 843
